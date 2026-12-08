@@ -3,11 +3,11 @@ song_id,title,album,year,style,audio_url,lyrics_url,lyrics_source,notes
 002,Pain 1993,Dark Lane Demo Tapes,2020,baby,https://www.youtube.com/watch?v=RagZJGML0d0&list=PLQgQWTFg2BQPFKyhgr,https://genius.com/Drake-pain-1993-lyrics,genius,w/ drake
 003,Throw It Up,,2018,baby,https://www.youtube.com/watch?v=jUIELvQH14c,https://genius.com/Lil-uzi-vert-and-playboi-carti-2038-lyrics,genius,w/ lil uzi vert
 004,@ MEH,,2020,baby,https://www.youtube.com/watch?v=RLzn41-F0Ek,https://genius.com/Playboi-carti-meh-at-meh-lyrics,genius,
-005,Long Time (Intro),Die Lit,2018,baby,https://www.youtube.com/watch?v=tkPoOvVnbRk,,genius,
-006,R.I.P.,Die Lit,2018,normal,https://www.youtube.com/watch?v=qoynSseDjak&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=2,,genius,
-007,Lean 4 Real,Die Lit,2018,baby,https://www.youtube.com/watch?v=WOkP4zK5KDM&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=3,,genius,
-008,Old Money,Die Lit,2018,normal,https://www.youtube.com/watch?v=kwrkW-mB0DA&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=4,,genius,w/ skepta
-009,Love Hurts,Die Lit,2018,normal,https://www.youtube.com/watch?v=0UYNFJr9xgo&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=5,,genius,w/ travis scott
+005,Long Time (Intro),Die Lit,2018,baby,https://www.youtube.com/watch?v=tkPoOvVnbRk,https://genius.com/Playboi-carti-long-time-intro-lyrics,genius,
+006,R.I.P.,Die Lit,2018,normal,https://www.youtube.com/watch?v=qoynSseDjak&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=2,https://genius.com/Playboi-carti-rip-lyrics,genius,
+007,Lean 4 Real,Die Lit,2018,baby,https://www.youtube.com/watch?v=WOkP4zK5KDM&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=3,https://genius.com/Playboi-carti-lean-4-real-lyrics,genius,
+008,Old Money,Die Lit,2018,normal,https://www.youtube.com/watch?v=kwrkW-mB0DA&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=4,https://genius.com/Playboi-carti-old-money-lyrics,genius,w/ skepta
+009,Love Hurts,Die Lit,2018,normal,https://www.youtube.com/watch?v=0UYNFJr9xgo&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=5,https://genius.com/Playboi-carti-love-hurts-lyrics,genius,w/ travis scott
 010,Poke it Out,Die Lit,2018,normal,https://www.youtube.com/watch?v=cj2GCx1zeeo&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=8,https://genius.com/Playboi-carti-and-nicki-minaj-poke-it-out-lyrics,genius,w/ nicki minaj
 011,Fell In Luv,Die Lit,2018,normal,https://www.youtube.com/watch?v=HRbgGQ7rHi0&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=10,https://genius.com/Playboi-carti-fell-in-luv-lyrics,genius,
 012,Foreign,Die Lit,2018,normal,https://www.youtube.com/watch?v=cDSUwhqmUGw&list=PLAUxsgLNM2Bt8pdCb2zGbrcLAdLcetKvO&index=11,https://genius.com/Playboi-carti-foreign-lyrics,genius,
@@ -38,7 +38,7 @@ song_id,title,album,year,style,audio_url,lyrics_url,lyrics_source,notes
 037,KETAMINE,MUSIC,2025,deep,https://www.youtube.com/watch?v=aqHA5WLRtMA&list=RDaqHA5WLRtMA&start_radio=1,https://genius.com/Playboi-carti-ketamine-k-pop-original-lyrics,genius,
 038,OVERLY,MUSIC,2025,deep,https://www.youtube.com/watch?v=xBMJctp-7kg&list=PLcqGS3QDuGydlZyr9iWsah6_QXgpCrQEx&index=12,https://genius.com/Playboi-carti-overly-lyrics,genius,
 039,ALL RED,MUSIC,2024,deep,https://www.youtube.com/watch?v=b5sXonDoX_I&list=PLcqGS3QDuGydlZyr9iWsah6_QXgpCrQEx,https://genius.com/Playboi-carti-all-red-lyrics,genius,
-040,HOMICIDE55555,,2024,deep,https://www.youtube.com/watch?v=NOcgYRr2oCI&list=RDNOcgYRr2oCI&start_radio=1,https://genius.com/Playboi-carti-homicide55555-lyrics,genius,
+040,HOMICIDE55555,,2024,deep,https://www.youtube.com/watch?v=67goBB9FwgM,https://genius.com/Playboi-carti-homicide55555-lyrics,genius,
 041,EVIL J0RDAN,MUSIC,2025,deep,https://www.youtube.com/watch?v=VcRc2DHHhoM&list=RDVcRc2DHHhoM&start_radio=1,https://genius.com/Playboi-carti-evil-j0rdan-lyrics,genius,
 042,MOJO JOJO,MUSIC,2025,deep,https://www.youtube.com/watch?v=w5U7hemoc28&list=RDw5U7hemoc28&start_radio=1,https://genius.com/Playboi-carti-mojo-jojo-lyrics,genius,
 043,Tryna Get Down,,2019,baby,https://www.youtube.com/watch?v=N-okdYg21H8&list=RDN-okdYg21H8&start_radio=1,https://genius.com/Playboi-carti-tryna-get-down-u-kan-get-it-lyrics,genius,
