@@ -18,7 +18,7 @@ from carti_asr.config import add_common_args, load_config
 
 
 def read_songs(csv_path: str) -> pd.DataFrame:
-    return pd.read_csv(csv_path, comment="#").dropna(subset=["song_id"])
+    return pd.read_csv(csv_path, comment="#", dtype={"song_id": str}).dropna(subset=["song_id"])
 
 
 def download_one(url: str, out_stem: Path) -> None:

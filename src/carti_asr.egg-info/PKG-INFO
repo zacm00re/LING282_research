@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: carti_asr
+Version: 0.1.0
+Summary: Whisper-small on Playboi Carti's normal, baby, and deep voices (LING 282 term project)
+Requires-Python: >=3.10
