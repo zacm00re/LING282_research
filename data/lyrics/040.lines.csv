@@ -1,0 +1,56 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Pour me a fuck nigga right now, pussy",0.1,11.208,0.079,2.6,False
+1,"See a pussy nigga outside, I'ma beat his ass, uh",11.428,17.032,0.332,6.6,True
+2,"Quart of Wock', motherfuckin' pourin', I'm sippin' too fast",17.252,20.474,0.161,14.0,False
+3,"Self-made nigga right here, got my own bag, hol' up",20.694,23.756,0.375,12.4,True
+4,"Big 555, schyeah, we too bad, huh",24.157,26.558,0.386,8.7,True
+5,"Uh, Maybach truck, leg up, gotta ride with the strap",27.059,30.441,0.208,11.8,True
+6,"We heard about you pussy-ass niggas, y'all niggas so cap",30.901,32.923,0.302,22.3,True
+7,"Uh, caught him at the red store, yeah, that ho ran laps",33.783,36.465,0.365,15.3,True
+8,"Took his .88, yeah, we took his gat",37.906,39.867,0.321,11.7,True
+9,"Homixide devil, yeah, bitch, that's my next tat",41.388,43.35,0.268,18.9,True
+10,"Put him in the smoke, he smellin' like 'za, no bap",44.851,47.813,0.456,12.2,True
+11,"Caught me some hoes, makin' the ho come clap, woah",48.313,51.055,0.243,13.9,True
+12,"I got slime in this shit, and these diamonds, they water, tap",51.455,53.697,0.357,21.0,True
+13,"Uh, pistol, rocket, fuck around, get clapped",53.977,58.2,0.29,8.1,True
+14,"Hail-Mary, pussy nigga get stamped, hol' up",58.28,61.102,0.265,11.7,True
+15,Balenciaga flip-flop for my trap,61.242,64.104,0.395,9.4,True
+16,Everybody got Balenci' in my trap,65.065,68.207,0.306,8.6,True
+17,"Beno pop out, flip the switch like a lamp",69.047,70.969,0.342,16.7,True
+18,"Jump out, pop out, yeah, get took off the map",71.609,75.292,0.247,9.0,True
+19,"Take off with his switch, I jump off the map",75.892,77.893,0.349,17.0,True
+20,"Put on for my gang, you know it's no bap",78.514,81.356,0.466,10.6,True
+21,"No bap, no bap",81.836,84.818,0.448,3.4,True
+22,"Put on for my shit, yeah, no bap",85.058,88.28,0.427,7.1,True
+23,"Run off with your sh—, yeah, no bap",88.541,91.703,0.275,7.9,True
+24,"Took off with his blick, yeah, no bap",91.923,95.045,0.202,9.0,True
+25,"Homixide, 555",95.385,96.386,0.143,8.0,False
+26,"Homixide, 555",96.826,99.288,0.09,3.2,False
+27,"Homixide, 555",99.348,100.089,0.132,10.8,False
+28,"Homixide, 555",100.589,101.65,0.118,7.5,False
+29,"Homixide, 555",101.89,102.71,0.099,9.7,False
+30,"Hol' up, can't get the weapon, hol' up",102.77,109.795,0.117,3.8,False
+31,"Hol' up, I can't get the stick, hol' up",109.875,115.799,0.144,4.6,False
+32,I'm fresh on these motherfuckin' bitches,115.859,118.621,0.19,12.3,False
+33,I ain't pop out in a minute,118.761,120.503,0.19,12.1,False
+34,I ain't popped out in a minute,120.583,122.564,0.159,12.1,False
+35,"Shawty, she grab my britches",122.624,124.125,0.29,15.3,True
+36,Money got me motherfuckin' lifted,124.285,125.426,0.192,24.5,False
+37,Codeine and Xans got me lifted,126.046,127.527,0.136,16.9,False
+38,"You try me, you die in this bitch, no, I'm not trippin', no, I'm not trippin'",127.587,130.569,0.2,18.4,True
+39,"I go Tom Cruise, hol' up, bitch, I'm on a mission, hol' up",131.31,134.272,0.225,13.5,True
+40,"Buddy just made the news, hol' up, bitch, he went missin'",134.292,137.474,0.195,13.2,False
+41,"I just been flexin', I just been killin'",137.494,139.255,0.462,17.0,True
+42,"I just been killin', I just been sh—",139.516,142.518,0.427,8.7,True
+43,"Hol' up, I just been playin', all with my c—, shh, yeah",142.858,147.061,0.188,8.8,False
+44,"I just been killin' these hoes, woah",147.721,150.383,0.217,10.5,True
+45,"See a pussy nigga outside, I'ma beat his ass, uh",151.904,155.266,0.314,11.0,True
+46,"Quart of Wock', motherfuckin' pourin', I'm sippin' too fast",155.366,158.589,0.179,14.0,False
+47,"Self-made nigga right here, got my own bag, hol' up",158.809,161.871,0.377,12.4,True
+48,"Big 555, schyeah, we too bad, huh",162.271,165.013,0.367,7.7,True
+49,"Uh, Maybach truck, leg up, gonna ride with the strap",165.153,168.535,0.276,11.8,True
+50,"We heard about you pussy ass niggas, y'all niggas some cap",169.036,171.157,0.327,22.2,True
+51,"Uh, caught him at the red store, yeah, that ho ran laps",171.918,176.101,0.317,9.8,True
+52,"Took his .88, yeah, we took his gat",176.141,181.624,0.331,4.2,True
+53,"Homixide, 55555 , Homixide, 55555",181.704,186.208,0.087,3.6,False
+54,"Homixide, 55555 , Homixide, 55555",188.429,193.092,0.144,3.4,False

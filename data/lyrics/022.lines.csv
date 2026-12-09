@@ -1,0 +1,49 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Whole lotta bags, whole lotta cash",5.564,13.248,0.254,3.6,True
+1,"Whole lotta hoes, whole lotta ass",13.408,17.011,0.287,7.5,True
+2,"Young nigga got swag, hold up",17.711,19.452,0.156,13.2,False
+3,"Gotta wave my flag, hold up",19.652,21.273,0.439,13.0,True
+4,"Got a bitch in the back, yeah",21.514,23.355,0.202,11.9,True
+5,"Play with them racks, yeah",23.575,25.176,0.136,13.1,False
+6,"Iced-out plaque, yeah",25.456,26.657,0.255,14.2,True
+7,"Heart attack, yeah, yeah",26.777,28.938,0.138,8.8,False
+8,"Clapped his bitch, hold up, uh",29.078,30.679,0.276,14.4,True
+9,"AP wrist, hold up, uh",31.0,32.521,0.395,9.9,True
+10,"Too much gas, hold up, uh",32.781,34.382,0.238,11.2,True
+11,"Take this pic, yeah",34.642,36.183,0.212,9.7,True
+12,"Swag for days, hold up",36.383,38.044,0.36,10.2,True
+13,"Plays on plays, hold up, uh",38.284,39.925,0.421,12.2,True
+14,"J's on J's, hold up",40.145,41.786,0.227,8.5,True
+15,"Bag full of haze, hold up",42.027,43.407,0.213,13.8,True
+16,"In the back with your bitch, hold up",43.708,45.469,0.235,15.9,True
+17,"In a drop-top Benz, hold up",45.509,46.99,0.182,13.5,False
+18,You gotta let shawty in,47.13,48.19,0.292,17.9,True
+19,"Make shawty top-ten, hold up",48.711,50.632,0.245,11.5,True
+20,"I made a bitch count ten, hold up",51.012,52.653,0.247,15.2,True
+21,I met a bitch through a DM,52.833,54.675,0.134,10.9,False
+22,On the block with the D on,54.775,55.715,0.442,21.3,True
+23,Hellcat look neon,55.955,57.857,0.273,7.9,True
+24,Tryna see what we on,58.177,59.418,0.505,12.9,True
+25,Told that bitch to put the V on,60.218,61.679,0.277,16.4,True
+26,"Dripped down, got the flee on",61.879,63.14,0.31,18.2,True
+27,I got these hoes on VLONE,63.78,65.221,0.423,13.9,True
+28,"Got a girl with the neon, huh",65.802,67.423,0.425,13.6,True
+29,Everything all neon,67.483,68.703,0.248,13.9,True
+30,And she rockin' all neon,69.044,70.605,0.437,12.2,True
+31,And she wearin' all neon,71.365,73.086,0.26,11.0,True
+32,Run it up like Deion,73.186,74.207,0.22,15.7,True
+33,"Sippin' Tech, eating key lime",74.767,76.628,0.189,12.4,False
+34,And my swag so beyond,76.749,77.989,0.402,13.7,True
+35,Put the bag on a peon,78.73,80.551,0.43,8.8,True
+36,"Whole lotta bags, whole lotta cash",81.251,87.135,0.255,4.8,True
+37,"Whole lotta hoes, whole lotta ass",87.235,91.658,0.26,6.1,True
+38,"Young nigga got swag, hold up",91.698,93.259,0.171,14.7,False
+39,"Gotta wave my flag, hold up",93.439,95.1,0.395,12.6,True
+40,"Got a bitch in the back, yeah",95.34,97.201,0.236,11.8,True
+41,"Play with them racks, yeah",97.402,99.023,0.212,13.0,True
+42,"Iced-out plaque, yeah",99.283,100.444,0.251,14.6,True
+43,"Heart attack, yeah, yeah",100.644,102.705,0.206,9.2,True
+44,"Clapped his bitch, hold up, uh",102.925,104.926,0.211,11.5,True
+45,"AP wrist, hold up, uh",104.946,106.387,0.363,10.4,True
+46,"Too much gas, hold up, uh",106.627,108.188,0.222,11.5,True
+47,"Take this pic, yeah",108.489,110.13,0.296,9.1,True

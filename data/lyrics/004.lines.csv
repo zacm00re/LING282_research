@@ -1,0 +1,54 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"I'm in here geeked up, mm",1.821,2.922,0.044,17.3,False
+1,"Geeked up, I'm geekin'",4.483,5.504,0.07,16.7,False
+2,Just talk shit,5.944,8.466,0.121,4.8,False
+3,Them pussy niggas ain't 'bout that shit,8.526,11.948,0.084,9.4,False
+4,Them pussy niggas ain't 'bout that,11.988,15.13,0.172,8.9,False
+5,"Okay, okay",15.17,15.611,0.05,18.2,False
+6,Pussy-ass nigga just talk shit,15.651,18.613,0.119,8.4,False
+7,Pussy-ass nigga just talk shit,18.633,21.114,0.111,10.1,False
+8,Them pussy niggas ain't 'bout that shit,21.214,24.076,0.209,11.2,True
+9,"Them pussy niggas ain't 'bout that shit, yeah",24.397,25.938,0.182,23.4,False
+10,"I ride with the chopper, the stick, yeah",25.998,28.239,0.134,13.8,False
+11,"These bitches ready to kill, yeah",29.24,32.842,0.319,7.5,True
+12,"My niggas, they ready to drill, yeah",33.002,34.904,0.299,14.7,True
+13,I got niggas in Riverdale,36.345,37.766,0.145,14.8,False
+14,"My young niggas, they came from hell, hold up, yeah",37.926,42.529,0.131,8.5,False
+15,The chopper go 'round like a Ferris wheel,42.549,44.11,0.187,21.1,False
+16,"These moms are cryin', oh well",45.691,47.392,0.306,13.5,True
+17,"I don't give a fuck, you can tell",47.993,50.494,0.264,10.0,True
+18,"I'm really 'bout that shit, we eat at the police",51.675,53.797,0.233,17.4,True
+19,"I'm really 'bout this shit, we eat at the police",53.977,56.939,0.291,12.5,True
+20,"Pussy-ass nigga, yeah, he don't know me",56.999,60.041,0.347,9.9,True
+21,"I shoot a bitch ass nigga, yeah, he can't hold me, yeah",61.382,63.183,0.249,22.8,True
+22,"I already know you pussy, your bitch done told me",63.283,66.505,0.324,12.1,True
+23,"I already know he sweet, I already know he sweet",67.806,69.888,0.19,18.3,False
+24,Pussy-ass nigga just talk shit,72.109,73.27,0.218,21.5,True
+25,Pussy-ass nigga just talk shit,75.291,76.452,0.22,21.5,True
+26,Them pussy niggas ain't 'bout that shit,78.433,79.794,0.248,23.5,True
+27,Them pussy niggas ain't 'bout that shit,81.616,83.297,0.258,19.0,True
+28,Pussy-ass nigga just talk shit,84.838,85.939,0.214,22.7,True
+29,Pussy-ass nigga just talk shit,85.979,89.341,0.198,7.4,False
+30,Them pussy niggas ain't 'bout that shit,91.122,92.563,0.264,22.2,True
+31,Them pussy niggas ain't 'bout that shit,94.304,96.446,0.27,14.9,True
+32,Them pussy niggas ain't 'bout that shit,97.486,99.808,0.238,13.8,True
+33,We already know he ain't 'bout that shit,99.868,103.33,0.276,9.2,True
+34,I already know he ain't 'bout that shit,103.51,106.513,0.251,10.3,True
+35,Pussy-ass nigga 'bout to lose his shit,106.653,108.914,0.203,13.3,True
+36,"I ride with the chopper, the stick, yeah",109.294,110.855,0.238,19.9,True
+37,"I'm lettin' it go real quick, yeah",112.356,114.058,0.194,15.3,False
+38,"I cannot beef 'bout a bitch, yeah, yeah",115.839,118.06,0.399,13.1,True
+39,"But we can go beef 'bout the bricks, yeah",118.881,120.342,0.41,21.2,True
+40,"I'm really 'bout the shit, I'll shoot at your best friend",120.382,123.924,0.148,12.7,False
+41,"I really ain't shit, I fucked on her best friend",125.225,127.107,0.433,20.2,True
+42,Who the fuck these pussy-ass niggas think they testin'? Yeah,128.287,131.049,0.17,17.4,False
+43,"I already know he sweet, that bitch a lesbian",131.429,133.311,0.238,19.1,True
+44,"I already know he sweet, that bitch a lesbian",133.371,136.213,0.097,12.7,False
+45,Pussy-ass nigga just talk shit,136.273,138.614,0.127,10.7,False
+46,Pussy-ass nigga just talk shit,138.875,140.035,0.241,21.5,True
+47,Them pussy niggas ain't 'bout that shit,141.997,143.358,0.308,23.5,True
+48,Them pussy niggas ain't 'bout that shit,145.179,146.72,0.275,20.8,True
+49,Pussy-ass nigga just talk shit,147.54,149.602,0.245,12.1,True
+50,Pussy-ass nigga just talk shit,150.703,154.585,0.249,6.4,True
+51,Them pussy niggas ain't 'bout that shit,154.705,156.166,0.236,21.9,True
+52,"Them pussy niggas ain't 'bout that shit, yeah",157.887,159.529,0.146,21.9,False

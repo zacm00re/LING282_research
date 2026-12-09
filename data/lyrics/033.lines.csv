@@ -1,0 +1,48 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Yeah, yeah, alright, ayy, yeah",3.442,8.886,0.12,4.0,False
+1,"Woah, blatt",9.066,13.389,0.213,2.1,True
+2,"Yeah, uh",13.469,14.37,0.223,6.7,True
+3,Came in that bih wit' my friends,14.51,17.532,0.181,8.3,False
+4,Came in that bih wit' my friend,18.533,19.934,0.228,17.1,True
+5,"Came in that bih wit' lil' Ian, hol' up",20.114,21.715,0.253,16.9,True
+6,Me and my boy got bands,22.616,23.956,0.274,13.4,True
+7,"Came in that bih wit' lil' Bari, hol' up",24.077,26.078,0.298,14.0,True
+8,I took a ho outside,26.278,27.859,0.248,9.5,True
+9,"Came in that bih wit' lil' Rock, uh",28.079,29.801,0.261,14.5,True
+10,Came in that bih with two Glocks,30.061,31.822,0.311,14.8,True
+11,"I'm tryna see how the fuck niggas think they flyer than me, hold up",33.623,37.346,0.214,14.2,True
+12,I'm tryna see how the fuck niggas think they stylish,37.626,41.088,0.21,12.4,True
+13,"I fucked a bih in the backseat, yeah, I'm on molly",41.609,45.551,0.172,9.6,False
+14,"I fucked a white bih, yеah, and the bitch name Molly",45.611,47.973,0.288,16.5,True
+15,You don't have to translate,48.253,52.036,0.372,6.1,True
+16,"I got that big bank, hold up",52.656,54.778,0.352,9.9,True
+17,"We got the big bank, hold up",55.078,56.799,0.262,12.2,True
+18,"I got them big racks, hold up",57.119,58.8,0.238,13.1,True
+19,"I cannot chit-chat, yeah",59.161,60.582,0.381,13.4,True
+20,"I'm in that 'Bach, 'Bach, yeah",61.162,62.863,0.248,12.3,True
+21,"I got a 'Bach, 'Bach",63.123,64.364,0.339,10.5,True
+22,Countin' my backends,64.805,66.766,0.237,8.7,True
+23,Dealin' that Becky,67.066,68.027,0.355,15.6,True
+24,I flex on these bitches,68.187,73.451,0.39,3.6,True
+25,"Double cup, leanin'",73.731,75.012,0.227,11.7,True
+26,Look at that man,75.092,76.713,0.154,8.0,False
+27,I flex on these bitches,77.954,79.875,0.267,9.9,True
+28,I painted my dreads,79.955,81.396,0.347,11.1,True
+29,I painted my bitch,81.616,82.937,0.366,11.4,True
+30,I painted the Lamb',83.117,84.858,0.352,8.6,True
+31,"I painted the shit , uh",85.939,87.18,0.378,13.7,True
+32,"I painted my nails, uh",87.961,89.221,0.296,13.5,True
+33,"I'm a pretty lil' bih, uh",89.261,92.123,0.203,6.3,True
+34,"Came a long way, oh, yeah",93.044,95.906,0.131,6.3,False
+35,Came in that bih wit' my friends,96.086,98.308,0.169,11.3,False
+36,Came in that bih wit' my friend,98.528,99.909,0.202,17.4,True
+37,"Came in that bih wit' lil' Ian, hol' up",100.109,102.29,0.334,12.4,True
+38,Me and my boy got bands,102.631,103.952,0.259,13.6,True
+39,"Came in that bih wit' lil' Bari, hol' up",104.092,106.373,0.338,12.3,True
+40,I took a ho outside,106.613,107.854,0.279,12.1,True
+41,"Came in that bih wit' lil' Rock, uh",108.074,110.116,0.361,12.2,True
+42,Came in that bih with two Glocks,110.556,111.837,0.347,20.3,True
+43,"I'm tryna see how the fuck niggas think they flyer than me, hold up",113.638,117.301,0.303,14.5,True
+44,I'm tryna see how the fuck niggas think they stylish,117.641,121.343,0.318,11.6,True
+45,"I fucked a bih in the backseat, yeah, I'm on molly",121.624,124.906,0.206,11.6,True
+46,"I fucked a white bih, yeah, and the bitch name Molly",124.926,152.505,0.205,1.5,True

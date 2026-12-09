@@ -1,0 +1,52 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Check it out,1.661,3.342,0.097,5.9,False
+1,Wake up in the morning and know I gotta do this shit,5.104,10.267,0.328,7.9,True
+2,"Ayy, let's do it",12.149,20.795,0.134,1.4,False
+3,Yeah,21.895,22.296,0.363,10.0,True
+4,"Yeah, yeah, yeah",22.416,24.177,0.101,6.8,False
+5,"Yeah, uh, yeah, yeah",25.358,28.06,0.245,5.2,True
+6,We ain't got time,28.8,29.721,0.194,15.2,False
+7,"I drop my demons off, clear my mind",30.321,32.843,0.492,10.7,True
+8,"Ridin' 'round town with a bad ass bitch, she a dime",33.043,37.246,0.196,9.0,False
+9,"All these niggas, they cap 'round here, they stay lyin'",37.426,40.528,0.273,13.5,True
+10,We ain't got time,42.51,43.19,0.501,20.6,True
+11,"I drop my demons off , clear my mind",44.051,46.573,0.465,10.7,True
+12,"Ridin' 'round town with a bad ass bitch , she a dime",46.853,56.94,0.252,3.8,True
+13,"All these niggas, they cap 'round here , they stay lyin'",57.14,64.105,0.317,6.0,True
+14,We ain't got time,64.365,66.747,0.32,5.9,True
+15,"I drop my demons off, clear my mind",66.807,71.77,0.362,5.4,True
+16,"Ridin' 'round town with a bad ass bitch, she a dime",71.85,80.096,0.296,4.6,True
+17,"All these niggas, they cap 'round here, they stay lyin'",80.276,86.461,0.263,6.8,True
+18,We ain't got time,86.661,88.062,0.209,10.0,True
+19,"I drop my demons off , clear my mind",88.582,92.945,0.276,6.2,True
+20,"Ridin' 'round town with a bad ass bitch , she a dime",93.545,99.79,0.24,6.1,True
+21,"All these niggas, they cap 'round here , they stay lyin'",99.99,105.354,0.207,7.8,True
+22,"My bitch fine, huh",105.514,108.656,0.143,4.5,False
+23,"You a lame, hold up",108.696,112.959,0.189,3.3,False
+24,"My bitch bitin', hold up",113.039,115.461,0.236,7.4,True
+25,"These niggas been bitin', yeah",115.821,119.664,0.278,6.2,True
+26,"But my diamonds keep bitin', uh",120.084,126.509,0.251,3.7,True
+27,"These hoes be bitin', hold up",127.209,129.671,0.278,8.9,True
+28,"These niggas be bitin', hold up, hold up",129.711,133.674,0.268,7.6,True
+29,"Bitch, I'm the bomb, yeah, Bin Laden",133.774,137.316,0.215,7.6,True
+30,"Got a bitch hittin' the line right now, yeah, say she got molly, uh, yeah",138.217,144.641,0.228,8.4,True
+31,"Sour, yeah, I don't do sour",145.302,146.863,0.213,12.8,True
+32,"OG, you know me, yeah",147.143,151.106,0.383,3.8,True
+33,"It's cold outside, I need a long sleeve, yeah",151.426,155.409,0.242,8.8,True
+34,"Ballin' on your ho like Kobe, uh",155.649,158.851,0.587,7.5,True
+35,Dunkin' on your ho like no B,159.071,160.773,0.608,12.3,True
+36,Bald head like Ginóbili,161.213,166.136,0.218,3.9,True
+37,"Piru, watch my nose bleed",166.256,168.658,0.355,8.3,True
+38,That boy dead,168.898,171.32,0.284,4.5,True
+39,"Arm and a leg, hold up, yeah",171.58,174.342,0.155,7.2,False
+40,Head and chest,174.482,175.603,0.135,10.7,False
+41,Turnin' your head,175.763,176.443,0.317,20.6,True
+42,Take your bread,176.644,178.385,0.327,7.5,True
+43,We ain't got time,178.545,180.586,0.369,6.9,True
+44,"I drop my demons off, clear my mind",181.187,183.709,0.414,10.7,True
+45,"Ridin' 'round town with a bad ass bitch, she a dime",183.969,188.032,0.199,9.4,False
+46,"All these niggas, they cap 'round here, they stay lyin'",188.092,191.394,0.209,12.7,True
+47,We ain't got time,191.634,194.436,0.378,5.0,True
+48,"I drop my demons off , clear my mind",194.916,197.438,0.394,10.7,True
+49,"Ridin' 'round town with a bad ass bitch , she a dime",197.638,201.761,0.179,9.2,False
+50,"All these niggas, they cap 'round here , they stay lyin'",201.801,211.948,0.224,4.1,True

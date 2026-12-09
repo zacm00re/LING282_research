@@ -1,0 +1,79 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Everywhere I go, I get paper",8.646,11.328,0.77,8.2,True
+1,"Everywhere I go, I get paper",12.068,13.549,0.736,14.9,True
+2,"I'm a rockstar, I could've joined Slayer",15.471,16.992,0.501,21.7,True
+3,"Got the drum in the car, that bitch a slayer",17.312,20.414,0.402,11.0,True
+4,Get put in a box for fuckin' with a player,20.714,25.037,0.413,7.4,True
+5,AR in the box and it came with a laser,25.878,27.379,0.293,19.3,True
+6,"I go cook a opp, yeah, just like I cater, yeah",27.539,31.342,0.154,8.7,False
+7,"I fuck on my thot, yeah, we met in Decatur",32.022,34.083,0.401,15.0,True
+8,"I go ball on that bitch, yeah, just like a Blazer",35.344,37.826,0.333,14.9,True
+9,"Can't start with thе bitch, I link another one later",38.627,40.928,0.24,17.8,True
+10,I gotta gеt it together,41.629,42.709,0.42,16.7,True
+11,I'm livin' my life like a rebel,43.19,44.411,0.55,19.7,True
+12,They tried to lock me in a kennel,44.871,46.112,0.466,21.0,True
+13,"I beat the case, it was simple",46.772,47.913,0.597,20.2,True
+14,"Fresh out of court, yeah",48.433,49.774,0.494,14.2,True
+15,"Jump in the Porsche, yeah",50.155,51.215,0.254,18.9,True
+16,"Slide through the hood, yeah",51.395,53.197,0.125,12.8,False
+17,"Everything good, yeah",53.637,54.718,0.646,16.7,True
+18,Whole lotta mob shit,54.858,55.879,0.363,16.7,True
+19,"Whole lotta mob , whole lotta mob shit",56.159,58.04,0.365,15.9,True
+20,Whole lotta mob shit,58.28,59.301,0.366,16.7,True
+21,"Whole lotta mob , whole lotta mob shit",59.581,61.482,0.472,15.8,True
+22,Whole lotta mob shit,61.703,62.743,0.49,16.3,True
+23,"Whole lotta mob , whole lotta mob shit",63.023,64.905,0.516,15.9,True
+24,Whole lotta mob shit,65.145,66.166,0.524,16.7,True
+25,"Whole lotta mob , whole lotta mob shit",66.446,68.347,0.49,15.8,True
+26,What? What?,68.567,70.409,0.48,4.3,True
+27,Whole lotta mob shit,70.729,71.769,0.47,16.3,True
+28,"What? Let's go, let's go",72.01,73.811,0.328,10.0,True
+29,Whole lotta mob shit,74.171,75.192,0.376,16.7,True
+30,"What? Let's go, let's go",75.432,77.253,0.3,9.9,True
+31,Whole lotta mob shit,77.593,78.614,0.496,16.7,True
+32,Whole lotta mob shit,78.854,79.895,0.518,16.3,True
+33,"Whole lotta mob , whole lotta mob shit",80.175,82.057,0.479,15.9,True
+34,I got these bitches goin' crazy,82.377,83.718,0.245,18.6,True
+35,I got these bitches goin' crazy,84.098,85.339,0.184,20.1,False
+36,"I walk in the mall, they go crazy",85.659,86.82,0.344,21.5,True
+37,"I walk in the mall, they go crazy",87.12,88.821,0.297,14.7,True
+38,"Got plaques on the wall, I go crazy",89.041,90.282,0.302,21.8,True
+39,"Got plaques on the wall, I go crazy",90.442,91.963,0.254,17.8,True
+40,I got rich and had me a baby,92.344,93.625,0.377,16.4,True
+41,I got rich and had me a baby,94.045,95.346,0.393,16.1,True
+42,"I drive a coupe, you know it's the latest",96.046,97.487,0.307,22.2,True
+43,Sellin' cocaine just like the '80s,97.747,99.228,0.373,16.9,True
+44,I caught a body and went on vacation,99.469,101.03,0.321,18.6,True
+45,"She suckin' my dick, I was on the PlayStation",101.05,102.691,0.259,21.3,True
+46,"I ride in a Demon, I took off, I'm racin'",102.791,104.472,0.495,17.3,True
+47,"I ride in a Demon, I feel like I'm Satan",104.552,106.093,0.321,19.5,True
+48,"I'm fuckin' these bitches, I'm fuckin' these bitches",106.213,107.814,0.217,26.2,False
+49,I gave her some money to put in her savings,107.934,109.596,0.615,20.5,True
+50,I popped me a molly and now I feel faded,109.636,111.277,0.193,18.9,False
+51,"Muhammad Ali, I feel like the greatest",111.337,113.018,0.175,18.4,False
+52,This nigga tried me and I left him hazy,113.038,114.659,0.234,19.1,True
+53,"I fucked on this bitch, but she cannot date me",114.759,116.6,0.232,19.6,True
+54,I gotta get it together,117.081,118.141,0.441,17.9,True
+55,I'm livin' my life like a rebel,118.642,119.903,0.526,19.0,True
+56,They tried to lock me in a kennel,120.283,121.564,0.457,20.3,True
+57,"I beat the case, it was simple",122.204,123.325,0.654,20.5,True
+58,"Fresh out of court, yeah",123.865,125.186,0.279,14.4,True
+59,"Jump in the Porsche, yeah",125.587,126.767,0.22,16.9,True
+60,"Slide through the hood, yeah",126.787,128.749,0.099,11.7,False
+61,"Everything good, yeah",129.069,130.21,0.569,15.8,True
+62,Whole lotta mob shit,130.29,131.311,0.514,16.7,True
+63,"Whole lotta mob , whole lotta mob shit",131.591,133.472,0.483,15.9,True
+64,Whole lotta mob shit,133.732,134.733,0.436,17.0,True
+65,"Whole lotta mob , whole lotta mob shit",135.033,136.914,0.505,15.9,True
+66,Whole lotta mob shit,137.135,138.175,0.511,16.3,True
+67,"Whole lotta mob , whole lotta mob shit",138.455,140.337,0.465,15.9,True
+68,Whole lotta mob shit,140.577,141.598,0.434,16.7,True
+69,"Whole lotta mob , whole lotta mob shit",141.898,143.779,0.481,15.9,True
+70,What? What?,143.999,144.84,0.257,9.5,True
+71,Whole lotta mob shit,144.92,147.201,0.498,7.5,True
+72,"What? Let's go, let's go",148.142,149.243,0.14,16.4,False
+73,Whole lotta mob shit,149.603,150.624,0.539,16.7,True
+74,"What? Let's go, let's go",150.844,152.665,0.247,9.9,True
+75,Whole lotta mob shit,153.005,154.046,0.458,16.3,True
+76,Whole lotta mob shit,154.266,155.347,0.529,15.7,True
+77,"Whole lotta mob , whole lotta mob shit",155.587,157.489,0.489,15.8,True

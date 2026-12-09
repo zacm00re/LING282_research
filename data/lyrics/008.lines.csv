@@ -1,0 +1,42 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Yo, Pi'erre, you wanna come out here?",0.18,8.746,0.385,3.3,True
+1,"Old money, new ho",10.127,11.588,0.421,8.9,True
+2,"Old money, uh, new ho",11.948,14.55,0.354,5.8,True
+3,"Old money, huh, new ho",15.991,17.492,0.437,10.7,True
+4,"Old money, new ho",18.933,21.135,0.334,5.9,True
+5,"Old swag , new flow",21.855,23.416,0.445,9.0,True
+6,"Old swag, new flow",23.696,25.237,0.227,9.1,True
+7,"New flow , old flow",25.257,26.378,0.31,12.5,True
+8,"Old money , new ho",26.618,29.62,0.457,4.3,True
+9,"Old money , new flow",30.741,33.183,0.446,6.1,True
+10,"Bad bitch , love the pole",33.523,35.885,0.193,8.0,False
+11,"Sip the four , Actavis",36.445,38.206,0.382,9.7,True
+12,"Sip it slow , kickin' shit",38.787,41.108,0.405,8.2,True
+13,"Oh, Pi'erre, huh, come in here, ooh, uh",42.469,44.771,0.311,11.7,True
+14,"Got some hoes, they upstairs, ooh, uh",45.311,47.653,0.257,12.0,True
+15,"I need two hoes, need two pair, ooh, uh",48.173,50.635,0.326,11.4,True
+16,"My chain too cold , chandelier, ooh, uh",51.035,53.577,0.388,11.4,True
+17,"Pretty boy, huh, manicure, ooh, what?",54.177,56.539,0.496,11.4,True
+18,You need a code just to come in here,56.959,58.721,0.642,15.9,True
+19,"Only 21, feel like a bachelor",60.142,61.663,0.304,13.8,True
+20,"Pretty bitch, huh, baddest thing in here",62.223,64.945,0.457,11.8,True
+21,"Old money, new ho",66.126,67.567,0.424,9.0,True
+22,"Old money, new ho",69.028,70.529,0.404,8.7,True
+23,"Old money, new ho",71.99,73.471,0.447,8.8,True
+24,"Old money , new ho",74.932,76.413,0.431,8.8,True
+25,"Ooh, ooh, damn, I feel myself, uh",76.753,79.675,0.405,7.9,True
+26,"Left my bitch at home, uh, told her fuck herself, uh",79.915,82.597,0.247,14.5,True
+27,"Did it on my own, huh, made it by myself",82.857,85.259,0.51,12.1,True
+28,"And I keep a TEC, huh, boy, I keep the steel, uh",85.899,88.521,0.435,12.6,True
+29,"Leave a nigga wet, uh, boy, I got the well, huh",88.821,91.463,0.498,12.5,True
+30,"Grab it off the shelf, huh",91.703,94.365,0.287,7.5,True
+31,"She said she need a pair, uh, spend it on myself",94.465,97.047,0.309,13.9,True
+32,"Got like three phones, ooh, Apple, not a pear, ooh",97.587,100.289,0.255,13.7,True
+33,"Got like three hoes, ooh, I do not compare",100.529,102.811,0.395,14.0,True
+34,"In the trap, we sellin' crack, come here, huh, mama shed a tear",102.831,105.933,0.417,14.8,True
+35,"Trap, we cookin' up the meal , Cookies in the shelf, ooh",106.013,109.095,0.503,13.3,True
+36,"My diamonds talk itself, huh, diamonds Michael Phelps, uh",109.195,112.137,0.297,15.6,True
+37,"Old money, new ho",113.238,114.679,0.423,9.0,True
+38,"Old money , new ho",116.14,117.621,0.379,8.8,True
+39,"Old money, huh, new ho",119.062,121.284,0.235,7.2,True
+40,"Old money , new ho",122.024,124.906,0.302,4.5,True

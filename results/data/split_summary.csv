@@ -1,0 +1,10 @@
+style,split,songs,clips,minutes
+baby,dev,6,78,8.65
+baby,test,6,70,8.46
+baby,train,11,193,25.27
+deep,dev,2,19,2.75
+deep,test,2,19,2.71
+deep,train,4,54,7.52
+normal,dev,4,53,7.04
+normal,test,4,52,7.01
+normal,train,9,171,21.37

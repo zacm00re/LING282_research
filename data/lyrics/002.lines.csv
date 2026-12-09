@@ -1,0 +1,61 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Ayy,3.582,5.223,0.075,1.8,False
+1,Niggas ain't gotta respect,6.204,7.185,0.674,23.5,True
+2,Niggas just gotta accept,7.765,8.725,0.34,21.9,True
+3,I put that top left,9.346,10.246,0.566,16.7,True
+4,I love my crodie to death,10.887,11.847,0.428,20.8,True
+5,"Hype Williams, Lil' X",11.988,13.408,0.429,11.3,True
+6,If you don't say it direct,14.009,14.929,0.712,22.8,True
+7,"Could give a fuck, ayy, yeah, yeah",14.949,17.611,0.376,9.4,True
+8,I put some ice on her hand,18.672,19.652,0.71,20.4,True
+9,I let her take an advance,20.213,21.273,0.738,18.9,True
+10,Shit wasn't goin' as planned,21.714,22.794,0.658,21.3,True
+11,I put that shit in the van,23.315,24.295,0.636,20.4,True
+12,She gotta move with her friend,24.836,25.916,0.528,23.1,True
+13,Heard she went back to her man,26.377,27.377,0.297,24.0,True
+14,"Give a fuck, ayy",27.557,28.518,0.342,12.5,True
+15,"I just put a Wagen in the driveway, you know I did",28.798,31.62,0.69,13.5,True
+16,"When I shoot my shot it's the Kawhi way, it's goin' in",31.82,34.662,0.512,14.4,True
+17,"Me and lil' Sicko sittin' sideways, breakin' tens",34.942,37.844,0.658,13.1,True
+18,"Used to be an antisocial nigga, now I'm makin' friends",38.104,40.946,0.697,15.1,True
+19,I just got a mansion out in Turks and it's a beachfront,41.206,44.008,0.572,15.7,True
+20,"If she's bringin' four friends, I know I'll hit at least one",44.308,47.11,0.707,16.8,True
+21,Got 'em all tannin' by the pool and they greased up,47.39,50.191,0.442,13.9,True
+22,"Police in my city, man, I keep they pockets greased up",50.492,53.293,0.618,15.0,True
+23,Me and Capo tryna leave our mark and peace the East up,53.594,56.435,0.619,15.1,True
+24,Ain't nobody makin' too much money off the beef stuff,56.776,59.577,0.708,15.3,True
+25,But I beef a rapper 'cause I'm never with the sweet stuff,59.838,62.659,0.502,15.9,True
+26,"Shawty came from Mexico, she know she got the sweet stuff",62.899,65.821,0.614,15.7,True
+27,Ayy,67.282,67.382,0.304,30.0,False
+28,Niggas ain't gotta respect,68.343,69.324,0.64,23.5,True
+29,Niggas just gotta accept,69.904,70.985,0.282,19.4,True
+30,I put that top left,71.485,72.546,0.603,14.1,True
+31,I love my crodie to death,73.026,74.327,0.333,15.4,True
+32,"Hype Williams, Lil' X",74.547,75.547,0.386,16.0,True
+33,If you don't say it direct,76.148,77.048,0.678,23.3,True
+34,"Could give a fuck, ayy, yeah, yeah",77.068,78.95,0.463,13.3,True
+35,Racks all in my jeans and they Raf Simons,79.03,81.431,0.091,13.7,False
+36,"Diamonds all in my teeth, I called up the dentist, yeah",81.591,84.653,0.174,14.0,False
+37,"Got a Goyard bag, I threw them racks in it",84.693,86.935,0.224,14.3,True
+38,"Every time I'm home, you know I whip the Bentley",87.855,89.976,0.316,17.9,True
+39,"I just threw these pills in my cup, yeah, yeah",90.197,93.599,0.192,10.3,False
+40,Shawty just pulled up just to get fucked,93.899,95.84,0.204,17.0,True
+41,"But I only want top, yeah, for sure",95.92,99.102,0.339,8.2,True
+42,"And I know I'm on top, but I want more",99.823,102.464,0.26,10.6,True
+43,Remember I used to sleep on the floor,102.644,106.167,0.526,8.5,True
+44,Now every day I rock Christian Dior,106.227,108.208,0.502,14.6,True
+45,Now every day I gotta pour me a four,109.189,111.29,0.444,13.3,True
+46,Now every day I gotta pour me a four,112.05,114.632,0.321,10.8,True
+47,I spent a hundred K last night in New York,114.852,117.754,0.296,11.4,True
+48,"I spent a hundred K the next day, I was bored",117.914,121.096,0.222,10.7,True
+49,That Lam' truck got numbers on the board,121.216,124.278,0.337,10.5,True
+50,"Yeah, she keep textin' my phone, I'ma ignore",124.418,128.881,0.183,7.6,False
+51,Yeah,128.941,129.982,0.334,3.8,True
+52,Ayy,130.262,130.442,0.299,16.7,False
+53,Niggas ain't gotta respect,130.502,131.442,0.622,24.5,True
+54,Niggas just gotta accept,132.023,132.963,0.281,22.3,True
+55,I put that top left,133.604,134.504,0.558,16.7,True
+56,I love my crodie to death,135.145,136.426,0.33,15.6,True
+57,"Hype Williams, Lil' X",136.646,137.666,0.489,15.7,True
+58,If you don't say it direct,138.267,139.167,0.702,23.3,True
+59,"Could give a fuck , ayy, yeah, yeah",139.207,141.889,0.274,9.3,True

@@ -1,0 +1,419 @@
+clip_id,song_id,style,condition,audio_path,text,duration,split
+005_000,5,baby,original,data/clips/baby/005_000.wav,"No cap and gown, I ain't go to class I'd rather die before I come in last",7.805,train
+005_001,5,baby,original,data/clips/baby/005_001.wav,I ain't felt like this in a long time I ain't felt like this in a long time,8.105,train
+005_002,5,baby,original,data/clips/baby/005_002.wav,"I ain't had shit in a long time Just to feel like this it took a long time, yeah Just to feel like this it took a long time, yeah",10.068,train
+005_003,5,baby,original,data/clips/baby/005_003.wav,"Just to look like this it took a long time, yeah Just to look like this it took a long time, yeah",6.544,train
+005_004,5,baby,original,data/clips/baby/005_004.wav,"Hold up, I'm tryna do something right now Just leave me alone right now Just leave me alone I'ma go and tell shawty, we don't do that",8.786,train
+005_005,5,baby,original,data/clips/baby/005_005.wav,"Lil' black jean jacket, yeah Got VLONE on it, yeah Got this bad ass bitch, yeah Wanna fuck me and my homie, yeah Got this bad ass bitch, yeah Tryna fuck me and my homie, yeah",10.127,train
+005_006,5,baby,original,data/clips/baby/005_006.wav,"Shawty gon' suck 'til the mornin', yeah I can't wife no thot, yeah",3.422,train
+005_007,5,baby,original,data/clips/baby/005_007.wav,"I ain't even pass her to homie, yeah, ooh We might rob your homie We might rob your home We might rob your homie",8.626,train
+005_008,5,baby,original,data/clips/baby/005_008.wav,I'd rather get caught with it than without it,6.184,train
+005_009,5,baby,original,data/clips/baby/005_009.wav,Wake up and smell the motherfuckin' coffee I'm 'bout to break you boys in a coffin,9.327,train
+005_010,5,baby,original,data/clips/baby/005_010.wav,I ain't felt like this in a long time I ain't felt like this in a long time,8.366,train
+005_011,5,baby,original,data/clips/baby/005_011.wav,"I ain't have shit in a long time Just to feel like this it took a long time, yeah",7.185,train
+005_012,5,baby,original,data/clips/baby/005_012.wav,"Just to feel like this it took a long time, yeah Just to look like this it took a long time, yeah Just to look like this it took a long time, yeah",9.887,train
+005_013,5,baby,original,data/clips/baby/005_013.wav,You've most definitely been to Atlanta,3.002,train
+005_014,5,baby,original,data/clips/baby/005_014.wav,"No cap and gown, I ain't go to class I'd rather die before I come in last",5.864,train
+005_015,5,baby,original,data/clips/baby/005_015.wav,"Would you just send me your address, please, send me your address?",7.465,train
+005_016,5,baby,original,data/clips/baby/005_016.wav,I ain't had shit in a long time I ain't felt like this in a long time,8.005,train
+005_017,5,baby,original,data/clips/baby/005_017.wav,I ain't felt like this in a long time I ain't had shit in a long time,7.225,train
+005_018,5,baby,original,data/clips/baby/005_018.wav,"Just to feel like this it took a long time, yeah Just to feel like this it took a long time, yeah Just to look like this it took a long time, yeah",9.847,train
+005_019,5,baby,original,data/clips/baby/005_019.wav,"Just to look like this it took a long time, yeah I ain't had shit in a long time I ain't had shit in a long time",9.286,train
+005_020,5,baby,original,data/clips/baby/005_020.wav,I ain't had shit in a long time I ain't had shit in a long time,6.965,train
+005_021,5,baby,original,data/clips/baby/005_021.wav,"Just to feel like this it took a long time, yeah Just to feel like this it took a long time, yeah",6.485,train
+007_000,7,baby,original,data/clips/baby/007_000.wav,I'm on the lean for real I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real I'm on the lean for real,9.586,train
+007_001,7,baby,original,data/clips/baby/007_001.wav,I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real I'm on the lean for real,9.465,train
+007_002,7,baby,original,data/clips/baby/007_002.wav,"I'm on the lean for real That bag loaded, yeah, got it all the time Nickelodeon, way I got that slime",8.165,train
+007_003,7,baby,original,data/clips/baby/007_003.wav,"The Dream Mode, yeah, tats showin', my tees Keep it tucked like a T-shirt, I mean the nine Two nines in the coupe, yeah",9.585,train
+007_004,7,baby,original,data/clips/baby/007_004.wav,"Yeah, send a bih to school Oh yeah, yeah, I fucked her by the pool Oh yeah, diamond wetter than your boo",8.605,train
+007_005,7,baby,original,data/clips/baby/007_005.wav,"Oh yeah, all that money, take your loot I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real",8.386,train
+007_006,7,baby,original,data/clips/baby/007_006.wav,I'm on the lean for real I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real,9.546,train
+007_007,7,baby,original,data/clips/baby/007_007.wav,I'm on the lean for real I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real I'm on the lean for real,8.325,train
+007_008,7,baby,original,data/clips/baby/007_008.wav,"That bag loaded, yeah, got it all the time Nickelodeon, way I got that slime The Dream Mode, yeah, tats showin', my teams",9.466,train
+007_009,7,baby,original,data/clips/baby/007_009.wav,"Keep it tucked like a T-shirt, I mean that nine",2.882,train
+007_010,7,baby,original,data/clips/baby/007_010.wav,"No, I can't dap you up Super sus'",4.082,train
+007_011,7,baby,original,data/clips/baby/007_011.wav,Look at us run the streets Niggas is fuckin' food,4.302,train
+007_012,7,baby,original,data/clips/baby/007_012.wav,"Man, I ain't throwing P's I just throw up the V Drink spillin' on my shoes Weed spillin' on my seats Niggas is talkin' greaze Please, greaze",9.847,train
+007_013,7,baby,original,data/clips/baby/007_013.wav,I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real,8.385,train
+007_014,7,baby,original,data/clips/baby/007_014.wav,I'm on the lean for real I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real I'm on the lean for real I'm on 'em beans for real,9.486,train
+007_015,7,baby,original,data/clips/baby/007_015.wav,"Yeah, yeah Yeah, yeah Yeah Indigo , Indigo Yeah",8.626,train
+007_016,7,baby,original,data/clips/baby/007_016.wav,"Yeah, yeah Yeah, yeah",5.924,train
+014_000,14,baby,original,data/clips/baby/014_000.wav,"Pussy mad, I smoke that organic, uh, hold up, yeah Fendi'd down, I'm smokin' organic, uh, uh And it's Die Lit, uh, uh",9.026,train
+014_001,14,baby,original,data/clips/baby/014_001.wav,"F&N, I'm smokin', uh, what? Uh, yeah F&N, I smoke on organic, uh, yeah She bend down, she need some more breath, uh, yeah, yeah",9.706,train
+014_002,14,baby,original,data/clips/baby/014_002.wav,"I got smoke all in the air, uh, yeah Fuck this up and you get left AP on my fuckin' left",9.107,train
+014_003,14,baby,original,data/clips/baby/014_003.wav,"Stack it up right on the shelf, uh Your bitch look familiar I got drip all everywhere",9.546,train
+014_004,14,baby,original,data/clips/baby/014_004.wav,"I got cash all everywhere I'ma do this by myself, uh, yeah On the jet by, by myself, uh, yeah",8.606,train
+014_005,14,baby,original,data/clips/baby/014_005.wav,"I touch down and get my fingers wet, uh, yeah, uh My bitch got that GOAT head",5.043,train
+014_006,14,baby,original,data/clips/baby/014_006.wav,"Riding 'round on moped, uh My bitch off the Percocet Pop that bean and count them deads, uh",8.606,train
+014_007,14,baby,original,data/clips/baby/014_007.wav,"Yeah, she suck me, I can't feel my legs, yeah My bitch yucky, she don't use no hands, hold up Dance floor with the diamonds dancin', uh, yeah, uh",9.286,train
+014_008,14,baby,original,data/clips/baby/014_008.wav,"Dance floor with the diamonds dancin', uh, yeah, yeah That's why you cop by them bags, uh In L.A. I smoke that gas, uh",9.906,train
+014_009,14,baby,original,data/clips/baby/014_009.wav,"That bitch with you, she gave you back I fucked that bitch, then gave her back, uh I nut on her, she make me 'lax",8.125,train
+014_010,14,baby,original,data/clips/baby/014_010.wav,"Your bitch right, she got it clapped You can die 'bout yours, boy, you get clapped I took that lil' boy right off of the map",8.025,train
+014_011,14,baby,original,data/clips/baby/014_011.wav,"We killed them boys right here, right in the trap I love my lean, I fucked around, relapsed I fucked that bitch, he runnin' 'round in laps",8.585,train
+014_012,14,baby,original,data/clips/baby/014_012.wav,"You touch down in my city, you better tap That bitch 'round here, she know she gotta tap I seen that bitch ridin' 'round in Nudy 'Cat, huh",9.346,train
+014_013,14,baby,original,data/clips/baby/014_013.wav,"That bitch with me and now she on that pack I'm on Southside and I'm weighin' the crack I'm on Southside, yeah, hand on the gat",9.246,train
+014_014,14,baby,original,data/clips/baby/014_014.wav,"I'm on Southside every day with blatt, uh I'm on Southside, yeah, yeah, yeah, yeah Too much lean, yeah, uh, too much ice, hold up",9.366,train
+014_015,14,baby,original,data/clips/baby/014_015.wav,"Too much lean, yeah, uh, too much ice, hold up, uh",3.442,train
+014_016,14,baby,original,data/clips/baby/014_016.wav,"Too much lean, uh, yeah, too much ice, hold up, yeah",3.242,train
+015_000,15,baby,original,data/clips/baby/015_000.wav,Wake up in the morning and know I gotta do this shit,5.463,train
+015_001,15,baby,original,data/clips/baby/015_001.wav,"Yeah, uh, yeah, yeah",3.002,train
+015_002,15,baby,original,data/clips/baby/015_002.wav,"I drop my demons off, clear my mind",2.822,train
+015_003,15,baby,original,data/clips/baby/015_003.wav,"All these niggas, they cap 'round here, they stay lyin'",3.402,train
+015_004,15,baby,original,data/clips/baby/015_004.wav,"We ain't got time I drop my demons off , clear my mind",4.363,train
+015_005,15,baby,original,data/clips/baby/015_005.wav,"Ridin' 'round town with a bad ass bitch , she a dime",10.387,train
+015_006,15,baby,original,data/clips/baby/015_006.wav,"All these niggas, they cap 'round here , they stay lyin' We ain't got time",9.907,train
+015_007,15,baby,original,data/clips/baby/015_007.wav,"I drop my demons off, clear my mind",5.263,train
+015_008,15,baby,original,data/clips/baby/015_008.wav,"Ridin' 'round town with a bad ass bitch, she a dime",8.546,train
+015_009,15,baby,original,data/clips/baby/015_009.wav,"All these niggas, they cap 'round here, they stay lyin' We ain't got time",8.086,train
+015_010,15,baby,original,data/clips/baby/015_010.wav,"I drop my demons off , clear my mind",4.663,train
+015_011,15,baby,original,data/clips/baby/015_011.wav,"Ridin' 'round town with a bad ass bitch , she a dime",6.545,train
+015_012,15,baby,original,data/clips/baby/015_012.wav,"All these niggas, they cap 'round here , they stay lyin'",5.664,train
+015_013,15,baby,original,data/clips/baby/015_013.wav,"My bitch bitin', hold up These niggas been bitin', yeah",6.925,train
+015_014,15,baby,original,data/clips/baby/015_014.wav,"But my diamonds keep bitin', uh These hoes be bitin', hold up",9.887,train
+015_015,15,baby,original,data/clips/baby/015_015.wav,"These niggas be bitin', hold up, hold up Bitch, I'm the bomb, yeah, Bin Laden",7.905,train
+015_016,15,baby,original,data/clips/baby/015_016.wav,"Got a bitch hittin' the line right now, yeah, say she got molly, uh, yeah Sour, yeah, I don't do sour",8.946,train
+015_017,15,baby,original,data/clips/baby/015_017.wav,"OG, you know me, yeah It's cold outside, I need a long sleeve, yeah",8.566,train
+015_018,15,baby,original,data/clips/baby/015_018.wav,"Ballin' on your ho like Kobe, uh Dunkin' on your ho like no B",5.424,train
+015_019,15,baby,original,data/clips/baby/015_019.wav,"Bald head like Ginóbili Piru, watch my nose bleed",7.745,train
+015_020,15,baby,original,data/clips/baby/015_020.wav,That boy dead,2.722,train
+015_021,15,baby,original,data/clips/baby/015_021.wav,"Turnin' your head Take your bread We ain't got time I drop my demons off, clear my mind",8.246,train
+015_022,15,baby,original,data/clips/baby/015_022.wav,"All these niggas, they cap 'round here, they stay lyin' We ain't got time I drop my demons off , clear my mind",9.646,train
+015_023,15,baby,original,data/clips/baby/015_023.wav,"All these niggas, they cap 'round here , they stay lyin'",10.447,train
+021_000,21,baby,original,data/clips/baby/021_000.wav,"I'm on the X, I'm on the codeine I'm on the X, I'm on the codeine I'm on the X, I'm on the codeine",8.726,train
+021_001,21,baby,original,data/clips/baby/021_001.wav,"I'm on the X, I'm on the codeine",3.022,train
+021_002,21,baby,original,data/clips/baby/021_002.wav,"We on X, we on codeine We on X, we on codeine We on X, we on codeine",8.765,train
+021_003,21,baby,original,data/clips/baby/021_003.wav,I just broke up with my bitch I done fell in love with Act',4.903,train
+021_004,21,baby,original,data/clips/baby/021_004.wav,And I pulled up with them sticks He gon' lose his last breath Racks on my baby,7.805,train
+021_005,21,baby,original,data/clips/baby/021_005.wav,I just smashed an opp bitch Now I got her on some up shit,7.905,train
+021_006,21,baby,original,data/clips/baby/021_006.wav,"'Bout to pop these pills, tryna chop this molly, hold up I'ma be leanin' right in the lobby I just seen that bitch at the airport",8.845,train
+021_007,21,baby,original,data/clips/baby/021_007.wav,"I smoked that bitch just like a Newport I'm on the X, I'm on the codeine",7.585,train
+021_008,21,baby,original,data/clips/baby/021_008.wav,"I'm on the X, I'm on the codeine I'm on the X, I'm on the codeine",6.964,train
+021_009,21,baby,original,data/clips/baby/021_009.wav,"I'm on the X, I'm on the codeine",8.425,train
+021_010,21,baby,original,data/clips/baby/021_010.wav,"We on X, we on codeine We on X, we on codeine I'm on the X, I'm on the codeine",9.586,train
+021_011,21,baby,original,data/clips/baby/021_011.wav,"I'm on the X, I'm on the codeine I'm on the X, I'm on the codeine",10.146,train
+021_012,21,baby,original,data/clips/baby/021_012.wav,"I'm on the X, I'm on the codeine",6.824,train
+021_013,21,baby,original,data/clips/baby/021_013.wav,"Codeine, uh , codeine, uh Codeine, uh , codeine, uh",7.005,train
+021_014,21,baby,original,data/clips/baby/021_014.wav,"I got a lean gut, I got some Marni on I got the cocaine , codeine, uh",9.546,train
+021_015,21,baby,original,data/clips/baby/021_015.wav,"I'm on the X, I'm on the codeine",4.963,train
+021_016,21,baby,original,data/clips/baby/021_016.wav,"I'm on the X, I'm on the codeine",7.265,train
+021_017,21,baby,original,data/clips/baby/021_017.wav,"I'm on the X, I'm on the codeine",7.365,train
+021_018,21,baby,original,data/clips/baby/021_018.wav,"I'm on the X, I'm on the codeine We on X, we on codeine",7.545,train
+021_019,21,baby,original,data/clips/baby/021_019.wav,"We on X, we on codeine",7.805,train
+021_020,21,baby,original,data/clips/baby/021_020.wav,"We on X, we on codeine",6.064,train
+021_021,21,baby,original,data/clips/baby/021_021.wav,"We on X, we on codeine",7.324,train
+022_000,22,baby,original,data/clips/baby/022_000.wav,"Whole lotta bags, whole lotta cash",7.984,train
+022_001,22,baby,original,data/clips/baby/022_001.wav,"Whole lotta hoes, whole lotta ass",3.903,train
+022_002,22,baby,original,data/clips/baby/022_002.wav,"Gotta wave my flag, hold up Got a bitch in the back, yeah",4.003,train
+022_003,22,baby,original,data/clips/baby/022_003.wav,"Clapped his bitch, hold up, uh AP wrist, hold up, uh Too much gas, hold up, uh Take this pic, yeah Swag for days, hold up",9.266,train
+022_004,22,baby,original,data/clips/baby/022_004.wav,"Plays on plays, hold up, uh J's on J's, hold up Bag full of haze, hold up In the back with your bitch, hold up",7.485,train
+022_005,22,baby,original,data/clips/baby/022_005.wav,"You gotta let shawty in Make shawty top-ten, hold up I made a bitch count ten, hold up",5.823,train
+022_006,22,baby,original,data/clips/baby/022_006.wav,"On the block with the D on Hellcat look neon Tryna see what we on Told that bitch to put the V on Dripped down, got the flee on",8.665,train
+022_007,22,baby,original,data/clips/baby/022_007.wav,"I got these hoes on VLONE Got a girl with the neon, huh Everything all neon And she rockin' all neon And she wearin' all neon",9.606,train
+022_008,22,baby,original,data/clips/baby/022_008.wav,And my swag so beyond Put the bag on a peon,4.102,train
+022_009,22,baby,original,data/clips/baby/022_009.wav,"Whole lotta bags, whole lotta cash",6.184,train
+022_010,22,baby,original,data/clips/baby/022_010.wav,"Whole lotta hoes, whole lotta ass",4.723,train
+022_011,22,baby,original,data/clips/baby/022_011.wav,"Gotta wave my flag, hold up Got a bitch in the back, yeah Play with them racks, yeah Iced-out plaque, yeah Heart attack, yeah, yeah",9.566,train
+022_012,22,baby,original,data/clips/baby/022_012.wav,"Clapped his bitch, hold up, uh AP wrist, hold up, uh Too much gas, hold up, uh Take this pic, yeah",7.505,train
+029_000,29,baby,original,data/clips/baby/029_000.wav,I got Prada on my ass,15.69,train
+029_001,29,baby,original,data/clips/baby/029_001.wav,"Get you bodied for a pack Big-ass Draco, big-ass SIG I just made her swallow my kids Big-ass Draco, big-ass SIG I fucked this bitch, we made a flick",9.146,train
+029_002,29,baby,original,data/clips/baby/029_002.wav,"I'ma smoke me an opp just like a cig I'ma cut that bitch, she not my kin Tryna fuck two hoes, I think they twins",5.783,train
+029_003,29,baby,original,data/clips/baby/029_003.wav,Got a baddie and she diehard I'm 'bout to blast this ho I got Prada on my ass,10.066,train
+029_004,29,baby,original,data/clips/baby/029_004.wav,"Big-ass Draco, big-ass SIG I just made her swallow my kids",4.543,train
+029_005,29,baby,original,data/clips/baby/029_005.wav,"Bentleys and Lambs Bentleys and Lambs, Bentleys and Lambs I'm in this bitch, huh RIP Yams, RIP Yams And I'm in my closet, yeah I'm 'bout to fuck on a project bitch",9.566,train
+029_006,29,baby,original,data/clips/baby/029_006.wav,"Got a 'K and a SIG, might slide on the bitch Two-fifty in cash, we ain't playin' with a bitch Two-fifty in the bag, I ain't playin' with a bitch Yeah, and Carti a diva, uh Yeah, this Vivienne Westwood",8.686,train
+029_007,29,baby,original,data/clips/baby/029_007.wav,"Yeah, your bitch is a eater, uh Yeah, I swear that that top good Big FN, it's a blicky, blicky, blicky",5.423,train
+029_008,29,baby,original,data/clips/baby/029_008.wav,"She wanna hear Carti all on her speakers, hold up, yeah I smoke my weed, I smoke my reefer, hold up",6.924,train
+029_009,29,baby,original,data/clips/baby/029_009.wav,"I pour the lean, I'm on the liter, huh, huh",3.162,train
+029_010,29,baby,original,data/clips/baby/029_010.wav,"Yeah, big heartagram on the tattoo",2.341,train
+029_011,29,baby,original,data/clips/baby/029_011.wav,"All red suit like Deadpool You paying for pussy, I don't pay, fool Iced-out wrist and it cost two",9.826,train
+029_012,29,baby,original,data/clips/baby/029_012.wav,"I want that motherfucker dead, hold up I want an apology You cannot talk to me",7.505,train
+029_013,29,baby,original,data/clips/baby/029_013.wav,"You cannot lie to me I got Prada on my ass I got slimes, they pull up fast",7.685,train
+029_014,29,baby,original,data/clips/baby/029_014.wav,"Get you bodied for a pack Big-ass Draco, big-ass SIG I just made her swallow my kids I just made her swallow my…",8.825,train
+029_015,29,baby,original,data/clips/baby/029_015.wav,"I just made her swallow my kids Big-ass Draco, big-ass SIG Big-ass Draco, big-ass SIG",9.366,train
+029_016,29,baby,original,data/clips/baby/029_016.wav,"Bentleys and Lambs Bentleys and Lambs, Bentleys and Lambs I'm in this bitch, huh RIP Yams, RIP Yams And I'm in my closet, yeah I'm 'bout to fuck on a project bitch",9.526,train
+029_017,29,baby,original,data/clips/baby/029_017.wav,"Got a K and a SIG, might slide on the bitch Two-fifty in cash, we ain't playin' with a bitch Two-fifty in the bag, I ain't playin' with a bitch Yeah, and Carti a diva, uh Yeah, this Vivienne Westwood",8.706,train
+029_018,29,baby,original,data/clips/baby/029_018.wav,"Kicking shit, bitch, yeah, nigga, like FIFA, hol' up I got Prada on my ass",9.586,train
+029_019,29,baby,original,data/clips/baby/029_019.wav,"Get you bodied for a pack Big-ass Draco, big-ass SIG I just made her swallow my kids",5.843,train
+030_000,30,baby,original,data/clips/baby/030_000.wav,"Yeah, I started from nothin', I started from nothin', yeah, yeah",7.204,train
+030_001,30,baby,original,data/clips/baby/030_001.wav,"These bitches be fuckin', these bitches be fuckin', yeah",6.905,train
+030_002,30,baby,original,data/clips/baby/030_002.wav,"These niggas keep talkin', these niggas be rattin', yeah, yeah",8.906,train
+030_003,30,baby,original,data/clips/baby/030_003.wav,"I pull the stick out and these bitches be gunnin', yeah, yeah",12.308,train
+030_004,30,baby,original,data/clips/baby/030_004.wav,"I ran up that check just like Nike, yeah",8.285,train
+030_005,30,baby,original,data/clips/baby/030_005.wav,"I'm fuckin' his bitch, I'm fuckin' your bitch",5.663,train
+030_006,30,baby,original,data/clips/baby/030_006.wav,"She ridin' the dick like a bike, yeah",6.004,train
+030_007,30,baby,original,data/clips/baby/030_007.wav,"I know that these bitchеs not right, yeah",5.864,train
+030_008,30,baby,original,data/clips/baby/030_008.wav,"The Glock in my jeans, yеah, they tight, yeah",7.044,train
+030_009,30,baby,original,data/clips/baby/030_009.wav,I told the bitch that it's on sight,6.884,train
+030_010,30,baby,original,data/clips/baby/030_010.wav,"I got that bitch out, took a flight",8.025,train
+030_011,30,baby,original,data/clips/baby/030_011.wav,"I got that bitch out, took a plane, uh, yeah",8.986,train
+030_012,30,baby,original,data/clips/baby/030_012.wav,"Shawty like a bomb, like dynamite",5.143,train
+030_013,30,baby,original,data/clips/baby/030_013.wav,"...Okay, okay, okay",3.422,train
+030_014,30,baby,original,data/clips/baby/030_014.wav,"Don't get me confused with that other nigga, I swear that's nothin'",12.269,train
+030_015,30,baby,original,data/clips/baby/030_015.wav,"I be geeked as fuck, I swear to God, I ain't got no gravity",15.29,train
+030_016,30,baby,original,data/clips/baby/030_016.wav,I be flexin' on these fuck niggas who used to flex on me,12.388,train
+030_017,30,baby,original,data/clips/baby/030_017.wav,"I got three hoes, just like Destiny's Child, yeah",9.547,train
+030_018,30,baby,original,data/clips/baby/030_018.wav,I got these hoes goin' wild,5.303,train
+030_019,30,baby,original,data/clips/baby/030_019.wav,I'm fuckin' these hoes like it's goin' out of style,13.549,train
+030_020,30,baby,original,data/clips/baby/030_020.wav,Fuckin' these hoes like it's goin' out of style,13.569,train
+030_021,30,baby,original,data/clips/baby/030_021.wav,"Uh, I got these hoes goin' wild",2.461,train
+030_022,30,baby,original,data/clips/baby/030_022.wav,"Yeah, I got these hoes goin' wild ... ‎",10.107,train
+033_000,33,baby,original,data/clips/baby/033_000.wav,"Woah, blatt Yeah, uh",5.604,train
+033_001,33,baby,original,data/clips/baby/033_001.wav,"Came in that bih wit' my friend Came in that bih wit' lil' Ian, hol' up Me and my boy got bands Came in that bih wit' lil' Bari, hol' up I took a ho outside",9.626,train
+033_002,33,baby,original,data/clips/baby/033_002.wav,"Came in that bih wit' lil' Rock, uh Came in that bih with two Glocks",4.043,train
+033_003,33,baby,original,data/clips/baby/033_003.wav,"I'm tryna see how the fuck niggas think they flyer than me, hold up I'm tryna see how the fuck niggas think they stylish",7.765,train
+033_004,33,baby,original,data/clips/baby/033_004.wav,"I fucked a white bih, yеah, and the bitch name Molly You don't have to translate I got that big bank, hold up",9.467,train
+033_005,33,baby,original,data/clips/baby/033_005.wav,"We got the big bank, hold up I got them big racks, hold up I cannot chit-chat, yeah I'm in that 'Bach, 'Bach, yeah I got a 'Bach, 'Bach",9.586,train
+033_006,33,baby,original,data/clips/baby/033_006.wav,Countin' my backends Dealin' that Becky I flex on these bitches,8.946,train
+033_007,33,baby,original,data/clips/baby/033_007.wav,"I flex on these bitches I painted my dreads I painted my bitch I painted the Lamb' I painted the shit , uh",9.526,train
+033_008,33,baby,original,data/clips/baby/033_008.wav,"I painted my nails, uh I'm a pretty lil' bih, uh",4.462,train
+033_009,33,baby,original,data/clips/baby/033_009.wav,"Came in that bih wit' my friend Came in that bih wit' lil' Ian, hol' up Me and my boy got bands Came in that bih wit' lil' Bari, hol' up I took a ho outside",9.626,train
+033_010,33,baby,original,data/clips/baby/033_010.wav,"Came in that bih wit' lil' Rock, uh Came in that bih with two Glocks",4.063,train
+033_011,33,baby,original,data/clips/baby/033_011.wav,"I'm tryna see how the fuck niggas think they flyer than me, hold up I'm tryna see how the fuck niggas think they stylish",8.005,train
+033_012,33,baby,original,data/clips/baby/033_012.wav,"I fucked a bih in the backseat, yeah, I'm on molly",3.582,train
+033_013,33,baby,original,data/clips/baby/033_013.wav,"I fucked a white bih, yeah, and the bitch name Molly",27.879,train
+035_000,35,baby,original,data/clips/baby/035_000.wav,"No lie And that's no lie And that's no lie, oh my, oh my That's no lie, oh nah, oh nah",10.167,train
+035_001,35,baby,original,data/clips/baby/035_001.wav,"That's no lie, yeah, yeah, yeah, yeah Ooh, and that's no lie, oh my, oh my",5.804,train
+035_002,35,baby,original,data/clips/baby/035_002.wav,"That's no lie, yeah, yeah, yeah, yeah, ooh",5.824,train
+035_003,35,baby,original,data/clips/baby/035_003.wav,"First off, first off, first off The watch",3.622,train
+035_004,35,baby,original,data/clips/baby/035_004.wav,"Dimebag, dimebag, dimebags I was down bad, I was down bad Ooh, I was down bad, I was down bad",8.466,train
+035_005,35,baby,original,data/clips/baby/035_005.wav,"Servin' dimebags out my ho's pad I was poppin' shit, I was poppin' shit Play with it, bitch, you get dealt with",8.526,train
+035_006,35,baby,original,data/clips/baby/035_006.wav,"Nine, .45, yeah, it hit, hit Hell yeah, hell yeah, rock shit Rockstar, pop a opp on some pop shit",8.506,train
+035_007,35,baby,original,data/clips/baby/035_007.wav,"All my niggas, all my niggas on some pop shit Ayy, sippin' Wock', ayy, Act', Act', Act' shit",5.924,train
+035_008,35,baby,original,data/clips/baby/035_008.wav,"Huh, Wock' shit Better watch Yeah, yeah",8.166,train
+035_009,35,baby,original,data/clips/baby/035_009.wav,"Got that nine, bitch, nine, ooh Number ine jeans with the red, bitch, uh, ooh Red, red, green, green beam, bitch, yeah, uh",8.005,train
+035_010,35,baby,original,data/clips/baby/035_010.wav,"Better, better eat your green beans, bitch, uh, uh Killer, kill a nigga on the scene, bitch, ooh, ooh Yeah, I love the lean and Celine, bitch, ooh, yeah",9.147,train
+035_011,35,baby,original,data/clips/baby/035_011.wav,"Yeah, I'm off the gas, gasoline, bitch What you mean, lil' bitch? Mean, bitch",5.403,train
+035_012,35,baby,original,data/clips/baby/035_012.wav,"Got a bad-ass bitch I mean a mean-ass bitch, mean bitch",4.223,train
+035_013,35,baby,original,data/clips/baby/035_013.wav,"Yeah, I'm stuntin', ho I'm on some dirty shit, dirty laundry, dirty shit Got a bunch of hoes, yeah, they tryin' to start some shit",7.105,train
+035_014,35,baby,original,data/clips/baby/035_014.wav,"They want to start some shit, huh? What? Freak that, ayy, start some shit, ooh, ooh",7.165,train
+035_015,35,baby,original,data/clips/baby/035_015.wav,"Lay that bitch down, we finna starch this bitch, ooh, ayy",3.483,train
+035_016,35,baby,original,data/clips/baby/035_016.wav,"Hot as hell, arsonist, yeah, what? What? What? Yeah Yeah, I'm on that bitch",5.264,train
+043_000,43,baby,original,data/clips/baby/043_000.wav,"Yeah Bitch, I'm on fire, yeah",11.827,train
+043_001,43,baby,original,data/clips/baby/043_001.wav,You know I'm slimin',22.775,train
+043_002,43,baby,original,data/clips/baby/043_002.wav,"Yeah, yeah, I'm fuckin' that bitch, I'm tryna get in",17.791,train
+043_003,43,baby,original,data/clips/baby/043_003.wav,"Yeah, I'm tryna get down",14.169,train
+039_000,39,deep,original,data/clips/deep/039_000.wav,"Upside-down cross tat' on my neck, shut 'em up, uh, uh Upside-down cross tat' on my neck, shut 'em up",7.985,train
+039_001,39,deep,original,data/clips/deep/039_001.wav,"Upside-down cross tat' on my neck, shut 'em up, uh, uh Upside-down cross tat' on my neck, shut 'em up, uh The Bentley's parked outside My vibe tryna go for a ride",9.786,train
+039_002,39,deep,original,data/clips/deep/039_002.wav,"I put VETEMENTS right on her thighs I put the mask on 'cause I be fried All red, I stay with the Fives All red, we pull up and fire All red, somebody died",8.665,train
+039_003,39,deep,original,data/clips/deep/039_003.wav,"All red, I pour up then drive We done pushed up with them SIGs Just like Madden, you can get blitzed I used to rock Bally's, then I got rich This is a thot, she can't be my bitch, yeah",8.586,train
+039_004,39,deep,original,data/clips/deep/039_004.wav,"This is a thot, she can't be my bitch, yeah I come to your spot, we spray out that bitch",5.123,train
+039_005,39,deep,original,data/clips/deep/039_005.wav,"I come to your spot and I take that shit, hol' up, uh I got the drop, we layin' that bitch, hol' up, hol' up Get a stolen vehicle, drive that bitch, hol' up",9.005,train
+039_006,39,deep,original,data/clips/deep/039_006.wav,"Pushin' yo' block, then we spray 'em, uh Pushin' yo' block, then we spray 'em Somebody send 'em a prayer Somebody send 'em some prayers I got some shit goin' crazy I need a whole 'nother level",9.867,train
+039_007,39,deep,original,data/clips/deep/039_007.wav,I'm on a whole 'nother level I'm a different type of player I'm a different type of player I'm a created player Shawty knew where I was goin' Shawty know I'm a slayer,9.766,train
+039_008,39,deep,original,data/clips/deep/039_008.wav,"Shawty, treat her like mail Fuck a bitch right here Drive the coupe to Rodeo I'm 'bout to give this ho hell Upside-down cross tat' on my neck, shut 'em up, uh, uh",10.046,train
+039_009,39,deep,original,data/clips/deep/039_009.wav,"Upside-down cross tat' on my neck, shut 'em up Upside-down cross tat' on my neck, shut 'em up, uh, uh Upside-down cross tat' on my neck, shut 'em up, uh",10.066,train
+039_010,39,deep,original,data/clips/deep/039_010.wav,"The Bentley's parked outside My vibe tryna go for a ride I put VETEMENTS right on her thighs I put the mask on 'cause I be fried All red, I stay with the Fives All red, we pull up and fire",10.006,train
+039_011,39,deep,original,data/clips/deep/039_011.wav,"All red, somebody died All red, I pour up then drive",3.622,train
+040_000,40,deep,original,data/clips/deep/040_000.wav,"See a pussy nigga outside, I'ma beat his ass, uh",5.904,train
+040_001,40,deep,original,data/clips/deep/040_001.wav,"Self-made nigga right here, got my own bag, hol' up Big 555, schyeah, we too bad, huh Uh, Maybach truck, leg up, gotta ride with the strap",10.047,train
+040_002,40,deep,original,data/clips/deep/040_002.wav,"We heard about you pussy-ass niggas, y'all niggas so cap Uh, caught him at the red store, yeah, that ho ran laps Took his .88, yeah, we took his gat",9.266,train
+040_003,40,deep,original,data/clips/deep/040_003.wav,"Put him in the smoke, he smellin' like 'za, no bap Caught me some hoes, makin' the ho come clap, woah I got slime in this shit, and these diamonds, they water, tap",9.146,train
+040_004,40,deep,original,data/clips/deep/040_004.wav,"Uh, pistol, rocket, fuck around, get clapped Hail-Mary, pussy nigga get stamped, hol' up",7.425,train
+040_005,40,deep,original,data/clips/deep/040_005.wav,"Balenciaga flip-flop for my trap Everybody got Balenci' in my trap Beno pop out, flip the switch like a lamp",10.027,train
+040_006,40,deep,original,data/clips/deep/040_006.wav,"Jump out, pop out, yeah, get took off the map Take off with his switch, I jump off the map Put on for my gang, you know it's no bap",10.047,train
+040_007,40,deep,original,data/clips/deep/040_007.wav,"No bap, no bap Put on for my shit, yeah, no bap Run off with your sh—, yeah, no bap",10.167,train
+040_008,40,deep,original,data/clips/deep/040_008.wav,"Took off with his blick, yeah, no bap",3.422,train
+040_009,40,deep,original,data/clips/deep/040_009.wav,"You try me, you die in this bitch, no, I'm not trippin', no, I'm not trippin' I go Tom Cruise, hol' up, bitch, I'm on a mission, hol' up",6.985,train
+040_010,40,deep,original,data/clips/deep/040_010.wav,"I just been flexin', I just been killin' I just been killin', I just been sh—",5.324,train
+040_011,40,deep,original,data/clips/deep/040_011.wav,"I just been killin' these hoes, woah",2.962,train
+040_012,40,deep,original,data/clips/deep/040_012.wav,"See a pussy nigga outside, I'ma beat his ass, uh",3.662,train
+040_013,40,deep,original,data/clips/deep/040_013.wav,"Self-made nigga right here, got my own bag, hol' up Big 555, schyeah, we too bad, huh Uh, Maybach truck, leg up, gonna ride with the strap",10.026,train
+040_014,40,deep,original,data/clips/deep/040_014.wav,"We heard about you pussy ass niggas, y'all niggas some cap Uh, caught him at the red store, yeah, that ho ran laps",7.365,train
+040_015,40,deep,original,data/clips/deep/040_015.wav,"Took his .88, yeah, we took his gat",5.783,train
+041_000,41,deep,original,data/clips/deep/041_000.wav,"First, I go whip out the boat, no, I can't hit on no brakes My life is out of control, I'm tellin' you, nobody safe I've been livin' my life limbo, my ice, it came with a tray",9.066,train
+041_001,41,deep,original,data/clips/deep/041_001.wav,"I'm so high, I gotta hide my face, this not a rockstar phase I'm a emo thug in my faith Syrup, syrup, syrup, syrup, tell her to go change",7.885,train
+041_002,41,deep,original,data/clips/deep/041_002.wav,"Monkey nuts on me, baby, I got on two chains Roll another blunt and I might motherfuckin' faint Spin on the block, have a pussy nigga stained",9.106,train
+041_003,41,deep,original,data/clips/deep/041_003.wav,"I just put on my boots, I ain't worried 'bout no rain Put a nigga down, Channel 2 front page You was just askin' for some change, now you changed?",9.126,train
+041_004,41,deep,original,data/clips/deep/041_004.wav,"Yeah, I told you, yeah, about that money, shit get strange Fully-loaded Jag, hold up, baby, Jordan paid I put duct tape on my switch, perfect aim",9.146,train
+041_005,41,deep,original,data/clips/deep/041_005.wav,"They can't put me in no genre, baby, 'cause I changed the game We fuckin' on the same ho, but we not the same Disrespect the 5, I put your ass in the food chain",9.947,train
+041_006,41,deep,original,data/clips/deep/041_006.wav,"Bitch keep callin' my phone, she sayin' Ms. Jackson goin' through her brain We was just outside dancin', movin' off molly, feelin' insane I fucked the bitch so nasty, we go Sephora, yeah, then we go Pink",9.367,train
+041_007,41,deep,original,data/clips/deep/041_007.wav,"She not so fuckin' toxic and she care 'bout what I think She's nothin' like no other bitches, she care 'bout what I drink I think she's a fling",7.726,train
+041_008,41,deep,original,data/clips/deep/041_008.wav,"I think she's a playmaker, she should be on my team She should get her a ring Shit, it can't be me, but she can be on the team",7.466,train
+041_009,41,deep,original,data/clips/deep/041_009.wav,"Diamonds, they come out the water, my sock, it come with a rink The Wraith came with the chauffeur, the chauffeur ready to take me",7.085,train
+042_000,42,deep,original,data/clips/deep/042_000.wav,"Ooh, back in high school, I was wearin' Polo",4.102,train
+042_001,42,deep,original,data/clips/deep/042_001.wav,"Had a white bitch like Julz, but she ain't a model",20.955,train
+042_002,42,deep,original,data/clips/deep/042_002.wav,"I'm snatchin' up all the hoes, Mojo Jojo You play with that motherfuckin' 5, we go loco",9.306,train
+042_003,42,deep,original,data/clips/deep/042_003.wav,"I can't believe my eyes, so I wear a Go-Pro Uh, I'm on 285, fuck the po-po I told you, lil' baby, I'm ready, I'm on go-go",8.766,train
+042_004,42,deep,original,data/clips/deep/042_004.wav,"Try to play with my top, I'll hit your soul",4.463,train
+042_005,42,deep,original,data/clips/deep/042_005.wav,"Sticks out the window, woah My arm out the window, ho Swaggin' like Winslow, woah Baby, your wins gettin' low She's a different breed , made her my favorite ho",9.787,train
+042_006,42,deep,original,data/clips/deep/042_006.wav,"I got a house everywhere , but I ain't got a favorite home Changin' my moods all day , and still tryna find my zone Still tryna find my home , they still tryna steal my tone",10.227,train
+042_007,42,deep,original,data/clips/deep/042_007.wav,"Still tryna steal my bitches , they still tryna steal my clothes I been like this, woah, since I was in the womb Flash out, oh my God, he a goon",9.447,train
+042_008,42,deep,original,data/clips/deep/042_008.wav,"Flash out, uh, oh my God, he a goon Flash out, oh my God, he a goon",6.665,train
+042_009,42,deep,original,data/clips/deep/042_009.wav,"Stop callin' my phone like you know me Uh, ice on my neck, two hundred thirty On my own pace, not a hurry",7.365,train
+042_010,42,deep,original,data/clips/deep/042_010.wav,"She a home team type vibe , tell the bitch come and hurry Ride the dick like a Harley , rockstar Makaveli Bad bitch, I make her jerk me",9.366,train
+042_011,42,deep,original,data/clips/deep/042_011.wav,"Fuck it, I'm goin' three for three Stella the Coco iced tea Bitch, I'm rich as fuck, uh, that's why everybody being nice to me",6.664,train
+042_012,42,deep,original,data/clips/deep/042_012.wav,"You can get next , you can get blessed, huh Let me check somethin' , let me shake somethin' You can get next , you can get blessed, huh",9.867,train
+042_013,42,deep,original,data/clips/deep/042_013.wav,"Let me check somethin' , let me shake somethin' I been like this, woah, since I was in the womb Flash out, oh my God, he a goon",8.847,train
+042_014,42,deep,original,data/clips/deep/042_014.wav,"Flash out, oh my God, he a goon Flash out, oh my God, he a goon I been like this, woah, since I was in the womb",9.427,train
+042_015,42,deep,original,data/clips/deep/042_015.wav,"Flash out, oh my God, he a goon Flash out, oh my God, he a goon Flash out, oh my God, he a goon",10.067,train
+006_000,6,normal,original,data/clips/normal/006_000.wav,Yeah,2.942,train
+006_001,6,normal,original,data/clips/normal/006_001.wav,"I'ma go fuck that bitch , I'ma go thrash that bitch",8.906,train
+006_002,6,normal,original,data/clips/normal/006_002.wav,"Shawty gon' suck this dick , shawty gon' suck this dick That's a pull-up bitch , don't make me pull up, bitch I smash that thot, then pull out, bitch, might push to Flacko shit",9.807,train
+006_003,6,normal,original,data/clips/normal/006_003.wav,"Watch me pull up, take your chain, lil' bitch I'm on Deebo lit , I'm on 'migo lit , I'm on kilo lit",7.325,train
+006_004,6,normal,original,data/clips/normal/006_004.wav,"Watch me thrash that bitch, then I pass that bitch Cop the Prada, bitch, get one for the zip Got that Prada bag , got one for my bitch",10.166,train
+006_005,6,normal,original,data/clips/normal/006_005.wav,"Lil' boy hit like blitz , lil' boy, this my bitch She got me mad as shit , so I slapped the bitch I ain't even hop in the coupe , the bitch gon' star at the clique",9.986,train
+006_006,6,normal,original,data/clips/normal/006_006.wav,"Slatt, move like a boss, slatt, move like a boss I get that dope, kilo, yeah, come fuck with the boss",6.564,train
+006_007,6,normal,original,data/clips/normal/006_007.wav,"Smokin' that gas, diesel, yeah, smoke like a boss, yeah She throwin' it back like a Frisbee, yeah, hit like a boss",7.165,train
+006_008,6,normal,original,data/clips/normal/006_008.wav,"I'ma go fuck that bitch , I'ma go thrash that bitch Shawty gon' suck this dick , shawty gon' suck this dick",6.484,train
+006_009,6,normal,original,data/clips/normal/006_009.wav,"I smash that thot, then pull out, bitch, might push to Flacko shit Watch me pull up, take your chain, lil' bitch",5.544,train
+006_010,6,normal,original,data/clips/normal/006_010.wav,"I'm on Deebo lit , I'm on 'migo lit , I'm on kilo lit I go psycho, bitch, watch me sock your bitch",8.646,train
+006_011,6,normal,original,data/clips/normal/006_011.wav,"Watch me thrash that bitch, then I pass that bitch",2.642,train
+006_012,6,normal,original,data/clips/normal/006_012.wav,"I want your thot, I want your broad, yeah, she all on my lot Countin' the knots, all of my ghosts, yeah, head to the loft I got a strap all on my dick, ain't hittin' it raw",10.007,train
+006_013,6,normal,original,data/clips/normal/006_013.wav,"I just left Elliot, Prada bag, ooh, it holdin' the knots, ooh I got a bitch, Rihanna bad, ooh, the bitch got a box",7.144,train
+006_014,6,normal,original,data/clips/normal/006_014.wav,"Fuck that mumblin' shit , fuck that mumblin' shit Bought a crib for my mama off that mumblin' shit Made a mil' off that, uh, off that mumblin' shit",9.907,train
+006_015,6,normal,original,data/clips/normal/006_015.wav,"Made a mil' off that, uh, off that mumblin' shit Bought a crib for mama off that mumblin' shit Fuck that ho, VH1, big ass booty bitch",10.167,train
+006_016,6,normal,original,data/clips/normal/006_016.wav,"I'ma go fuck that bitch , I'ma go thrash that bitch Shawty gon' suck this dick , shawty gon' suck this dick That's a pull-up bitch , don't make me pull up, bitch",10.047,train
+006_017,6,normal,original,data/clips/normal/006_017.wav,"I smash that thot, then pull out, bitch, might push to Flacko shit Watch me pull up, take your chain, lil' bitch",5.504,train
+006_018,6,normal,original,data/clips/normal/006_018.wav,"I'm on Deebo lit , I'm on 'migo lit , I'm on kilo lit I go psycho, bitch, watch me sock your bitch",8.366,train
+006_019,6,normal,original,data/clips/normal/006_019.wav,"Watch me thrash that bitch, then I pass that bitch",3.142,train
+009_000,9,normal,original,data/clips/normal/009_000.wav,"Got my nigga Zorrs in this bitch Blatt, slatt, blatt, slatt, slatt, woah",7.465,train
+009_001,9,normal,original,data/clips/normal/009_001.wav,"Woah, woah, woah, slatt Uh, okay , shawty know what's up",7.405,train
+009_002,9,normal,original,data/clips/normal/009_002.wav,"Shawty want a rockstar, huh Shawty want a Wockstar, okay",6.584,train
+009_003,9,normal,original,data/clips/normal/009_003.wav,"Shawty want a rockstar Uh, okay , shawty know what's up",6.945,train
+009_004,9,normal,original,data/clips/normal/009_004.wav,"Shawty want a rockstar, huh Shawty want a Wockstar, okay",6.584,train
+009_005,9,normal,original,data/clips/normal/009_005.wav,"Shawty want a rockstar Walk in that bih' with my toolie Walk in that bih' with Lil Uzi, ooh These bitches, they bitin' they lip, they choosin', ooh",9.366,train
+009_006,9,normal,original,data/clips/normal/009_006.wav,"Lookin' like groupie Fuckin' that bih' in my coupe, ooh Fuckin' that bih' in the lot, ooh Fucking that bih' in the spot, ooh, uh Polka dot, ooh",8.546,train
+009_007,9,normal,original,data/clips/normal/009_007.wav,"All of these hoes, they mine, ooh All of this jewelry, it mine, ooh",7.465,train
+009_008,9,normal,original,data/clips/normal/009_008.wav,"All of these bitches, they mine, ooh, uh, ooh, uh",9.787,train
+009_009,9,normal,original,data/clips/normal/009_009.wav,"Feel like Big Sean, yeah, ooh",5.584,train
+009_010,9,normal,original,data/clips/normal/009_010.wav,"Look like a don, yeah, ooh",8.646,train
+009_011,9,normal,original,data/clips/normal/009_011.wav,Fuckin' this bitch,7.205,train
+009_012,9,normal,original,data/clips/normal/009_012.wav,I swear she be lying,3.303,train
+009_013,9,normal,original,data/clips/normal/009_013.wav,White on rice Diamonds ice,5.664,train
+009_014,9,normal,original,data/clips/normal/009_014.wav,Came through with the ice,3.843,train
+009_015,9,normal,original,data/clips/normal/009_015.wav,"I'm Lil Boat with the Sprite Lil Boat, dynamite",9.007,train
+009_016,9,normal,original,data/clips/normal/009_016.wav,She gon' blow tonight,2.722,train
+009_017,9,normal,original,data/clips/normal/009_017.wav,"Shawty want a rockstar, huh Shawty want a Wockstar, okay",7.966,train
+009_018,9,normal,original,data/clips/normal/009_018.wav,Shawty want a rockstar,2.781,train
+009_019,9,normal,original,data/clips/normal/009_019.wav,"Uh, okay , shawty know what's up Shawty want a rockstar, huh",8.487,train
+009_020,9,normal,original,data/clips/normal/009_020.wav,"Shawty want a Wockstar, okay Shawty want a rockstar",9.927,train
+010_000,10,normal,original,data/clips/normal/010_000.wav,"Yo, yo, Pi'erre, you wanna come out here? Iced up, ice watch, ice watch Bad bitch, poke it out , poke it out, poke it out",9.766,train
+010_001,10,normal,original,data/clips/normal/010_001.wav,"Bad bitch, poke it out, poke it out, poke it out Fat ass, poke it out, poke it out, poke it out New watch, ice watch, check it out, check it out",10.027,train
+010_002,10,normal,original,data/clips/normal/010_002.wav,"New Glock, my Glock, poke it out, poke it out Air it out, air it out, showin' off, showin' off",6.384,train
+010_003,10,normal,original,data/clips/normal/010_003.wav,"Bad bitch, bad bitch, poke it out, poke it out",13.048,train
+010_004,10,normal,original,data/clips/normal/010_004.wav,"Poke it out, poke it out",7.544,train
+010_005,10,normal,original,data/clips/normal/010_005.wav,"Poke it out, poke it out, poke it out",3.763,train
+010_006,10,normal,original,data/clips/normal/010_006.wav,"Bad bitch, bad bitch, ass fat, uh Poke it out Poke it out Poke it out Poke it out Poke it out Poke it out",10.046,train
+010_007,10,normal,original,data/clips/normal/010_007.wav,"Poke it out Poke it out All of these bitches want Carti now, uh",6.224,train
+010_008,10,normal,original,data/clips/normal/010_008.wav,"All of my bitches, they thought it out, ooh",6.084,train
+010_009,10,normal,original,data/clips/normal/010_009.wav,"Walk in that bitch, then I walk it out",5.104,train
+010_010,10,normal,original,data/clips/normal/010_010.wav,Walk in that bitch with a thirty out,9.026,train
+010_011,10,normal,original,data/clips/normal/010_011.wav,She walk in that bitch with her panties down,10.687,train
+010_012,10,normal,original,data/clips/normal/010_012.wav,Ball on these niggas like Pippen now,7.244,train
+010_013,10,normal,original,data/clips/normal/010_013.wav,Told the lil' bitch to come see me now,11.567,train
+010_014,10,normal,original,data/clips/normal/010_014.wav,All of these bitches wan' see me now,7.385,train
+010_015,10,normal,original,data/clips/normal/010_015.wav,Fuck that lil' bitch with her titties out,9.466,train
+010_016,10,normal,original,data/clips/normal/010_016.wav,I know you see me on the TV now,5.083,train
+010_017,10,normal,original,data/clips/normal/010_017.wav,Carti be lookin' like billionaire,5.503,train
+010_018,10,normal,original,data/clips/normal/010_018.wav,"I'ma go fuck on a billionaire House in the hills All of my bitches, they gettin' it",10.226,train
+010_019,10,normal,original,data/clips/normal/010_019.wav,"Pop a lil' pill Then I go get it Ice watch, ice watch",6.824,train
+010_020,10,normal,original,data/clips/normal/010_020.wav,"Bad bitch, poke it out , poke it out, poke it out Bad bitch, poke it out, poke it out, poke it out",8.605,train
+010_021,10,normal,original,data/clips/normal/010_021.wav,"Fat ass, poke it out, poke it out, poke it out",4.703,train
+010_022,10,normal,original,data/clips/normal/010_022.wav,"New watch, ice watch, check it out, check it out",7.945,train
+010_023,10,normal,original,data/clips/normal/010_023.wav,"New Glock, my Glock, poke it out, poke it out",8.365,train
+010_024,10,normal,original,data/clips/normal/010_024.wav,"Air it out, air it out, showin' off, showin' off",7.985,train
+010_025,10,normal,original,data/clips/normal/010_025.wav,"Bad bitch, bad bitch, poke it out, poke it out",7.265,train
+010_026,10,normal,original,data/clips/normal/010_026.wav,"Poke it out , poke it out Poke it out, poke it out, poke it out",6.664,train
+010_027,10,normal,original,data/clips/normal/010_027.wav,"Bad bitch, bad bitch, ass fat Bad bitch, bad bitch, ass fat Ice watch, ice watch",9.666,train
+010_028,10,normal,original,data/clips/normal/010_028.wav,"Bad bitch, poke it out, poke it out, poke it out Bad bitch, poke it out, poke it out, poke it out",7.224,train
+010_029,10,normal,original,data/clips/normal/010_029.wav,"Fat ass, poke it out, poke it out, poke it out New watch, ice watch, check it out, check it out New Glock, my Glock, poke it out, poke it out",9.626,train
+010_030,10,normal,original,data/clips/normal/010_030.wav,"Air it out, air it out, showin' off, showin' off Bad bitch, bad bitch, poke it out, poke it out Poke it out , poke it out",9.205,train
+010_031,10,normal,original,data/clips/normal/010_031.wav,"Poke it out, poke it out, poke it out Bad bitch, bad bitch, ass fat Bad bitch, bad bitch, ass fat",9.846,train
+011_000,11,normal,original,data/clips/normal/011_000.wav,"I fell in love, fell in love But that's okay 'cause we in love Oh my God, I fell in love",9.246,train
+011_001,11,normal,original,data/clips/normal/011_001.wav,"I fell in love with the love Show me love, I give you love Fell in love, I fell in love",8.426,train
+011_002,11,normal,original,data/clips/normal/011_002.wav,"I want in for the love Just show me love, just show me love I fell in love, I fell in love",9.506,train
+011_003,11,normal,original,data/clips/normal/011_003.wav,"And that's okay 'cause I'm in love We in that bed, give me head I want that just to stay",8.405,train
+011_004,11,normal,original,data/clips/normal/011_004.wav,"Close your eye, don't shed no tear Keep it dark, close the shade I'm off the pills, you on that lean",8.546,train
+011_005,11,normal,original,data/clips/normal/011_005.wav,"You fuck me slowly, uh, girl, do your thing Let's take some pictures, let's take some scenes, huh Playboy, huh, magazine, huh",9.066,train
+011_006,11,normal,original,data/clips/normal/011_006.wav,"She got her panties off with no tee, huh She got her titties out, she wanna tease, huh She tatted up now, I see you see, huh",8.845,train
+011_007,11,normal,original,data/clips/normal/011_007.wav,"You know I want that, bitch, I wanna eat, I eat I wanna lick it up, I wanna fuckin' eat I wanna freeze you up, I want them diamonds blingin'",8.906,train
+011_008,11,normal,original,data/clips/normal/011_008.wav,"I want it all on you, I want you all on me, ooh",4.483,train
+011_009,11,normal,original,data/clips/normal/011_009.wav,"I fell in love, fell in love But that's okay 'cause we in love",9.205,train
+011_010,11,normal,original,data/clips/normal/011_010.wav,"Oh my God, I fell in love I fell in love with the love Show me love, I give you love",9.786,train
+011_011,11,normal,original,data/clips/normal/011_011.wav,"Fell in love, I fell in love",6.805,train
+011_012,11,normal,original,data/clips/normal/011_012.wav,I want in for the love,6.564,train
+011_013,11,normal,original,data/clips/normal/011_013.wav,"Just show me love, just show me love",20.293,train
+011_014,11,normal,original,data/clips/normal/011_014.wav,"I fell in love, fell in love",5.264,train
+011_015,11,normal,original,data/clips/normal/011_015.wav,But that's okay 'cause we in love,7.464,train
+011_016,11,normal,original,data/clips/normal/011_016.wav,"Oh my God, I fell in love",5.164,train
+011_017,11,normal,original,data/clips/normal/011_017.wav,I fell in love with the love,6.404,train
+011_018,11,normal,original,data/clips/normal/011_018.wav,"Show me love, I give you love",9.086,train
+011_019,11,normal,original,data/clips/normal/011_019.wav,"Fell in love, I fell in love",4.923,train
+011_020,11,normal,original,data/clips/normal/011_020.wav,"I want in for the love Just show me love, just show me love",9.246,train
+011_021,11,normal,original,data/clips/normal/011_021.wav,"I fell in love, I fell in love And that's okay 'cause I'm in love",6.644,train
+023_000,23,normal,original,data/clips/normal/023_000.wav,One thing I hate the most Is some friendly-ass niggas Some friendly-ass niggas Some friendly-ass niggas Some friendly-ass niggas,8.765,train
+023_001,23,normal,original,data/clips/normal/023_001.wav,Them niggas not with us Them niggas not with us,4.703,train
+023_002,23,normal,original,data/clips/normal/023_002.wav,"I told my brother yesterday, uh I had every chance to sign all the young niggas But I was in my bag",7.765,train
+023_003,23,normal,original,data/clips/normal/023_003.wav,"I was fuckin' with Lil Keed when he made lil' ""Blicky"" And I thought I had Pi'erre, but the label tricked me They tried to turn me into a white boy, but I'm not Lil Dicky",9.527,train
+023_004,23,normal,original,data/clips/normal/023_004.wav,"I remember I used to follow KEY! and ManMan Savage Ridin' 'round the hood, I was ridin' with the ratchet Lil TJ was my shooter, but they turned that boy against me",9.966,train
+023_005,23,normal,original,data/clips/normal/023_005.wav,"But OG said, ""Hold that shit down,"" so I ain't trippin' I was in Paris when Offset and Uzi started hittin' And I had to stay out that shit because that ain't none my business",9.707,train
+023_006,23,normal,original,data/clips/normal/023_006.wav,I just worry 'bout me I just worry 'bout me,5.023,train
+023_007,23,normal,original,data/clips/normal/023_007.wav,"I gotta worry 'bout me Why? , oh",6.804,train
+023_008,23,normal,original,data/clips/normal/023_008.wav,I'm not friendly at all I don't even want these niggas on my song,7.404,train
+023_009,23,normal,original,data/clips/normal/023_009.wav,"I don't even need these niggas on my song I don't rap, I write poems If you think you an ape, bitch, then I'm King Kong",9.346,train
+023_010,23,normal,original,data/clips/normal/023_010.wav,"If you know you great, bitch, then this your song We are great",5.543,train
+023_011,23,normal,original,data/clips/normal/023_011.wav,"The greatest, yeah We are great The greatest",7.124,train
+023_012,23,normal,original,data/clips/normal/023_012.wav,When you not gang You turn into a hater,4.363,train
+023_013,23,normal,original,data/clips/normal/023_013.wav,"Know your gang, know your gang Know your gang, know your gang",5.003,train
+023_014,23,normal,original,data/clips/normal/023_014.wav,"Know your gang, know your gang One thing I hate the most",4.963,train
+023_015,23,normal,original,data/clips/normal/023_015.wav,One thing I hate the most Is some friendly-ass niggas Some friendly-ass niggas Some friendly-ass niggas Some friendly-ass niggas,9.086,train
+023_016,23,normal,original,data/clips/normal/023_016.wav,Them niggas not with us Them niggas not with us,4.783,train
+023_017,23,normal,original,data/clips/normal/023_017.wav,Them niggas not with us,3.262,train
+024_000,24,normal,original,data/clips/normal/024_000.wav,"Push Push Ride 'round town with the Draco, bih",4.423,train
+024_001,24,normal,original,data/clips/normal/024_001.wav,"I got a Draco in my bookbag, lil' bitch That motherfucker got a kickback on it That motherfucker got a kickback on it",9.267,train
+024_002,24,normal,original,data/clips/normal/024_002.wav,"And I put this on Onyx, I'ma leave my opp in the cement",2.542,train
+024_003,24,normal,original,data/clips/normal/024_003.wav,"We gon' push up, bitch, lil' bitch We gon' push up, bitch, lil' bitch And I'm takin' shit Ain't no reasonin' , ain't no fixin' shit",7.846,train
+024_004,24,normal,original,data/clips/normal/024_004.wav,"Every day my birthday, so I made a wish Every day my birthday, so she suck my dick Right now , right now",9.206,train
+024_005,24,normal,original,data/clips/normal/024_005.wav,"Push up Push up, yeah Push up",4.403,train
+025_000,25,normal,original,data/clips/normal/025_000.wav,What? What? What? What?,2.362,train
+025_001,25,normal,original,data/clips/normal/025_001.wav,"I told my boy, ""Go roll like ten blunts for me"" I told my boy, ""Go roll like ten blunts for me"" I'm tryna get high 'til I can't feel nothin'",9.366,train
+025_002,25,normal,original,data/clips/normal/025_002.wav,I'm tryna get high 'til I can't feel nothin' I could fall out the sky and I still won't feel nothin' I could fall out the sky and I still won't feel nothin',10.047,train
+025_003,25,normal,original,data/clips/normal/025_003.wav,"I'm way too high , woah , woah I'm way too high , woah, woah",7.244,train
+025_004,25,normal,original,data/clips/normal/025_004.wav,"I'm way too high , woah , woah I'm way too high , woah , woah I'm way too high",9.326,train
+025_005,25,normal,original,data/clips/normal/025_005.wav,Wake up It's the first of the month I brush my teeth and count up,7.805,train
+025_006,25,normal,original,data/clips/normal/025_006.wav,I let my bitch roll my blunt I'm 'bout to dirty my cup Pour up some lean and get stuck,10.146,train
+025_007,25,normal,original,data/clips/normal/025_007.wav,"I make her scream when we fuck I don't drive R8s, I don't like those I drive the Daytona and I tinted the windows",9.186,train
+025_008,25,normal,original,data/clips/normal/025_008.wav,"Can't fuck with nobody , not even my shadow I got on Ed Hardy , she got on stilettos She my best friend , yeah, we not a couple",10.047,train
+025_009,25,normal,original,data/clips/normal/025_009.wav,"She a rockstar , she a sex symbol The way she do that shit , she make it look simple The way she do that shit , she make it look simple",9.947,train
+025_010,25,normal,original,data/clips/normal/025_010.wav,"Baby, tell me what you wanna do",2.562,train
+025_011,25,normal,original,data/clips/normal/025_011.wav,"Tell me everybody you took to this room I gotta know who you fuck, fucked in this room",5.623,train
+025_012,25,normal,original,data/clips/normal/025_012.wav,"I gotta know who you fucked in this room I gotta know who you fucked in this room Can't trust no bitch , can't trust these niggas",8.586,train
+025_013,25,normal,original,data/clips/normal/025_013.wav,"Yeah, in love with my money , in love with my pistols In love with my bitch , I think she my bitch I know she suck dick , I know she not shit",9.907,train
+025_014,25,normal,original,data/clips/normal/025_014.wav,"I been thinkin' 'bout it , finna cut off that bitch She don't cook, she don't clean , but she want Ruth Chris I don't even like to hug , I don't even like to kiss",9.826,train
+025_015,25,normal,original,data/clips/normal/025_015.wav,"I just pat her on the ass , and tell her, ""Good shit"" I just walked in my pad , paparazzi at the fence I'm 'bout to pour up some red And shawty gon' roll up some shit",9.706,train
+025_016,25,normal,original,data/clips/normal/025_016.wav,And shawty gon' roll up some shit,2.501,train
+025_017,25,normal,original,data/clips/normal/025_017.wav,"I told my boy, ""Go roll like ten blunts for me"" I told my boy, ""Go roll like ten blunts for me"" I'm tryna get high 'til I can't feel nothin'",10.087,train
+025_018,25,normal,original,data/clips/normal/025_018.wav,I'm tryna get high 'til I can't feel nothin' I could fall out the sky and I still won't feel nothin' I could fall out the sky and I still won't feel nothin',10.027,train
+025_019,25,normal,original,data/clips/normal/025_019.wav,"I'm way too high , woah , woah I'm way too high , woah, woah, woah",6.885,train
+025_020,25,normal,original,data/clips/normal/025_020.wav,"I'm way too high , woah, woah, woah",3.462,train
+025_021,25,normal,original,data/clips/normal/025_021.wav,"What? What? What? I'm so high, man, I can't even feel shit",6.384,train
+026_000,26,normal,original,data/clips/normal/026_000.wav,"Like, I'm too lit, like, oh my god",2.561,train
+026_001,26,normal,original,data/clips/normal/026_001.wav,"Got me thinkin' so deep, I'm in my conscience",2.482,train
+026_002,26,normal,original,data/clips/normal/026_002.wav,"Got me doin' these drugs, they help me balance I ain't tryna blame you, but this shit a challenge",6.124,train
+026_003,26,normal,original,data/clips/normal/026_003.wav,"My life so fast, I need me a down bitch Anarchy tatted under my armpit",6.084,train
+026_004,26,normal,original,data/clips/normal/026_004.wav,Don't make me start a fuckin' riot Sometimes this shit get so excitin',6.184,train
+026_005,26,normal,original,data/clips/normal/026_005.wav,"We ridin' 'round, we startin' riots We rob the bank 'cause we want profit We took our share and kept it solid",9.786,train
+026_006,26,normal,original,data/clips/normal/026_006.wav,We took that route 'cause we about it,2.382,train
+026_007,26,normal,original,data/clips/normal/026_007.wav,"Say you catchin' them bodies, I highly doubt it My boys shot at them niggas and he rollin' off molly We fucked up they kickbacks, fucked up they parties",9.946,train
+026_008,26,normal,original,data/clips/normal/026_008.wav,"I jump off the rope, I feel like Jeff Hardy Got tats on my sleeve like Ed Hardy",8.005,train
+026_009,26,normal,original,data/clips/normal/026_009.wav,"I'm smokin' that weed just like I'm Marley One shot and he bleed, please don't bother me",6.204,train
+026_010,26,normal,original,data/clips/normal/026_010.wav,"Okay, woo How the fuck we got to where we started? Huh?",9.246,train
+026_011,26,normal,original,data/clips/normal/026_011.wav,Your love don't feel the same like when we started Shoulda known this shit was not real when it started,7.124,train
+026_012,26,normal,original,data/clips/normal/026_012.wav,"Yeah, everybody fake, this shit retarded My back to the wall My back to the wall",6.964,train
+026_013,26,normal,original,data/clips/normal/026_013.wav,"Can't fuck with these dirty lil' hoes, these bitches be irkin' me, yup Can't put my trust in no ho, hell nah, lil' bro",7.525,train
+026_014,26,normal,original,data/clips/normal/026_014.wav,"I pass that bitch to my boy, like, ""Here, lil' bro"" I took the Phantom outside, it ride like a boat",6.705,train
+026_015,26,normal,original,data/clips/normal/026_015.wav,And I took off with them M's and I stuck to the code,4.603,train
+048_000,48,normal,original,data/clips/normal/048_000.wav,"Whole lotta red, uh Whole lotta red One shot to the head Nigga, you dead I don't give a fuck 'bout a nigga Kill a nigga off red",9.287,train
+048_001,48,normal,original,data/clips/normal/048_001.wav,"That's a brand new leg Got a brand new bitch That's some brand new friends, huh Got a brand new bag, hold up And some brand new ends, hold up Got a brand new coupe, uh",9.647,train
+048_002,48,normal,original,data/clips/normal/048_002.wav,"That's a brand new Benz, huh Got a brand new watch, uh Skeleton, hold up BD, huh That's a bust-down, huh Shawty get down, huh",9.867,train
+048_003,48,normal,original,data/clips/normal/048_003.wav,"Shawty come 'round, huh Shawty know Ain't a nigga I trust I hit a hole in your gut, yeah, uh Bullets, they rush I turned that ho to a slut",9.607,train
+048_004,48,normal,original,data/clips/normal/048_004.wav,"Shawty gon' fuck We pour that four in the stuff I wanna fuck this shit up I'm goin' too fast, what the fuck? Where the hell we goin'?",9.166,train
+048_005,48,normal,original,data/clips/normal/048_005.wav,"Yeah, slatt gotta fuck her first 'cause I don't know Yeah, slatt gotta fuck that ho, it ain't my ho Yeah, slatt gotta touch that ho, that ain't my ho",10.167,train
+048_006,48,normal,original,data/clips/normal/048_006.wav,"Whole lotta red One shot to the head Nigga, you dead I don't give a fuck 'bout a nigga Kill a nigga off red",7.826,train
+048_007,48,normal,original,data/clips/normal/048_007.wav,"That's a brand new leg Got a brand new bitch That's some brand new friends, huh Got a brand new bag, hold up And some brand new ends, hold up Got a brand new coupe, uh",9.667,train
+048_008,48,normal,original,data/clips/normal/048_008.wav,"That's a brand new Benz, huh Got a brand new watch, uh Skeleton, hold up",5.024,train
+048_009,48,normal,original,data/clips/normal/048_009.wav,"Whole lotta red, uh Whole lotta red One shot to the head",4.563,train
+048_010,48,normal,original,data/clips/normal/048_010.wav,I don't give a fuck 'bout a nigga Kill a nigga off red,3.602,train
+048_011,48,normal,original,data/clips/normal/048_011.wav,"That's a brand new leg Got a brand new bitch That's some brand new friends, huh Got a brand new bag, hold up And some brand new ends, hold up Got a brand new coupe, uh",9.667,train
+048_012,48,normal,original,data/clips/normal/048_012.wav,"That's a brand new Benz, huh Got a brand new watch, uh",3.162,train
+048_013,48,normal,original,data/clips/normal/048_013.wav,"Skeleton, hold up",11.128,train

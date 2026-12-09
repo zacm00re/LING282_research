@@ -1,0 +1,58 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Ahhh, uh",11.568,12.129,0.016,10.7,False
+1,"Yeah, look at these diamonds, they shinin', yeah",12.149,13.91,0.112,21.0,False
+2,"Look at these bitches, they lyin', yeah",14.17,15.551,0.102,21.7,False
+3,"Baby, these diamonds not Johnny, yeah",15.831,17.232,0.165,21.4,False
+4,"I just called up Avianne, yeah",17.553,18.894,0.12,17.9,False
+5,"I don't got no stylist, yeah",19.214,20.595,0.29,15.9,True
+6,All my planes are private,20.935,21.996,0.218,19.8,True
+7,Perkies on the private,22.516,23.657,0.244,16.7,True
+8,We don't fuck with molly,23.757,25.679,0.147,10.4,False
+9,We had to lay back on them pills,26.079,27.84,0.427,14.2,True
+10,I just fucked the pint up,28.02,29.481,0.259,13.7,True
+11,I'm finna set up in your field,29.501,31.042,0.185,15.6,False
+12,"Get slimed, lil' bitch, I know you not real",31.082,32.604,0.332,21.0,True
+13,I'ma spend my money on guns and pills,32.664,34.365,0.495,17.6,True
+14,"In Atlanta with a bitch, yeah, the bitch so bad",34.385,36.046,0.282,21.7,True
+15,"I'm on that lean, lil' bitch",36.266,37.347,0.2,19.4,True
+16,"Kick the bitch out, I didn't need the bitch",37.467,39.188,0.172,19.8,False
+17,"I'm from the Flat, lil' niggas",39.589,40.95,0.205,16.9,True
+18,"We started trappin', nigga",41.01,42.21,0.198,17.5,False
+19,"We started rappin', nigga",42.491,44.192,0.318,11.8,True
+20,"These all black diamonds, nigga",44.352,45.693,0.166,19.4,False
+21,"Hang out with robbers, nigga",45.813,47.334,0.408,15.1,True
+22,What you know about robbin' niggas?,47.674,49.115,0.506,19.4,True
+23,What you know about TECs?,49.376,50.777,0.36,14.3,True
+24,"What you know about mobbin', nigga?",50.997,52.338,0.442,20.1,True
+25,"Look at these diamonds, they shinin', yeah",52.478,53.859,0.137,23.9,False
+26,"Look at these bitches, they lyin', yeah",54.139,55.52,0.124,21.7,False
+27,"Baby, these diamonds not Johnny, yeah",55.8,57.181,0.188,21.7,False
+28,"I just called up Avianne, yeah",57.501,58.842,0.113,17.9,False
+29,"I don't got no stylist, yeah",59.183,60.504,0.225,16.7,True
+30,All my planes are private,60.884,61.965,0.219,19.4,True
+31,Perkies on the private,62.465,63.646,0.282,16.1,True
+32,We don't fuck with molly,63.706,65.607,0.121,10.5,False
+33,We had to lay back on them pills,66.008,67.829,0.468,13.7,True
+34,I just fucked the pint up,67.969,69.35,0.235,14.5,True
+35,I'm finna set up in your field,69.37,71.011,0.195,14.6,False
+36,"Get slimed, lil' bitch, I know you not real",71.031,72.652,0.27,19.7,True
+37,I'ma spend my money on guns and pills,72.712,74.334,0.394,18.5,True
+38,"In Atlanta with a bitch, yeah, the bitch so bad",74.354,76.035,0.27,21.4,True
+39,"I'm on that lean, lil' bitch",76.235,77.296,0.186,19.8,False
+40,"Kick the bitch out, I didn't need the bitch",77.436,78.997,0.27,21.8,True
+41,"Look at these diamonds, they shinin', yeah",118.646,120.407,0.068,18.7,False
+42,"Look at these bitches, they lyin', yeah",120.427,122.128,0.158,17.6,False
+43,"Baby, these diamonds not Johnny, yeah",122.388,123.789,0.162,21.4,False
+44,"I just called up Avianne, yeah",124.11,125.451,0.103,17.9,False
+45,"I don't got no stylist, yeah",125.791,127.152,0.252,16.2,True
+46,All my planes are private,127.492,128.553,0.241,19.8,True
+47,Perkies on the private,129.073,130.234,0.226,16.4,True
+48,We don't fuck with molly,130.314,132.235,0.109,10.4,False
+49,We had to lay back on them pills,132.616,134.397,0.448,14.0,True
+50,I just fucked the pint up,134.937,136.138,0.246,16.7,True
+51,I'm finna set up in your field,136.238,137.619,0.202,17.4,True
+52,"Get slimed, lil' bitch, I know you not real",137.659,139.261,0.294,20.0,True
+53,I'ma spend my money on guns and pills,139.301,140.942,0.377,18.3,True
+54,"In Atlanta with a bitch, yeah, the bitch so bad",140.982,142.643,0.283,21.7,True
+55,"I'm on that lean, lil' bitch",142.683,143.924,0.211,16.9,True
+56,"Kick the bitch out, I didn't need the bitch",144.044,155.072,0.199,3.1,False

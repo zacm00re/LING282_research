@@ -1,0 +1,85 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,I got Prada on my ass,3.562,18.952,0.279,1.0,True
+1,"I got slimes, they pull up fast",19.052,20.694,0.226,14.6,True
+2,I'll put a quarter on your ass,20.714,22.435,0.127,13.9,False
+3,Get you bodied for a pack,22.595,24.276,0.244,11.9,True
+4,"Big-ass Draco, big-ass SIG",24.436,26.157,0.427,11.6,True
+5,I just made her swallow my kids,26.357,27.998,0.318,15.2,True
+6,"Big-ass Draco, big-ass SIG",28.058,29.579,0.38,13.1,True
+7,"I fucked this bitch, we made a flick",29.599,31.441,0.34,15.2,True
+8,I'ma smoke me an opp just like a cig,31.461,33.202,0.213,16.1,True
+9,"I'ma cut that bitch, she not my kin",33.262,35.043,0.288,15.2,True
+10,"Tryna fuck two hoes, I think they twins",35.123,36.944,0.239,17.0,True
+11,I'm rocking them Chrome Hearts,37.004,38.205,0.177,21.7,False
+12,Got a baddie and she diehard,38.245,40.206,0.258,11.7,True
+13,I'm 'bout to blast this ho,40.447,45.69,0.256,3.8,True
+14,I got Prada on my ass,46.29,48.011,0.644,9.3,True
+15,"I got slimes, they pull up fast",48.132,49.733,0.256,15.0,True
+16,I'll put a quarter on your ass,49.773,51.494,0.141,13.9,False
+17,Get you bodied for a pack,51.674,53.355,0.185,11.9,False
+18,"Big-ass Draco, big-ass SIG",53.515,55.216,0.348,11.8,True
+19,I just made her swallow my kids,55.436,57.758,0.455,10.8,True
+20,"Yeah-oh , yeah",57.998,64.963,0.097,1.4,False
+21,"Yeah, yeah, uh",65.343,71.267,0.132,1.7,False
+22,"Uh, uh",71.787,72.828,0.015,3.8,False
+23,Bentleys and Lambs,73.528,74.429,0.367,17.8,True
+24,"Bentleys and Lambs, Bentleys and Lambs",74.889,76.59,0.343,18.8,True
+25,"I'm in this bitch, huh",77.191,78.271,0.289,15.7,True
+26,"RIP Yams, RIP Yams",78.672,79.772,0.385,12.7,True
+27,"And I'm in my closet, yeah",79.812,80.993,0.277,16.9,True
+28,I'm 'bout to fuck on a project bitch,81.313,82.794,0.383,18.9,True
+29,"Got a 'K and a SIG, might slide on the bitch",82.834,84.655,0.376,17.6,True
+30,"Two-fifty in cash, we ain't playin' with a bitch",84.696,86.457,0.316,21.0,True
+31,"Two-fifty in the bag, I ain't playin' with a bitch",86.497,88.258,0.268,21.6,True
+32,"Yeah, and Carti a diva, uh",88.278,89.599,0.345,14.4,True
+33,"Yeah, this Vivienne Westwood",89.939,91.22,0.315,18.7,True
+34,"Yeah, your bitch is a eater, uh",91.68,93.281,0.205,14.4,True
+35,"Yeah, I swear that that top good",93.521,94.922,0.213,17.8,True
+36,"Big FN, it's a blicky, blicky, blicky",95.142,96.803,0.206,16.9,True
+37,"Kicking shit, bitch, yeah, nigga, like FIFA, hol' up, what?",97.244,101.346,0.19,10.2,False
+38,"She wanna hear Carti all on her speakers, hold up, yeah",101.687,105.069,0.312,12.7,True
+39,"I smoke my weed, I smoke my reefer, hold up",105.369,108.311,0.327,10.9,True
+40,"I pour the lean, I'm on the liter, huh, huh",109.031,111.893,0.231,10.8,True
+41,"I had to go, I gotta leave her, huh",112.354,115.836,0.188,7.2,False
+42,"Yeah, big heartagram on the tattoo",115.936,117.977,0.343,13.7,True
+43,"Yeah, slatt, huh, yeah",118.057,119.178,0.045,14.3,False
+44,All red suit like Deadpool,120.439,121.58,0.275,19.3,True
+45,"You paying for pussy, I don't pay, fool",121.88,125.242,0.26,8.9,True
+46,Iced-out wrist and it cost two,125.422,129.965,0.428,5.3,True
+47,"Fuck a bitch outside, yeah, hold up",131.246,134.388,0.181,8.6,False
+48,"I want that motherfucker dead, hold up",134.608,138.111,0.252,8.9,True
+49,I want an apology,138.411,139.551,0.586,12.3,True
+50,You cannot talk to me,140.352,141.813,0.525,11.6,True
+51,"You cannot lie to me, hol' up",142.153,144.094,0.102,10.8,False
+52,You cannot lie to me,144.154,147.196,0.248,5.3,True
+53,I got Prada on my ass,148.117,149.838,0.707,9.3,True
+54,"I got slimes, they pull up fast",149.958,151.539,0.227,15.2,True
+55,I'll put a quarter on your ass,151.559,153.34,0.176,13.5,False
+56,Get you bodied for a pack,153.481,155.142,0.298,12.0,True
+57,"Big-ass Draco, big-ass SIG",155.322,157.003,0.403,11.9,True
+58,I just made her swallow my kids,157.243,160.485,0.496,7.7,True
+59,I just made her swallow my…,160.865,162.006,0.457,18.4,True
+60,I just made her swallow my kids,164.508,167.31,0.509,8.9,True
+61,"Big-ass Draco, big-ass SIG",168.05,170.272,0.381,9.0,True
+62,"Big-ass Draco, big-ass SIG",171.693,173.574,0.38,10.6,True
+63,Bentleys and Lambs,175.355,176.235,0.318,18.2,True
+64,"Bentleys and Lambs, Bentleys and Lambs",176.716,178.417,0.353,18.8,True
+65,"I'm in this bitch, huh",179.017,180.098,0.297,15.7,True
+66,"RIP Yams, RIP Yams",180.498,181.579,0.348,13.0,True
+67,"And I'm in my closet, yeah",181.619,182.78,0.291,17.2,True
+68,I'm 'bout to fuck on a project bitch,183.12,184.581,0.353,19.2,True
+69,"Got a K and a SIG, might slide on the bitch",184.641,186.482,0.433,17.4,True
+70,"Two-fifty in cash, we ain't playin' with a bitch",186.502,188.283,0.291,20.8,True
+71,"Two-fifty in the bag, I ain't playin' with a bitch",188.323,190.085,0.226,21.6,True
+72,"Yeah, and Carti a diva, uh",190.105,191.546,0.348,13.2,True
+73,"Yeah, this Vivienne Westwood",191.706,193.047,0.303,17.9,True
+74,"Yeah, your bitch is a eater, uh",193.527,195.128,0.198,14.4,False
+75,"Yeah, I swear that, that top good",195.368,196.889,0.209,16.4,True
+76,"Big FN, it's a blicky, blicky, blicky",196.949,198.65,0.166,16.5,False
+77,"Kicking shit, bitch, yeah, nigga, like FIFA, hol' up",198.73,205.475,0.23,5.6,True
+78,I got Prada on my ass,206.295,208.016,0.691,9.3,True
+79,"I got slimes, they pull up fast",208.136,209.737,0.34,15.0,True
+80,I'll put a quarter on your ass,209.757,211.519,0.084,13.6,False
+81,Get you bodied for a pack,211.659,213.32,0.255,12.0,True
+82,"Big-ass Draco, big-ass SIG",213.5,215.201,0.395,11.8,True
+83,I just made her swallow my kids,215.441,217.202,0.38,14.2,True

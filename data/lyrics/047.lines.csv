@@ -1,0 +1,28 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Like, what you say?",12.63,13.33,0.309,20.0,True
+1,"I'm so turnt up, these niggas can't turn me down no more",13.511,16.313,0.34,15.7,True
+2,"I took some down, yeah, I took that crown, oh woah",16.813,19.996,0.306,11.6,True
+3,"They wanna see me smile, I ain't smilin' no more",20.076,23.038,0.548,12.5,True
+4,"I went F90, woah, no 'Ventador",23.418,26.28,0.338,7.0,True
+5,"Pop out then, uh-uh, I'm leavin' my top floor",26.721,29.943,0.307,10.2,True
+6,"Maybach, twenty racks , I don't need no top though",30.003,33.026,0.264,12.9,True
+7,"Too many, uh, to drive, I might have me a car show",33.206,36.548,0.391,10.8,True
+8,"Everyday, I'm living loaded , she love my lingo",36.649,39.471,0.445,13.1,True
+9,"Uh, me and my boys we black, we cannot wear Chanel",39.831,46.176,0.357,6.0,True
+10,"Feel like Tony Hawk, my Lambo' came with rims",46.716,50.319,0.338,9.7,True
+11,"Push up like the milkman on these hoes, yeah",50.479,52.781,0.401,15.2,True
+12,"Hell nah, ooh",52.981,56.504,0.226,2.8,True
+13,"Oh, you mad 'cause we stylin' on you niggas, yeah",56.784,59.807,0.546,11.9,True
+14,"Push up, Mad Max, my diamondback take out a bear",60.027,62.729,0.417,13.7,True
+15,"Push up, Mad Max, my diamondback take out a bear",63.309,65.971,0.436,13.9,True
+16,"Swerve on opp block, that pussy boy saved by the bell",66.552,69.394,0.302,14.8,True
+17,"I got mad shit on my back, that I cannot share",69.975,72.937,0.512,11.8,True
+18,Got up on some boss shit and linked up with the mayor,73.277,76.199,0.469,14.4,True
+19,"We came from dirt, we was posted up outside the shell",76.4,79.362,0.604,14.2,True
+20,"I ain't gotta write shit, that's really real, for real",79.782,82.885,0.432,13.9,True
+21,"I painted my momma house twice, man, it's in the air",83.085,85.947,0.409,14.0,True
+22,"Rollin' dice on the backstreet, shawty, I don't give a fuck, for real",86.127,89.77,0.354,14.5,True
+23,"Hahn Woods, shawty, I'm 29, we smoke runt for real",89.87,94.253,0.316,8.2,True
+24,Uh,97.796,97.876,0.464,25.0,False
+25,"We motherfuckin' wavy, nigga",98.577,103.401,0.151,4.8,False
+26,"Nah, listen to the infamous–",103.661,118.813,0.355,1.5,True

@@ -1,0 +1,86 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Hittin' that bitch from the far, uh",0.48,1.901,0.227,19.0,True
+1,"Uh, notice me, yeah",2.262,3.663,0.242,10.0,True
+2,"Hittin' that boy with that fire, ooh",3.903,5.324,0.313,19.7,True
+3,"Nigga didn't notice me, yeah",5.644,7.085,0.402,16.0,True
+4,"I'm hittin' that bitch with some fire, ooh",7.205,8.726,0.124,21.7,False
+5,"He ain't even notice me, yeah",9.066,10.507,0.297,16.0,True
+6,"Hittin' that bitch with that fire, uh",10.788,12.149,0.275,21.3,True
+7,A nigga didn't notice me,12.389,13.449,0.49,18.9,True
+8,"Hittin' that boy with that fire, uh",14.21,15.631,0.257,19.0,True
+9,"They ain't even know it's me, uh",15.931,17.312,0.432,18.1,True
+10,"They ain't even notice me, huh",17.632,19.073,0.276,16.7,True
+11,"They ain't even know it's me, ooh",19.374,20.795,0.389,18.3,True
+12,"They ain't even notice me, huh",21.075,22.496,0.307,16.9,True
+13,"They ain't even know it's me, huh",22.816,24.257,0.456,18.0,True
+14,Hittin' that boy with that fire,24.497,25.918,0.38,17.6,True
+15,Nigga didn't notice me,26.218,27.139,0.345,20.6,True
+16,"Hold up, lil' bitch, I got bags",27.499,28.7,0.233,18.3,True
+17,You talkin' to mans,29.161,30.421,0.23,11.9,True
+18,"Hold up, lil' bitch I got bags",30.441,32.103,0.295,13.2,True
+19,You talkin' to me,32.303,33.624,0.514,9.8,True
+20,Hittin' that boy with that fire,33.864,36.366,0.245,10.0,True
+21,Nigga didn't know it was me,36.466,37.907,0.189,15.3,False
+22,Nigga be dead to me,38.187,39.188,0.428,15.0,True
+23,Nigga be dead meat,39.908,41.229,0.373,11.4,True
+24,Hittin' that bitch from the side,41.629,42.77,0.433,22.8,True
+25,I wanna have a ménage,43.351,44.511,0.531,13.8,True
+26,I wanna have a good time,45.092,46.193,0.535,17.3,True
+27,I wanna fuck up your life,46.773,47.874,0.385,18.2,True
+28,She wanna play with that fire,48.494,49.575,0.422,22.2,True
+29,Shawty gon' play with that fire,50.175,51.316,0.263,21.9,True
+30,These niggas ain't ready for slime,51.476,53.017,0.369,18.8,True
+31,They ain't even ready for slime,53.618,54.739,0.288,23.2,True
+32,"Hittin' that bitch from the far, uh",55.339,56.78,0.227,18.7,True
+33,"Uh, notice me, yeah",57.14,58.541,0.21,10.0,True
+34,"Hittin' that boy with that fire, ooh",58.781,60.082,0.227,21.5,True
+35,"Nigga didn't notice me, yeah",60.503,61.924,0.383,16.2,True
+36,"I'm hittin' that bitch with some fire, ooh",62.064,63.585,0.155,21.7,False
+37,"He ain't even notice me, yeah",63.925,65.346,0.354,16.2,True
+38,"Hittin' that bitch with that fire, uh",65.646,66.827,0.264,24.6,True
+39,A nigga didn't notice me,67.247,68.308,0.48,18.9,True
+40,"Hittin' that boy with that fire, uh",69.069,70.45,0.25,19.6,True
+41,"They ain't even know it's me, uh",70.79,72.191,0.388,17.8,True
+42,"They ain't even notice me, huh",72.491,73.912,0.274,16.9,True
+43,"They ain't even know it's me, ooh",74.232,75.653,0.374,18.3,True
+44,"They ain't even notice me, huh",75.933,77.354,0.302,16.9,True
+45,"They ain't even know it's me, huh",77.655,79.076,0.395,18.3,True
+46,Hittin' that boy with that fire,79.376,80.797,0.3,17.6,True
+47,Nigga didn't notice me,81.077,82.038,0.385,19.8,True
+48,Hittin' that boy with the fire,83.619,85.1,0.283,16.2,True
+49,Wish a motherfucker try,85.36,86.381,0.688,19.6,True
+50,Know Slime gonna fire,87.061,88.282,0.461,14.7,True
+51,I been firin' all the shots,88.823,89.903,0.194,19.4,False
+52,Since I was a little nigga,90.464,91.565,0.739,19.1,True
+53,Lil' nigga havin' pistols,92.225,93.406,0.507,16.9,True
+54,Pistols never was a issue,93.466,95.307,0.497,11.4,True
+55,Gettin' money since a youngin',95.447,97.068,0.388,14.8,True
+56,Been havin' hoes comin',97.349,98.77,0.47,12.7,True
+57,Lot of niggas out here frontin',99.09,100.491,0.508,17.8,True
+58,Know them pussy niggas bluffin',100.751,102.252,0.564,17.3,True
+59,These niggas wasn't shootin',102.472,103.973,0.456,16.0,True
+60,Slimeball been packin',104.153,105.674,0.539,12.5,True
+61,Slimeball 'bout that action,105.875,107.416,0.404,14.9,True
+62,And you know what's happenin',107.676,109.097,0.45,16.9,True
+63,"Yeah, bitch",109.337,110.017,0.254,13.2,True
+64,"Hittin' that bitch from the far, uh",110.158,111.519,0.106,19.8,False
+65,"Uh, notice me, yeah",111.679,113.4,0.158,8.1,False
+66,"Hittin' that boy with that fire, ooh",113.64,115.061,0.254,19.7,True
+67,"Nigga didn't notice me, yeah",115.381,116.782,0.315,16.4,True
+68,"I'm hittin' that bitch with some fire, ooh",116.922,118.463,0.177,21.4,False
+69,"He ain't even notice me, yeah",118.804,120.225,0.292,16.2,True
+70,"Hittin' that bitch with that fire, uh",120.505,121.906,0.322,20.7,True
+71,A nigga didn't notice me,122.106,123.147,0.418,19.2,True
+72,"Hittin' that boy with that fire, uh",123.927,125.348,0.281,19.0,True
+73,"They ain't even know it's me, uh",125.649,127.029,0.425,18.1,True
+74,"They ain't even notice me, huh",127.35,128.791,0.292,16.7,True
+75,"They ain't even know it's me, ooh",129.091,130.512,0.366,18.3,True
+76,"They ain't even notice me, huh",130.792,132.213,0.303,16.9,True
+77,"They ain't even know it's me, huh",132.533,133.934,0.406,18.6,True
+78,Hittin' that boy with that fire,134.215,135.676,0.314,17.1,True
+79,Nigga didn't notice me,135.936,136.896,0.37,19.8,True
+80,"Yeah, yeah",137.217,140.859,0.044,2.2,False
+81,"Yeah, yeah",140.939,144.282,0.019,2.4,False
+82,"Uh, yeah",144.302,146.403,0.135,2.9,False
+83,"Yeah, yeah",147.544,149.405,0.129,4.3,False
+84,"Yeah, yeah, yeah",150.906,158.071,0.254,1.7,True

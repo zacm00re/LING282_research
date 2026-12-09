@@ -1,0 +1,64 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Nigga, the only reason I'm leavin' the room is just to go piss",0.2,3.122,0.29,16.4,True
+1,"No cap, I ain't leavin' this mothafucker",4.583,7.705,0.4,10.2,True
+2,"But you know, just, gotta go in",9.767,11.568,0.395,12.8,True
+3,"Fuck all these niggas, you gotta go in",11.688,14.149,0.195,12.2,False
+4,"Just gotta go in, my nigga, fuck are you talkin' 'bout?",14.27,24.757,0.198,3.8,False
+5,"Okay, uh",24.837,25.237,0.157,15.0,False
+6,"Yeah, slatt",25.377,26.057,0.168,13.2,False
+7,"Reddest coupes, Corvette",26.177,29.24,0.271,6.9,True
+8,And I went and copped a Tonka,29.28,32.622,0.25,6.9,True
+9,Got a Rolls-Royce just for the summer,34.323,36.224,0.174,15.8,False
+10,"Brand-new Lamb', shoutout my baby mama, huh",37.165,39.426,0.378,14.6,True
+11,"Then I got a Benz truck, yeah, just to go dumber",39.947,42.648,0.384,13.3,True
+12,"Momma got a Benz Truck, she goin' dumber",43.189,45.51,0.521,13.4,True
+13,I'm puttin' M's up all summer,45.67,48.773,0.175,7.4,False
+14,"Yeah, yeah, jump out, jump out",49.013,54.757,0.109,3.8,False
+15,"Stack that money, young nigga, better get that ass up",54.837,57.959,0.399,13.5,True
+16,"Stack that money, young nigga, better get yo' ass up",58.039,60.32,0.403,17.5,True
+17,"Stack that money, young nigga, better get yo' ass up",60.48,64.103,0.328,11.0,True
+18,We got some new bitches,64.543,65.404,0.216,22.1,True
+19,"We got some brand-new whips, huh",66.144,67.585,0.203,17.3,True
+20,We got some new whips,67.705,69.186,0.219,11.5,True
+21,"We got some brand-new shit, ha",69.366,70.927,0.232,14.7,True
+22,"We got some brand-new shit, baby",71.368,74.109,0.197,9.1,False
+23,"Can you please come outside, baby? Ah",74.21,78.552,0.211,6.7,True
+24,"Brought that money, yeah",78.653,80.474,0.209,11.0,True
+25,Too much money,81.414,82.495,0.116,11.1,False
+26,Shawty gon' suck my dick 'til I go to sleep,83.836,85.717,0.507,17.0,True
+27,"Been rollin', been rollin', been rollin', been rollin' all week",86.258,88.979,0.195,17.3,False
+28,"I got the new bags , I got a new bag, bag, huh",89.16,93.142,0.289,7.8,True
+29,"I got a new bad bitch, huh, she so bad, bad, bad",93.562,96.284,0.411,12.1,True
+30,She the best I done motherfuckin' had,96.544,98.246,0.276,17.6,True
+31,Tryna cop everything out the glass,98.266,99.526,0.201,23.0,True
+32,"I got bad bitches in my past, but this bitch here, hell yeah",99.727,103.369,0.157,12.6,False
+33,"Uh, I'm 'bout to cop me a Bentley, yeah",103.529,106.111,0.116,10.8,False
+34,I'm 'bout to shop with some bitches,106.451,107.532,0.249,25.9,False
+35,I'm 'bout to spend on some bitches,108.092,109.173,0.197,25.0,False
+36,"I don't need no wallet, this shit come with no limit, yeah",109.653,112.915,0.324,13.8,True
+37,"All of my bitches, they got it",112.955,114.136,0.278,19.5,True
+38,All of my bitches conceited,114.516,116.878,0.295,9.7,True
+39,"And I handle my business, yeah, hold up",117.739,120.701,0.313,10.1,True
+40,Better mind yo' fuckin' business,120.721,123.322,0.269,10.0,True
+41,This a real black business,123.703,125.604,0.403,11.6,True
+42,"Yeah, hold up, get blooded up in this business",125.704,128.886,0.282,11.3,True
+43,"I don't give a fuck, I'll set a bitch ass nigga up",128.906,132.288,0.119,11.2,False
+44,"Yeah, we got them guns, we kill that bitch in the back of the club",132.589,136.331,0.187,13.4,False
+45,"We got tons, I got a bitch in the back",136.631,138.452,0.38,15.4,True
+46,"Bitch, I got tons, yeah, we servin' that crack",138.633,141.655,0.273,11.3,True
+47,"They callin' me mad, yeah, they callin' me Max, yeah",141.835,146.098,0.373,8.9,True
+48,"I rock out the show, then hop on a jet, yeah, yeah",146.158,149.3,0.184,11.5,False
+49,"I hop on a ho', yeah, then count up a check",149.34,152.942,0.21,8.3,True
+50,"I keep that bitch, if you wanna ask, let's go",153.062,155.604,0.119,13.4,False
+51,"Man, I heard your man an actor",155.664,158.446,0.321,8.3,True
+52,Heard that bitch mad I didn't clap her,158.766,162.068,0.24,9.4,True
+53,He got ran over by my tractor,162.408,164.41,0.501,11.5,True
+54,"'Cause he don't matter, he don't fuckin' matter, yeah",165.23,169.773,0.317,9.0,True
+55,"'Cause he don't matter, he don't fuckin' matter, yeah",170.854,175.297,0.333,9.2,True
+56,"Reddest coupes, Corvette",175.677,177.619,0.325,10.8,True
+57,And I went and copped a Tonka,178.939,180.801,0.246,12.4,True
+58,"Got a Rolls-Royce, just for the summer",182.502,184.303,0.219,16.7,True
+59,"Brand-new Lamb', shoutout my baby mama, huh",185.344,187.605,0.381,14.6,True
+60,"Then I got a Benz truck, yeah, just to go dumber",188.146,190.827,0.406,13.4,True
+61,"Momma got a Benz Truck, she goin' dumber",190.987,194.07,0.455,10.1,True
+62,I'm puttin' M's up all summer,194.37,224.17,0.212,0.8,True

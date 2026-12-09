@@ -1,0 +1,19 @@
+ERROR: Unable to locate a modulefile for 'anaconda3'
+  Please try 'module load bluehive/2.5' first, or contact circ@rochester.edu for help
+[warn] 036 span 17 is 30.1s; skipped
+        count       sum    minutes
+style                             
+baby      341  2542.989  42.383150
+deep       92   778.758  12.979300
+normal    276  2125.561  35.426017
+              songs  clips  minutes
+style  split                       
+baby   dev        6     78     8.65
+       test       6     70     8.46
+       train     11    193    25.27
+deep   dev        2     19     2.75
+       test       2     19     2.71
+       train      4     54     7.52
+normal dev        4     53     7.04
+       test       4     52     7.01
+       train      9    171    21.37

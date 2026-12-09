@@ -1,0 +1,48 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,No lie,1.101,1.561,0.586,10.9,True
+1,And that's no lie,2.982,4.603,0.363,8.6,True
+2,"And that's no lie, oh my, oh my",5.164,7.706,0.468,8.7,True
+3,"That's no lie, oh nah, oh nah",8.286,10.968,0.592,7.8,True
+4,"That's no lie, yeah, yeah, yeah, yeah",11.288,13.91,0.409,10.3,True
+5,"Ooh, and that's no lie, oh my, oh my",13.95,16.792,0.497,8.8,True
+6,"That's no lie, yeah, yeah, yeah, yeah, ooh",17.353,22.877,0.403,5.4,True
+7,"First off, first off, first off",24.878,27.12,0.587,10.7,True
+8,The watch,27.74,28.2,0.516,17.4,True
+9,What?,36.186,36.346,0.495,25.0,False
+10,"Dimebag, dimebag, dimebags",39.989,42.17,0.363,10.1,True
+11,"I was down bad, I was down bad",43.071,45.133,0.605,10.7,True
+12,"Ooh, I was down bad, I was down bad",45.213,48.155,0.538,8.5,True
+13,Servin' dimebags out my ho's pad,49.015,51.237,0.592,11.7,True
+14,"I was poppin' shit, I was poppin' shit",52.158,54.219,0.435,13.6,True
+15,"Play with it, bitch, you get dealt with",55.08,57.241,0.432,13.9,True
+16,"Nine, .45, yeah, it hit, hit",58.082,60.744,0.221,6.0,True
+17,"Hell yeah, hell yeah, rock shit",61.124,63.266,0.454,11.2,True
+18,"Rockstar, pop a opp on some pop shit",63.746,66.288,0.288,11.0,True
+19,"All my niggas, all my niggas on some pop shit",66.568,69.27,0.344,13.0,True
+20,"Ayy, sippin' Wock', ayy, Act', Act', Act' shit",69.35,72.192,0.29,10.2,True
+21,"Huh, Wock' shit",73.913,75.314,0.324,7.9,True
+22,Better watch,75.835,76.455,0.375,17.7,True
+23,"Yeah, yeah",76.695,81.779,0.273,1.6,True
+24,Yeah,83.02,83.3,0.158,14.3,False
+25,"Yeah, yeah",84.521,95.329,0.193,0.7,False
+26,"Got that nine, bitch, nine, ooh",97.711,99.372,0.304,13.8,True
+27,"Number ine jeans with the red, bitch, uh, ooh",99.592,102.374,0.268,12.2,True
+28,"Red, red, green, green beam, bitch, yeah, uh",102.634,105.416,0.543,11.1,True
+29,"Better, better eat your green beans, bitch, uh, uh",105.636,108.398,0.443,13.8,True
+30,"Killer, kill a nigga on the scene, bitch, ooh, ooh",108.678,111.48,0.328,13.2,True
+31,"Yeah, I love the lean and Celine, bitch, ooh, yeah",111.681,114.483,0.27,13.2,True
+32,"Yeah, I'm off the gas, gasoline, bitch",114.703,116.784,0.31,13.9,True
+33,"What you mean, lil' bitch? Mean, bitch",117.365,119.806,0.376,11.5,True
+34,Got a bad-ass bitch,121.868,122.749,0.385,17.0,True
+35,"I mean a mean-ass bitch, mean bitch",123.269,125.791,0.616,10.7,True
+36,"Yeah, I'm stuntin', ho",127.872,128.713,0.247,19.0,True
+37,"I'm on some dirty shit, dirty laundry, dirty shit",129.313,131.815,0.298,15.6,True
+38,"Got a bunch of hoes, yeah, they tryin' to start some shit",132.436,134.677,0.331,19.2,True
+39,"They want to start some shit, huh? What?",134.757,138.96,0.245,7.1,True
+40,"Freak that, ayy, start some shit, ooh, ooh",139.2,141.622,0.229,12.8,True
+41,"Lay that bitch down, we finna starch this bitch, ooh, ayy",141.862,145.045,0.232,13.8,True
+42,"Lay that bitch down, we finna arch this bitch, ayy, ayy, ayy, ayy",145.065,148.507,0.167,13.9,False
+43,"Hot as hell, arsonist, yeah, what? What? What? Yeah",148.647,151.81,0.254,11.7,True
+44,"Yeah, I'm on that bitch",152.03,153.611,0.271,11.4,True
+45,"Yeah, you see Carti, yeah, yeah, yeah, yeah",153.891,166.9,0.171,2.4,False
+46,No lie,167.121,167.841,0.552,6.9,True

@@ -1,0 +1,66 @@
+ERROR: Unable to locate a modulefile for 'anaconda3'
+  Please try 'module load bluehive/2.5' first, or contact circ@rochester.edu for help
+Loading weights:   0%|          | 0/212 [00:00<?, ?it/s]Loading weights: 100%|██████████| 212/212 [00:00<00:00, 9155.32it/s]
+[transformers] [1mWav2Vec2ForCTC LOAD REPORT[0m from: facebook/wav2vec2-base-960h
+Key                        | Status  | 
+---------------------------+---------+-
+wav2vec2.masked_spec_embed | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[ ok ] 001 baby   kept 28/76 lines -> 7 spans, 0.6 min  (7s)
+[ ok ] 002 baby   kept 53/60 lines -> 15 spans, 2.0 min  (7s)
+[ ok ] 003 baby   kept 56/82 lines -> 16 spans, 1.6 min  (6s)
+[ ok ] 004 baby   kept 32/53 lines -> 9 spans, 1.0 min  (8s)
+[ ok ] 005 baby   kept 53/66 lines -> 22 spans, 2.8 min  (10s)
+[ ok ] 006 normal kept 43/49 lines -> 20 spans, 2.5 min  (9s)
+[ ok ] 007 baby   kept 71/85 lines -> 17 spans, 2.2 min  (8s)
+[ ok ] 008 normal kept 40/41 lines -> 14 spans, 1.9 min  (6s)
+[ ok ] 009 normal kept 39/40 lines -> 21 spans, 2.4 min  (8s)
+[ ok ] 010 normal kept 60/61 lines -> 32 spans, 4.3 min  (13s)
+[ ok ] 011 normal kept 43/44 lines -> 22 spans, 3.0 min  (9s)
+[ ok ] 012 normal kept 60/63 lines -> 12 spans, 1.9 min  (7s)
+[ ok ] 013 normal kept 88/124 lines -> 21 spans, 2.4 min  (10s)
+[ ok ] 014 baby   kept 47/57 lines -> 17 spans, 2.3 min  (9s)
+[ ok ] 015 baby   kept 40/51 lines -> 24 spans, 2.7 min  (10s)
+[ ok ] 016 baby   kept 74/85 lines -> 17 spans, 2.2 min  (8s)
+[ ok ] 017 normal kept 54/67 lines -> 13 spans, 1.8 min  (7s)
+[ ok ] 018 normal kept 70/78 lines -> 15 spans, 2.1 min  (8s)
+[ ok ] 019 normal kept 20/23 lines -> 7 spans, 1.0 min  (4s)
+[ ok ] 020 normal kept 31/33 lines -> 9 spans, 1.2 min  (4s)
+[ ok ] 021 baby   kept 40/49 lines -> 22 spans, 2.7 min  (9s)
+[ ok ] 022 baby   kept 41/48 lines -> 13 spans, 1.5 min  (5s)
+[ ok ] 023 normal kept 63/68 lines -> 18 spans, 2.1 min  (11s)
+[ ok ] 024 normal kept 23/42 lines -> 6 spans, 0.6 min  (4s)
+[ ok ] 025 normal kept 56/60 lines -> 22 spans, 2.9 min  (9s)
+[ ok ] 026 normal kept 37/40 lines -> 16 spans, 1.7 min  (8s)
+[ ok ] 027 normal kept 36/37 lines -> 14 spans, 1.8 min  (6s)
+[ ok ] 028 baby   kept 0/19 lines -> 0 spans, 0.0 min  (1s)
+[ ok ] 029 baby   kept 68/84 lines -> 20 spans, 2.6 min  (12s)
+[ ok ] 030 baby   kept 23/27 lines -> 23 spans, 3.3 min  (11s)
+[ ok ] 031 baby   kept 9/40 lines -> 2 spans, 0.2 min  (4s)
+[ ok ] 032 baby   kept 41/60 lines -> 13 spans, 1.4 min  (7s)
+[ ok ] 033 baby   kept 41/47 lines -> 14 spans, 2.0 min  (8s)
+[ ok ] 034 baby   kept 34/57 lines -> 10 spans, 0.9 min  (8s)
+[ ok ] 035 baby   kept 42/47 lines -> 17 spans, 1.9 min  (9s)
+[ ok ] 036 baby   kept 45/63 lines -> 18 spans, 2.6 min  (12s)
+[ ok ] 037 deep   kept 34/35 lines -> 8 spans, 1.2 min  (5s)
+[ ok ] 038 deep   kept 26/35 lines -> 9 spans, 1.1 min  (5s)
+[ ok ] 039 deep   kept 50/51 lines -> 12 spans, 1.7 min  (7s)
+[ ok ] 040 deep   kept 36/55 lines -> 16 spans, 2.0 min  (10s)
+[ ok ] 041 deep   kept 29/29 lines -> 10 spans, 1.4 min  (6s)
+[ ok ] 042 deep   kept 42/42 lines -> 16 spans, 2.4 min  (8s)
+[ ok ] 043 baby   kept 7/7 lines -> 4 spans, 1.1 min  (9s)
+[ ok ] 044 deep   kept 30/33 lines -> 11 spans, 1.5 min  (5s)
+[ ok ] 045 baby   kept 38/45 lines -> 15 spans, 1.9 min  (8s)
+[ ok ] 046 baby   kept 23/33 lines -> 13 spans, 1.5 min  (9s)
+[ ok ] 047 deep   kept 25/27 lines -> 10 spans, 1.6 min  (6s)
+[ ok ] 048 normal kept 61/68 lines -> 14 spans, 1.9 min  (8s)
+[ ok ] 049 baby   kept 39/47 lines -> 14 spans, 1.8 min  (7s)
+
+Minutes of labeled audio per style:
+         spans  minutes
+style                 
+baby      342    42.87
+deep       92    12.98
+normal    276    35.41

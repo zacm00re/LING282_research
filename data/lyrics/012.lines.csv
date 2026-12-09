@@ -1,0 +1,64 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"You know what I'm sayin', man?",1.361,2.442,0.051,20.4,False
+1,Still drinkin' lean and shit,2.522,3.582,0.195,21.7,False
+2,"Ooh , hop in that motherfuckin' foreign",5.504,8.145,0.393,11.7,True
+3,And that motherfucker be roarin',8.486,10.247,0.356,15.3,True
+4,"Big gun, bitch, yeah, show 'em",10.367,12.048,0.361,12.5,True
+5,"City to city, I'm tourin'",12.288,13.529,0.539,15.3,True
+6,"Lil' Carti, I'm ready to pour",13.729,15.45,0.318,12.8,True
+7,"All of my diamonds, they glowin'",15.77,16.991,0.377,20.5,True
+8,"Fuck on your bitch, yeah",17.151,18.432,0.298,14.8,True
+9,She left in the mornin',18.472,19.413,0.555,19.1,True
+10,"Diamonds, they skatin' on ice, huh",20.053,21.734,0.392,15.5,True
+11,"Run it up, bitch, Jerry Rice, hey, ayy",22.074,24.136,0.482,13.1,True
+12,"Hurt your feelings with the price, ayy",24.496,26.117,0.481,19.1,True
+13,"Everything come with a price, ayy",26.497,28.178,0.679,16.1,True
+14,"Everything come with a price, ayy",28.459,30.08,0.682,16.7,True
+15,"Hundred thousand, yeah, my price",30.34,31.501,0.33,22.4,True
+16,Too many rings like I'm Mike,32.261,33.462,0.54,19.2,True
+17,I got the motherfuckin' mic,34.262,35.363,0.488,20.0,True
+18,"I got the motherfuckin' Ike, huh",36.224,38.245,0.379,12.4,True
+19,"I told your bitch to come try, uh",38.285,39.786,0.352,16.7,True
+20,"Pass me the motherfuckin' mic, uh",40.106,41.747,0.328,15.8,True
+21,"I'm in the lobby, I'm piped, ooh",42.088,43.729,0.46,14.6,True
+22,"I told that bitch to come pipe, ooh",44.029,45.71,0.353,16.1,True
+23,"Shawty wan' fuck on the pipe, ooh, uh, ooh, what? Ooh",45.93,49.532,0.338,10.3,True
+24,"Shawty gon' lick on the pipe, ooh",49.813,51.574,0.37,14.2,True
+25,"I got the strap like a dyke, ooh",51.834,53.495,0.526,14.4,True
+26,"I got the strap, I don't fight, ooh",53.795,55.396,0.485,16.2,True
+27,"My diamonds, they icy ice, ooh",55.516,57.338,0.398,12.6,True
+28,"My diamonds, they ice, they bite, ooh",57.458,59.279,0.332,15.4,True
+29,"Your diamonds, they 'ight, a'ight, ooh",59.379,61.881,0.31,11.6,True
+30,Ask that lil' bitch what's her type?,61.921,67.104,0.101,5.4,False
+31,"Ooh , hop in that motherfuckin' foreign",67.944,70.506,0.343,12.1,True
+32,And that motherfucker be roarin',70.906,72.608,0.362,15.9,True
+33,"Big gun, bitch, yeah, show 'em",72.808,74.549,0.393,12.1,True
+34,"City to city, I'm tourin'",74.729,75.95,0.544,15.6,True
+35,"Lil' Carti, I'm ready to pour",76.53,77.891,0.316,16.2,True
+36,"All of my diamonds, they glowin'",78.211,79.432,0.315,20.5,True
+37,"Fuck on your bitch, yeah",79.592,80.813,0.26,15.6,True
+38,She left in the mornin',80.913,82.274,0.556,13.2,True
+39,Diamonds on diamonds on diamonds,82.514,83.795,0.376,21.9,True
+40,Empty your pockets and pay that lil' homage,84.055,86.076,0.279,17.3,True
+41,I got Pirus in the lobby,86.477,87.958,0.607,12.8,True
+42,I got Pirus right behind me,88.438,90.159,0.538,12.8,True
+43,Cranberry drip with the rag,90.299,91.54,0.325,18.5,True
+44,I might just pull up in Bompton,92.32,93.982,0.4,15.1,True
+45,Walk in the lobby like Gotti,94.222,95.803,0.586,14.5,True
+46,"You can't trust me, I'm too poppin'",96.163,97.844,0.546,16.1,True
+47,"These niggas, they tryna 2Pac me",97.964,99.725,0.204,14.2,True
+48,Used to be robbin',100.586,101.807,0.427,11.5,True
+49,"Molly Santana, jaw lockin'",102.027,103.268,0.413,16.9,True
+50,This Spanish bitch callin' me Papi,103.468,105.669,0.522,12.7,True
+51,She ride me like a Bugatti,105.909,107.65,0.54,12.1,True
+52,"Hop in the foreign, fuck the mileage",107.871,109.712,0.355,15.8,True
+53,"Pick the boof up, bitch, I'm tired",109.832,111.633,0.304,14.4,True
+54,"Booted up, bitch, never tired",111.773,113.454,0.33,13.7,True
+55,"Ooh , hop in that motherfuckin' foreign",114.315,117.397,0.398,10.1,True
+56,And that motherfucker be roarin',117.757,119.438,0.307,16.1,True
+57,"Big gun, bitch, yeah, show 'em",119.638,121.239,0.328,13.1,True
+58,"City to city, I'm tourin'",121.54,123.181,0.47,11.6,True
+59,"Lil' Carti, I'm ready to pour",123.341,124.762,0.203,15.5,True
+60,"All of my diamonds, they glowin'",125.022,126.243,0.346,20.5,True
+61,"Fuck on your bitch, yeah",126.403,127.584,0.277,16.1,True
+62,She left in the mornin',127.664,129.265,0.522,11.2,True

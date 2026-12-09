@@ -1,0 +1,50 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Pluto,0.801,0.961,0.019,31.2,False
+1,"We on X, we on codeine",1.641,3.502,0.102,8.6,False
+2,"We on X, we on codeine",4.883,6.744,0.154,8.6,False
+3,"We on X, we on codeine",8.125,9.986,0.158,8.6,False
+4,"We on X, we on codeine",10.587,13.469,0.126,5.6,False
+5,"I'm on the X, I'm on the codeine",14.629,16.571,0.249,12.4,True
+6,"I'm on the X, I'm on the codeine",17.031,19.913,0.282,8.3,True
+7,"I'm on the X, I'm on the codeine",20.713,23.055,0.251,10.2,True
+8,"I'm on the X, I'm on the codeine",23.535,26.257,0.206,8.8,True
+9,"We on X, we on codeine",26.477,29.459,0.171,5.4,False
+10,"We on X, we on codeine",30.34,33.302,0.218,5.4,True
+11,"We on X, we on codeine",33.622,36.964,0.242,4.8,True
+12,"We on X, we on codeine",37.324,38.805,0.232,10.8,True
+13,I just broke up with my bitch,38.985,41.767,0.395,8.3,True
+14,I done fell in love with Act',42.227,43.588,0.307,16.2,True
+15,And I pulled up with them sticks,45.469,46.91,0.282,18.0,True
+16,He gon' lose his last breath,48.251,51.513,0.38,6.7,True
+17,Racks on my baby,51.894,52.974,0.536,12.0,True
+18,200K Mercedes,53.435,54.936,0.125,6.0,False
+19,I just smashed an opp bitch,55.396,59.819,0.283,5.0,True
+20,Now I got her on some up shit,61.2,63.001,0.31,12.2,True
+21,"'Bout to pop these pills, tryna chop this molly, hold up",64.222,67.083,0.217,15.0,True
+22,I'ma be leanin' right in the lobby,67.764,69.265,0.232,18.0,True
+23,I just seen that bitch at the airport,70.626,72.767,0.469,14.0,True
+24,I smoked that bitch just like a Newport,73.868,75.969,0.365,15.2,True
+25,"I'm on the X, I'm on the codeine",76.67,81.153,0.318,5.4,True
+26,"I'm on the X, I'm on the codeine",81.233,84.215,0.356,8.0,True
+27,"I'm on the X, I'm on the codeine",84.515,87.897,0.319,7.1,True
+28,"I'm on the X, I'm on the codeine",88.097,96.222,0.309,3.0,True
+29,"We on X, we on codeine",96.483,101.546,0.175,3.2,False
+30,"We on X, we on codeine",101.726,105.128,0.078,4.7,False
+31,"We on X, we on codeine",105.168,107.95,0.205,5.8,True
+32,"We on X, we on codeine",108.751,111.292,0.317,6.3,True
+33,"I'm on the X, I'm on the codeine",111.532,114.454,0.227,8.2,True
+34,"I'm on the X, I'm on the codeine",115.175,119.738,0.323,5.3,True
+35,"I'm on the X, I'm on the codeine",120.158,125.021,0.372,4.9,True
+36,"I'm on the X, I'm on the codeine",125.101,131.625,0.312,3.7,True
+37,"Codeine, uh , codeine, uh",131.725,135.628,0.208,4.6,True
+38,"Codeine, uh , codeine, uh",135.828,138.43,0.295,6.9,True
+39,"I got a lean gut, I got some Marni on",138.51,141.852,0.261,8.1,True
+40,"I got the cocaine , codeine, uh",141.952,147.756,0.247,4.0,True
+41,"I'm on the X, I'm on the codeine",148.076,152.739,0.31,5.1,True
+42,"I'm on the X, I'm on the codeine",153.259,160.224,0.369,3.4,True
+43,"I'm on the X, I'm on the codeine",160.624,167.689,0.371,3.4,True
+44,"I'm on the X, I'm on the codeine",168.389,172.252,0.229,6.2,True
+45,"We on X, we on codeine",173.112,175.634,0.33,6.3,True
+46,"We on X, we on codeine",176.334,183.839,0.303,2.1,True
+47,"We on X, we on codeine",184.119,189.883,0.288,2.8,True
+48,"We on X, we on codeine",190.604,197.628,0.217,2.3,True

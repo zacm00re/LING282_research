@@ -1,0 +1,61 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Uh,11.448,11.528,0.043,25.0,False
+1,"Walk around with them bills, hold up",11.768,13.089,0.341,22.0,True
+2,"Walk 'round with them bills, uh",13.229,14.49,0.428,19.0,True
+3,"Hold up, yeah",14.69,15.951,0.185,7.9,False
+4,"Walk 'round with them bills, ooh, uh, hold up",16.171,18.132,0.325,16.8,True
+5,"Fuckin' on your thot, we in Cancún, uh",18.392,20.754,0.402,11.4,True
+6,Hittin' on this thot and I know her dude,20.994,23.676,0.382,11.6,True
+7,Hittin' on this thot and I know her dude,24.316,26.978,0.412,11.6,True
+8,Fuckin' on your thot and I know I do,27.238,29.24,0.444,13.5,True
+9,Gucci sneaks,29.46,30.761,0.32,8.5,True
+10,"Uh, Prada bag",30.821,32.222,0.304,7.1,True
+11,Number ine,33.122,33.763,0.066,14.1,False
+12,Red rag,34.603,35.144,0.483,11.1,True
+13,White gold,37.145,39.707,0.443,3.5,True
+14,Piguet,40.827,41.368,0.018,11.1,False
+15,"I fucked that bitch, I bet she not forget",42.508,44.29,0.268,18.0,True
+16,Diamonds on me came from Elliot,45.651,47.212,0.224,16.7,True
+17,Money jumpin' off the buildin' like a bitch,48.252,50.974,0.455,12.5,True
+18,Money jumpin' off the buildin' like a bitch,51.174,53.216,0.51,16.7,True
+19,Money jumpin' off the buildin' like a bitch,54.116,56.158,0.501,16.7,True
+20,"Walk around with them bills, hold up",58.899,60.24,0.161,21.6,False
+21,"Walk 'round with them bills, uh",60.34,61.581,0.347,19.3,True
+22,"Hold up, yeah",61.781,63.042,0.163,7.9,False
+23,"Walk 'round with them bills, ooh, uh, hold up",63.282,65.244,0.282,16.8,True
+24,"Fuckin' on your thot, we in Cancún, uh",65.524,68.266,0.415,9.8,True
+25,Hittin' on this thot and I know her dude,68.466,70.887,0.367,12.8,True
+26,Hittin' on this thot and I know her dude,71.428,74.11,0.425,11.6,True
+27,Fuckin' on your thot and I know I do,74.35,76.331,0.452,13.6,True
+28,Gucci sneaks,76.571,77.892,0.443,8.3,True
+29,"Uh, Prada bag",78.092,79.353,0.302,7.9,True
+30,Number ine,80.254,80.854,0.134,15.0,False
+31,Red rag,81.755,82.275,0.418,11.5,True
+32,"Ooh, yeah, Number ine, ooh",82.495,84.477,0.206,9.6,True
+33,"Red bag , ooh, yeah",84.677,85.918,0.196,10.5,False
+34,"Number ine, uh, ooh",86.138,87.379,0.138,11.3,False
+35,"Red bag, ooh, yeah",87.619,88.88,0.225,10.3,True
+36,"Gucci sneaks, uh",89.1,89.96,0.382,15.1,True
+37,Prada bag,90.561,91.121,0.269,14.3,True
+38,"Number ine, ooh, ooh",91.641,92.902,0.09,11.9,False
+39,"Red flag, ooh, ooh",93.483,94.723,0.177,10.5,False
+40,"I'm rockin' red ice, uh, ooh",95.204,97.705,0.166,8.0,False
+41,I drink red Sprite,98.306,99.206,0.231,16.7,True
+42,Drinkin' red Sprite,99.727,100.667,0.174,17.0,False
+43,Don't stop at red lights,101.008,102.208,0.354,16.7,True
+44,"Ooh, ooh, uh",102.349,105.651,0.284,2.4,True
+45,"Walk around with them bills, hold up",105.991,107.292,0.391,22.3,True
+46,"Walk 'round with them bills, uh",107.452,108.713,0.511,19.0,True
+47,"Hold up, yeah",108.913,110.154,0.198,8.1,False
+48,"Walk 'round with them bills, ooh, uh, hold up",110.414,112.355,0.384,17.0,True
+49,"Fuckin' on your thot, we in Cancún, uh",112.635,115.217,0.469,10.5,True
+50,Hittin' on this thot and I know her dude,115.597,117.979,0.372,13.0,True
+51,Hittin' on this thot and I know her dude,118.539,121.201,0.424,11.6,True
+52,Fuckin' on your thot and I know I do,121.461,123.783,0.31,11.6,True
+53,Gucci sneaks,124.043,124.984,0.328,11.7,True
+54,"Uh, Prada bag",125.584,126.385,0.268,12.5,True
+55,Number ine,126.425,127.445,0.115,8.8,False
+56,Red rag,127.505,127.866,0.149,16.7,False
+57,Red,128.826,128.966,0.426,21.4,False
+58,"Ooh, woah",129.006,129.327,0.133,21.9,False
+59,Red flag,129.387,135.691,0.014,1.1,False

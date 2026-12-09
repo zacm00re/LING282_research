@@ -1,0 +1,77 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Yeah , yeah , hold up",0.44,1.461,0.177,13.7,False
+1,", pour up",1.501,2.162,0.102,9.1,False
+2,"Yeah , yeah , okay",3.182,6.384,0.107,3.7,False
+3,"Ayy , slatt , ayy Ayy , uh , ayy",6.885,12.429,0.168,3.4,False
+4,"I'm in this bitch, yeah",14.03,15.051,0.171,17.6,False
+5,"I'm too lit, uh , I'ma die lit",15.351,17.132,0.16,11.8,False
+6,"I got a AK, big-ass stick",17.492,19.374,0.216,9.6,True
+7,You could get hit,19.554,20.614,0.066,13.2,False
+8,You know that I'm pushin' up,20.715,21.715,0.404,22.0,True
+9,You know that I'm booted up,22.035,22.996,0.131,22.9,False
+10,My shawty be booted up,23.296,24.277,0.169,18.4,False
+11,I ride in the Tonka truck,24.317,25.158,0.141,23.8,False
+12,These bitches don't give a fuck,25.458,26.419,0.148,27.1,False
+13,They fuckin' on Cartier,26.459,27.84,0.021,13.8,False
+14,"My diamonds are Cartier , my watches are Cartier",27.9,29.801,0.138,20.5,False
+15,"She talkin' 'bout Carti, yeah, I hit up my baby, yeah",30.141,32.183,0.123,18.6,False
+16,I bought her some Cartier,32.323,33.303,0.139,21.4,False
+17,"Yeah, brand-new Cartier",33.423,35.345,0.18,9.9,False
+18,"Two-tone , yeah, brand-new Cartier",35.445,38.107,0.168,9.8,False
+19,"And I got a Rolls-Royce , it make the white folks stare",38.427,41.609,0.43,13.2,True
+20,You think I give a fuck 'bout them?,41.749,43.21,0.095,17.8,False
+21,Why the fuck you think I care?,43.37,44.932,0.108,14.7,False
+22,"Bitch, I be everywhere",45.092,46.713,0.316,11.1,True
+23,"Bitch, I'm good everywhere",46.853,48.394,0.222,14.3,True
+24,"Don't let my chain get under my shirt, that shit out everywhere Cartier, I got Cartier, yeah, everywhere",48.494,55.219,0.191,12.3,False
+25,"I'm in this bitch, yeah",55.319,56.28,0.09,18.7,False
+26,"I'm too lit, uh , I'ma die lit",56.5,58.281,0.118,11.8,False
+27,"I got a AK, big-ass stick",58.641,60.523,0.181,9.6,False
+28,You could get hit,60.723,61.703,0.121,14.3,False
+29,You know that I'm pushin' up,61.843,62.824,0.191,22.4,False
+30,You know that I'm booted up,62.944,64.105,0.12,19.0,False
+31,My shawty be booted up,64.445,65.406,0.116,18.7,False
+32,I ride in the Tonka truck,65.446,66.267,0.144,24.4,False
+33,These bitches don't give a fuck,66.287,67.547,0.094,20.6,False
+34,They fuckin' on Cartier,67.848,68.688,0.095,22.6,False
+35,My diamonds like flashlight,68.708,69.809,0.378,21.8,True
+36,I'm showin' my ass right,70.009,71.07,0.475,17.9,True
+37,I turned to the bad guy,71.33,72.191,0.234,20.9,True
+38,I smoke out the pack right,72.251,73.191,0.395,22.3,True
+39,I'm drinkin' the Act' right,73.452,74.472,0.512,20.6,True
+40,My new bitch got cat eyes,74.712,75.733,0.31,19.6,True
+41,I just be coolin' right here in the city,75.793,77.254,0.368,21.2,True
+42,I bust on her face and it got on her titty,77.354,78.955,0.224,20.0,True
+43,"My pockets, they stuffed, yeah, my shit's never empty",79.015,80.677,0.121,25.3,False
+44,I pulled up a hundred but only spent fifty,80.777,82.378,0.178,21.2,False
+45,"That Anna-Banana, you know that I clip it",82.458,84.119,0.348,19.3,True
+46,I peel that bitch back and Beyblade like I rip it,84.219,85.82,0.16,24.4,False
+47,"Your bitch, she pulled up to my crib",85.88,86.961,0.254,25.9,False
+48,"And she act like she ain't wanna suck it, persuade her to lick it",87.041,89.203,0.22,23.6,True
+49,"Come on, baby, just kiss it, give me head like conditioner",89.223,90.964,0.32,25.8,False
+50,"She brought her lil' friends, so I couldn't even pick it",91.004,92.705,0.205,25.9,False
+51,I been on the jet like my name was Scott Disick,92.785,94.326,0.241,24.0,True
+52,"I said, ""I'm in this bitch, you better run the ballistics""",94.346,96.128,0.279,24.7,True
+53,"Uh, I'm in this bitch, yeah",96.388,97.408,0.075,19.6,False
+54,"I'm too lit, uh, I'ma die lit",97.609,99.41,0.098,11.7,False
+55,"I got a AK , big-ass stick",99.49,101.591,0.094,8.6,False
+56,You could get hit,101.671,102.912,0.125,11.3,False
+57,You know that I'm pushin' up,103.012,103.993,0.263,22.4,True
+58,You know that I'm booted up,104.053,105.314,0.092,17.4,False
+59,My shawty be booted up,105.434,106.395,0.119,18.7,False
+60,I ride in the Tonka truck,106.535,107.415,0.135,22.7,False
+61,These bitches don't give a fuck,107.455,108.696,0.119,21.0,False
+62,They fuckin' on Cartier,108.736,109.957,0.257,15.6,True
+63,Fuckin' on Cartier,109.997,110.818,0.379,18.3,True
+64,They fuckin' on Cartier,110.858,112.119,0.238,15.1,True
+65,They fuckin' on Cartier,112.179,113.4,0.234,15.6,True
+66,Fuckin' on Cartier,113.44,114.26,0.344,18.3,True
+67,They fuckin' on Cartier,114.3,115.541,0.268,15.3,True
+68,They fuckin' on Cartier,115.601,116.842,0.302,15.3,True
+69,"Yeah , hold up",116.902,120.425,0.15,2.8,False
+70,"Pour up They fuckin' lil' Carti, yeah",120.625,123.026,0.267,11.7,True
+71,"They fuckin' Lil Uzi, yeah",123.106,124.127,0.295,19.6,True
+72,I got that Uzi tucked,124.648,126.529,0.154,9.0,False
+73,"Yeah, I got that Uzi tucked",126.589,127.61,0.156,20.6,False
+74,Bitches ain't shootin' us,127.97,129.691,0.2,12.2,True
+75,These niggas ain't doin' nothin',130.011,131.012,0.12,26.0,False

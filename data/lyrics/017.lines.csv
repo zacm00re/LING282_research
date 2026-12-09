@@ -1,0 +1,68 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Spent a hundred K on my son, I bought my sister a Jeep",14.711,17.433,0.521,15.1,True
+1,"Can't fuck with these hood hoes no more, they don't give a fuck about me",17.773,20.775,0.429,19.0,True
+2,"All black 2-3, LeBron with the heat",21.156,22.757,0.411,20.6,True
+3,I was just in Miami in the Rolls-Royce geeked,24.438,27.3,0.461,12.6,True
+4,Lil' Tommy got an FN in the backseat,27.38,29.422,0.48,13.7,True
+5,"Red rag, red flag, bitch, you better make peace",29.642,32.764,0.387,11.5,True
+6,I'm in this bitch with my killers,33.365,34.486,0.316,24.1,True
+7,Whole lotta motherfuckin' niggas,34.986,36.047,0.202,26.4,False
+8,We got them motherfuckin' choppers,36.687,37.768,0.264,26.8,False
+9,"I pick you up, nigga, I get you",38.208,39.689,0.567,14.9,True
+10,I said I don't fuck with these niggas,39.87,41.371,0.189,20.0,False
+11,"We see 'em, we punchin' them niggas",41.531,43.132,0.198,16.2,False
+12,We upping the score on these niggas,43.192,44.793,0.317,18.1,True
+13,Go out the back door on that nigga,44.873,46.334,0.318,18.5,True
+14,Go out the back door on that nigga,46.574,48.116,0.265,17.5,True
+15,Go out the back door on that nigga,48.236,49.797,0.311,17.3,True
+16,Go out the back door on that nigga,49.897,51.458,0.271,17.3,True
+17,Go out the back door on that nigga,51.578,53.119,0.256,17.5,True
+18,Go back,53.159,53.56,0.249,15.0,True
+19,"You was still posted with my boy, yeah, my slatt",53.82,57.443,0.434,10.2,True
+20,"Beno, he go crazy, you know that",58.403,60.605,0.371,10.9,True
+21,Whole lotta bands in this bitch,60.845,62.086,0.343,21.0,True
+22,Whole lotta cash in this bitch,62.506,63.787,0.325,19.5,True
+23,Hop on the motherfuckin' plane,64.208,65.208,0.291,25.0,True
+24,I just popped me a G6,65.468,67.09,0.248,9.3,True
+25,You know that I love to stay high,67.39,68.731,0.488,19.4,True
+26,My shawty just said that she bi,69.031,70.132,0.324,22.7,True
+27,"She carry that shit, she gon' ride",70.712,71.953,0.518,21.0,True
+28,I fucked her then told her she mine,72.414,73.554,0.265,24.5,True
+29,I'm really not with telling lies,73.815,75.296,0.198,18.2,False
+30,I really don't hang around guys,75.496,76.917,0.349,18.3,True
+31,The streets treat me like a god,77.397,78.878,0.28,16.9,True
+32,My bitch treat me like a god,79.039,80.259,0.187,18.0,False
+33,Got a main and a side,80.6,82.041,0.543,11.1,True
+34,"Fuck fame, I ride with the fire",82.341,83.622,0.223,18.7,True
+35,Blow out the brain in the ride,84.182,85.283,0.353,21.8,True
+36,Blow out the brain in the ride,85.423,86.964,0.29,15.6,True
+37,I'm riding 'round town with a ratchet bitch,87.425,88.786,0.313,25.7,False
+38,"She say, ""Carti, you back on your ratchet shit""",88.926,90.387,0.501,24.0,True
+39,"I rock diamonds, the Patek from Eliantte",90.607,92.028,0.31,23.2,True
+40,Show me something that Carti not better than,92.228,93.729,0.549,24.6,True
+41,"If a nigga keep talking, we running in",93.95,95.431,0.371,20.3,True
+42,Get that nigga kicked out like I'm punting it,95.611,97.092,0.224,25.0,True
+43,On the block rolling dice and I'm going in,97.312,98.833,0.462,22.4,True
+44,"Yeah, yeah, yeah",98.873,99.954,0.085,11.1,False
+45,"Yeah, yeah, yeah",100.454,101.475,0.155,11.8,False
+46,"Spent a hundred K on my son, I bought my sister a Jeep",101.535,104.077,0.304,16.1,True
+47,"Can't fuck with these hood hoes no more, they don't give a fuck about me",104.437,107.44,0.441,19.0,True
+48,"All black 2-3, LeBron with the heat",107.82,110.622,0.341,11.8,True
+49,I was just in Miami in the Rolls-Royce geeked,111.102,114.425,0.401,10.8,True
+50,Lil' Tommy got an FN in the backseat,114.445,116.426,0.481,14.1,True
+51,"Red rag, red flag, bitch, you better make peace",117.147,119.448,0.393,15.6,True
+52,I'm in this bitch with my killers,119.689,121.17,0.246,18.2,True
+53,Whole lotta motherfuckin' niggas,121.65,122.731,0.174,25.9,False
+54,We got them motherfuckin' choppers,123.351,124.412,0.27,27.3,False
+55,"I pick you up, nigga, I get you",124.872,126.354,0.564,14.9,True
+56,I said I don't fuck with these niggas,126.534,128.015,0.202,20.3,True
+57,"We see 'em, we punchin' them niggas",128.215,129.436,0.177,21.3,False
+58,We upping the score on these niggas,129.856,131.437,0.369,18.3,True
+59,Go out the back door on that nigga,131.537,133.139,0.278,16.9,True
+60,Go out the back door on that nigga,133.239,134.66,0.298,19.0,True
+61,Go out the back door on that nigga,134.9,136.481,0.266,17.1,True
+62,Go out the back door on that nigga,136.581,138.142,0.24,17.3,True
+63,Go out the back door on that nigga,138.242,139.804,0.266,17.3,True
+64,Go back,139.824,140.224,0.296,15.0,False
+65,"You was still posted with my boy, yeah, my slatt",140.484,144.187,0.46,10.0,True
+66,"Beno, he go crazy, you know that",145.067,146.869,0.346,13.3,True

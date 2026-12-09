@@ -1,0 +1,125 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Drop top,9.547,9.907,0.357,19.4,False
+1,"Drop top, VLONE, drop top",10.427,11.388,0.138,19.8,False
+2,"Drop top, drop top",11.668,12.889,0.105,11.5,False
+3,"Drop top, VLONE, drop top",12.989,14.51,0.25,12.5,True
+4,"Drop top, VLONE, drop top",14.911,16.011,0.278,17.3,True
+5,"Drop top, wild on wide top",16.412,17.552,0.215,17.5,True
+6,"Drop top, VLONE, drop top",17.933,19.074,0.248,16.7,True
+7,"Drop top, VLONE, wide top",19.474,20.615,0.178,16.7,False
+8,"Drop top, VLONE, drop top",20.995,22.156,0.256,16.4,True
+9,"Drop top, VLONE, wide top",22.536,23.617,0.181,17.6,False
+10,"Drop top, VLONE, drop top",24.057,25.798,0.158,10.9,False
+11,Pull up,26.379,27.259,0.3,6.8,True
+12,Pull up,27.54,27.78,0.091,25.0,False
+13,Pull up,27.9,28.921,0.393,5.9,True
+14,Pull up,29.421,30.602,0.249,5.1,True
+15,Beep,30.942,32.123,0.407,3.4,True
+16,Beep,32.483,33.664,0.325,3.4,True
+17,Beep,33.984,35.265,0.326,3.1,True
+18,Beep,35.545,36.106,0.408,7.1,True
+19,Pull up,37.046,38.247,0.45,5.0,True
+20,Pull up,38.587,39.788,0.448,5.0,True
+21,Pull up,40.108,41.289,0.504,5.1,True
+22,Pull up,41.65,41.93,0.468,21.4,False
+23,Beep,42.41,42.63,0.041,18.2,False
+24,Beep,42.83,43.091,0.061,15.4,False
+25,Beep,43.171,43.411,0.319,16.7,False
+26,Beep,44.692,45.212,0.138,7.7,False
+27,Pull up,45.452,46.553,0.156,5.5,False
+28,Pull up,46.973,48.094,0.04,5.4,False
+29,Check it out,48.514,49.155,0.165,15.6,False
+30,Pull up,49.315,50.456,0.511,5.3,True
+31,"All of these niggas, they talk",50.916,53.698,0.209,8.6,True
+32,"All of these niggas, they talk",53.978,58.101,0.324,5.8,True
+33,"All of my choppers, they talk",58.562,59.762,0.212,19.2,True
+34,"All of my choppers, they talk",60.043,60.963,0.464,25.0,True
+35,Check it out,61.504,62.785,0.244,7.8,True
+36,Forty-five clip in the SAW,63.025,63.965,0.399,22.3,True
+37,"All of these niggas, they soft",64.626,65.907,0.191,18.7,False
+38,"All of these niggas, they soft",66.187,67.088,0.235,26.6,False
+39,Forty-five clip with the beam,67.628,68.969,0.329,17.9,True
+40,Hit a lil' boy from the far,69.169,70.07,0.429,22.2,True
+41,"Forty-five niggas with me, huh",70.71,71.971,0.317,19.0,True
+42,"All of my niggas, they boss",72.271,73.352,0.466,19.4,True
+43,"Suck on my dick soft, ooh",73.732,75.073,0.468,14.2,True
+44,"Suck on my dick raw, ooh",75.293,76.654,0.425,13.2,True
+45,"Suck on my dick, mop, ooh",76.794,78.095,0.459,13.8,True
+46,"Fuckin' that bitch row, raw",78.356,79.556,0.227,17.5,True
+47,"Had to go cop an AP, yeah",79.857,81.158,0.436,13.8,True
+48,Had to go cop me some rocks,81.398,82.779,0.71,15.2,True
+49,"Had to go cop me some lean, ooh",82.959,84.24,0.558,18.0,True
+50,"I poured the lean on the rocks, ooh",84.52,85.781,0.407,21.4,True
+51,"Suck on my dick, uh",85.981,87.322,0.502,10.4,True
+52,She suck my dick with her jaw,87.522,88.443,0.311,25.0,True
+53,"Lean, ooh, lean, lean, lean, lean, lean, lean, uh",88.703,91.865,0.529,10.4,True
+54,"Run it up, run it up",92.105,93.246,0.602,12.3,True
+55,"Run it up, bitch, PE, huh",93.646,94.987,0.476,12.7,True
+56,"I got a crib, MTV",95.248,96.328,0.595,11.1,True
+57,"Yeah, come see",96.729,98.03,0.495,8.5,True
+58,Pull up,98.21,98.49,0.615,21.4,False
+59,Pull up,99.751,101.012,0.464,4.8,True
+60,Pull up,101.292,102.473,0.667,5.1,True
+61,Pull up,102.813,103.353,0.437,11.1,True
+62,"Beep, beep",103.594,105.895,0.283,3.5,True
+63,Beep,106.636,107.116,0.063,8.3,False
+64,"Beep, beep",107.376,108.857,0.203,5.4,True
+65,Beep,108.937,109.678,0.401,5.4,True
+66,Pull up,110.438,111.579,0.622,5.3,True
+67,Pull up,111.959,113.16,0.74,5.0,True
+68,Pull up,113.501,114.801,0.623,4.6,True
+69,Pull up,115.022,115.902,0.599,6.8,True
+70,"Beep, beep",116.202,116.723,0.352,15.4,True
+71,Beep,118.084,118.884,0.288,5.0,True
+72,"Beep, beep",119.265,120.646,0.236,5.8,True
+73,Beep,121.166,121.446,0.318,14.3,False
+74,Pull up,122.667,123.688,0.369,5.9,True
+75,"'Giela, Margiela",123.828,125.269,0.286,9.0,True
+76,"Ooh, sweater, uh",125.389,126.73,0.308,8.9,True
+77,"Change the weather, ooh",126.87,128.611,0.213,10.9,True
+78,"Damn, ooh, Cash Carti",128.791,130.733,0.287,8.2,True
+79,"Woah , off the Molly",131.073,133.895,0.326,5.3,True
+80,Actavis,134.235,134.736,0.205,14.0,True
+81,I'm coppin' it,134.896,136.937,0.211,5.4,True
+82,"Shopping bags, hey",137.157,138.138,0.403,15.3,True
+83,Full of shit,138.738,139.359,0.312,16.1,True
+84,Come and kick it,139.499,141.2,0.176,7.6,False
+85,Come in Lenox,141.821,142.781,0.487,11.5,True
+86,We be ballin',143.362,144.503,0.69,8.8,True
+87,Money spendin',144.883,146.544,0.583,7.2,True
+88,Pull up,147.164,148.265,0.346,5.5,True
+89,"Drop top, ooh, ooh",148.645,149.726,0.078,12.0,False
+90,"Bad bitch, ooh, what?",150.227,151.467,0.317,12.1,True
+91,"Pull up, ooh, what?",151.708,153.029,0.413,9.8,True
+92,"Gucci, ooh, ooh",153.269,154.55,0.162,8.6,False
+93,"Flip flops, ooh, uh",154.73,156.151,0.345,9.9,True
+94,"Come spit, ooh, ooh",156.291,157.752,0.304,9.6,True
+95,"Lockjaw, ooh",157.852,159.193,0.247,7.5,True
+96,Backflip,159.393,160.454,0.299,7.5,True
+97,Oh yeah,160.974,161.655,0.489,8.8,True
+98,Big bag,162.455,163.656,0.27,5.0,True
+99,Goyard,163.976,164.397,0.47,14.3,True
+100,Playboi,165.477,165.858,0.329,18.4,False
+101,Oh yeah,167.119,167.479,0.413,16.7,False
+102,"Bad bitch, uh, yeah",167.739,169.54,0.174,7.8,False
+103,"Pull up, ooh",170.101,171.462,0.524,6.6,True
+104,Pull up,171.582,172.763,0.46,5.1,True
+105,Pull up,173.123,173.423,0.383,20.0,False
+106,Pull up,174.664,175.465,0.636,7.5,True
+107,Pull up,176.165,176.465,0.629,20.0,False
+108,"Beep, beep",177.726,179.007,0.198,6.2,False
+109,Beep,179.247,180.388,0.211,3.5,True
+110,Beep,180.748,181.909,0.542,3.4,True
+111,Beep,182.269,183.45,0.481,3.4,True
+112,Pull up,183.81,184.111,0.721,20.0,False
+113,Pull up,185.332,185.612,0.691,21.4,False
+114,Pull up,186.092,187.293,0.333,5.0,True
+115,Pull up,188.394,188.674,0.72,21.4,False
+116,"Beep, beep",188.774,189.835,0.056,7.5,False
+117,Beep,189.935,190.095,0.383,25.0,False
+118,Beep,190.715,191.296,0.275,6.9,True
+119,Beep,191.476,191.636,0.382,25.0,False
+120,"Drop top, pull up",192.216,195.879,0.064,3.5,False
+121,"Rockstar, popstar, drop top, pull up",197.6,201.703,0.304,6.8,True
+122,"Rockstar, popstar, Wockstar",201.863,204.085,0.386,10.4,True
+123,"Drop top, popstar, popstar, pull up",205.226,212.651,0.355,3.6,True

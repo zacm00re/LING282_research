@@ -1,0 +1,43 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Push up,6.785,7.185,0.778,15.0,False
+1,Push up,9.987,10.367,0.7,15.8,False
+2,"Push up, yeah",11.608,12.889,0.433,7.8,True
+3,Push up,13.189,13.59,0.772,15.0,True
+4,Push,14.831,15.031,0.926,20.0,False
+5,Push,16.392,17.633,0.578,3.2,True
+6,Push,18.013,18.453,0.315,9.1,True
+7,"Ride 'round town with the Draco, bih",19.234,20.515,0.282,21.9,True
+8,"D-R-A-C-O, yeah",20.835,22.176,0.137,6.7,False
+9,"Ride 'round town with the Draco, bih",22.396,23.737,0.289,20.9,True
+10,"D-R-A-C-O, yeah",24.037,25.418,0.1,6.5,False
+11,"D-R-A-C-O , D-R-A-C-O",25.658,28.16,0.194,4.0,False
+12,"D-R-A-C-O , D-R-A-C-O",28.861,31.142,0.168,4.4,False
+13,"I got a Draco in my bookbag, lil' bitch",31.302,34.445,0.298,9.2,True
+14,That motherfucker got a kickback on it,34.945,37.067,0.412,15.1,True
+15,That motherfucker got a kickback on it,38.127,40.269,0.39,14.9,True
+16,"And I put this on Onyx, I'ma leave my opp in the cement",40.909,43.151,0.242,18.7,True
+17,Lay that bitch down in the yard like a picnic,43.191,44.532,0.223,26.8,False
+18,"He even ain't got no gun, how the fuck he flexin'?",44.552,46.233,0.152,22.0,False
+19,"We gon' push up, bitch, lil' bitch",46.253,47.394,0.226,21.0,True
+20,"We gon' push up, bitch, lil' bitch",47.714,49.235,0.295,15.8,True
+21,And I'm takin' shit,49.676,50.636,0.408,15.6,True
+22,"Ain't no reasonin' , ain't no fixin' shit",50.897,53.799,0.347,10.7,True
+23,"Every day my birthday, so I made a wish",54.119,57.061,0.497,10.2,True
+24,"Every day my birthday, so she suck my dick",57.281,60.984,0.275,8.9,True
+25,"Right now , right now",61.044,63.025,0.331,8.1,True
+26,"Hold this shit down, hold this shit down",63.606,66.708,0.176,10.3,False
+27,"Bitch, I'm a king, but I'm tryna put on my crown",67.248,69.89,0.122,13.6,False
+28,Hold this shit down,70.431,71.511,0.125,14.8,False
+29,Push up,73.993,74.373,0.444,15.8,False
+30,Push up,75.634,76.435,0.442,7.5,True
+31,"Push up, yeah",77.215,78.216,0.238,10.0,True
+32,Push up,78.837,79.737,0.394,6.7,True
+33,Push,80.017,80.278,0.034,15.4,False
+34,Push,80.438,81.619,0.267,3.4,True
+35,Push,82.039,82.439,0.238,10.0,False
+36,"Ride 'round town with the Draco, bih",83.24,84.601,0.204,20.6,True
+37,"D-R-A-C-O, yeah",84.841,86.202,0.108,6.6,False
+38,"Ride 'round town with the Draco, bih",86.442,87.763,0.209,21.2,True
+39,"D-R-A-C-O, yeah",88.043,89.404,0.16,6.6,False
+40,"D-R-A-C-O , D-R-A-C-O",89.664,92.146,0.129,4.0,False
+41,"D-R-A-C-O , D-R-A-C-O",92.847,96.189,0.192,3.0,False

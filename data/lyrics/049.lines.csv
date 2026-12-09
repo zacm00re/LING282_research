@@ -1,0 +1,48 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Had to switch it up on my bitch,3.902,5.283,0.413,17.4,True
+1,Had to switch it up on my niggas,5.984,10.387,0.377,5.7,True
+2,Had to switch it up on my bitch,10.467,11.747,0.437,18.7,True
+3,Had to switch it up on my niggas,11.787,15.17,0.334,7.4,True
+4,"Yeah, maybe I'll pop out",15.19,17.191,0.125,9.5,False
+5,I'm gonna pop out,17.311,18.812,0.181,9.3,False
+6,I did the drive-by,18.992,20.353,0.361,10.3,True
+7,Nigga wanna hide-out,20.593,22.074,0.184,11.5,False
+8,"We with that, pop out",22.134,23.635,0.057,10.7,False
+9,We just wanna pop out,23.755,25.716,0.152,8.7,False
+10,We did the pop up,26.096,26.917,0.242,15.8,True
+11,I hope the opps pop out,27.437,28.598,0.108,15.5,False
+12,"Yeah, uh",28.758,31.56,0.116,2.1,False
+13,"Money and drugs, money and drugs",31.88,34.742,0.5,9.1,True
+14,"Money and drugs, money and drugs, yeah, yeah",35.142,37.824,0.396,12.7,True
+15,"Money and drugs, money and drugs",38.404,39.925,0.527,17.1,True
+16,"Money and drugs, money and drugs, uh-huh",40.385,44.548,0.385,7.4,True
+17,"Money and drugs, I'm fallin' in love, uh-huh",44.928,47.73,0.363,11.8,True
+18,"Money and drugs, I'm fallin' in love, uh-huh",48.19,51.012,0.308,11.7,True
+19,"Money and drugs, I'm fallin' in love, uh-huh",51.472,54.214,0.288,12.0,True
+20,"Money and drugs, I fell in love, uh-huh",54.734,57.456,0.334,10.7,True
+21,"It's money and drugs, it's money and drugs, uh-huh",57.856,60.718,0.378,13.6,True
+22,"D-R-U-G-S, drugs, uh-huh",61.219,64.1,0.2,5.2,True
+23,"Shawty on me, G's up, uh-huh",64.501,67.442,0.21,6.8,True
+24,"Molly, it's gon' please her",67.883,69.224,0.423,15.7,True
+25,"Molly, it's gon' please her",69.344,73.246,0.332,5.4,True
+26,I like driving the SRT's,74.007,75.468,0.394,13.7,True
+27,"I fucked that bitch for no reason, uh-huh",75.648,80.251,0.29,7.0,True
+28,I fucked that bitch and now it's sayonara,80.311,82.992,0.218,12.7,True
+29,All these bitches gettin' borin',83.893,85.414,0.202,17.1,True
+30,"Too many old hoes, my bitch imported",86.555,88.836,0.391,12.7,True
+31,"I got bitches, yeah, that's important",89.196,92.138,0.263,10.2,True
+32,Treat that bitch like a dog,92.658,94.199,0.328,14.3,True
+33,"Yeah, bitch, like a dog",94.319,95.92,0.218,10.6,True
+34,"Yeah, I be with my dogs",96.381,97.541,0.27,14.6,True
+35,Too many motherfuckin' money,97.982,99.022,0.322,23.1,True
+36,"House came with four floors, yeah",99.623,100.964,0.331,20.1,True
+37,"We got all this water, yeah, yeah, that bitch is flooded, yeah",101.264,104.326,0.259,15.3,True
+38,"Yeah, that shit nautical, yeah, I'm surfin' on 'em",104.666,108.328,0.202,10.1,True
+39,"Yeah, uh",109.009,109.809,0.146,7.5,False
+40,"Money and drugs, money and drugs",110.249,113.111,0.43,9.1,True
+41,"Money and drugs, money and drugs",113.511,115.012,0.419,17.3,True
+42,"Money and drugs, money and drugs",116.774,118.294,0.431,17.1,True
+43,"Money and drugs, money and drugs, uh-huh",118.475,122.897,0.367,7.0,True
+44,"Money and drugs, I'm fallin' in love, uh-huh",123.278,126.079,0.288,11.8,True
+45,"Money and drugs, I'm fallin' in love, uh-huh",126.54,129.321,0.244,11.9,True
+46,"Money and drugs, I'm fallin' in love, uh-huh",129.822,132.543,0.249,12.1,True

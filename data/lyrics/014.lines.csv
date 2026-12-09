@@ -1,0 +1,58 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Buh-buh-buh, buh-buh-buh",1.621,2.762,0.014,15.8,False
+1,"Buh, buh, buh-buh-buh",2.782,4.503,0.012,8.7,False
+2,"In Atlanta with some organic, uh, hold up",4.623,6.845,0.131,14.4,False
+3,"Pussy mad, I smoke that organic, uh, hold up, yeah",7.485,10.407,0.222,12.7,True
+4,"Fendi'd down, I'm smokin' organic, uh, uh",10.667,13.709,0.465,10.2,True
+5,"And it's Die Lit, uh, uh",14.65,16.211,0.236,10.9,True
+6,"F&N, I'm smokin', uh, what? Uh, yeah",17.092,19.413,0.216,9.9,True
+7,"F&N, I smoke on organic, uh, yeah",20.214,22.576,0.401,9.7,True
+8,"She bend down, she need some more breath, uh, yeah, yeah",23.156,26.498,0.342,12.6,True
+9,"I got smoke all in the air, uh, yeah",26.798,29.7,0.458,9.0,True
+10,Fuck this up and you get left,29.841,31.221,0.449,16.7,True
+11,AP on my fuckin' left,31.902,35.605,0.346,4.3,True
+12,"Stack it up right on the shelf, uh",36.025,38.707,0.326,9.7,True
+13,Your bitch look familiar,38.947,41.749,0.254,7.5,True
+14,I got drip all everywhere,42.449,45.271,0.359,7.4,True
+15,I got cash all everywhere,45.611,48.093,0.423,8.5,True
+16,"I'ma do this by myself, uh, yeah",48.173,51.455,0.274,7.3,True
+17,"On the jet by, by myself, uh, yeah",51.896,53.917,0.269,11.9,True
+18,"And I touch down and shoot the gas tank, uh, yeah",54.257,57.56,0.195,11.2,False
+19,"I touch down and get my fingers wet, uh, yeah, uh",57.74,60.822,0.247,11.7,True
+20,My bitch got that GOAT head,61.202,62.483,0.358,17.2,True
+21,"Riding 'round on moped, uh",64.364,66.526,0.54,9.3,True
+22,My bitch off the Percocet,67.486,68.827,0.241,15.7,True
+23,"Pop that bean and count them deads, uh",69.428,72.67,0.319,9.3,True
+24,"Yeah, she suck me, I can't feel my legs, yeah",73.351,75.952,0.466,12.7,True
+25,"My bitch yucky, she don't use no hands, hold up",76.112,79.575,0.295,10.4,True
+26,"Dance floor with the diamonds dancin', uh, yeah, uh",79.635,82.337,0.213,14.4,True
+27,"Dance floor with the diamonds dancin', uh, yeah, yeah",82.397,86.119,0.254,11.0,True
+28,"That's why you cop by them bags, uh",86.319,88.081,0.372,15.3,True
+29,"In L.A. I smoke that gas, uh",88.381,92.003,0.301,5.2,True
+30,In L.A. I link with slatt,92.264,95.506,0.166,5.6,False
+31,"That bitch with you, she gave you back",95.526,97.087,0.289,19.2,True
+32,"I fucked that bitch, then gave her back, uh",97.827,101.61,0.261,8.7,True
+33,"I nut on her, she make me 'lax",101.85,103.351,0.493,14.0,True
+34,"That gun on me, I cannot lack",104.912,106.473,0.508,14.1,True
+35,"Your bitch right, she got it clapped",108.255,110.336,0.317,13.9,True
+36,"You can die 'bout yours, boy, you get clapped",110.776,112.858,0.303,16.3,True
+37,I took that lil' boy right off of the map,113.998,115.98,0.398,15.6,True
+38,"We killed them boys right here, right in the trap",117.081,119.022,0.484,20.1,True
+39,"I love my lean, I fucked around, relapsed",120.263,123.025,0.322,11.6,True
+40,"I fucked that bitch, he runnin' 'round in laps",123.385,125.366,0.436,17.7,True
+41,"You touch down in my city, you better tap",126.467,128.428,0.307,16.3,True
+42,"That bitch 'round here, she know she gotta tap",129.589,131.591,0.404,18.0,True
+43,"I seen that bitch ridin' 'round in Nudy 'Cat, huh",132.771,135.513,0.445,13.1,True
+44,That bitch with me and now she on that pack,135.874,137.875,0.376,17.0,True
+45,I'm on Southside and I'm weighin' the crack,138.215,140.997,0.29,12.6,True
+46,"I'm on Southside, yeah, hand on the gat",141.557,144.82,0.298,9.2,True
+47,"I'm on Southside every day with blatt, uh",145.26,147.982,0.229,12.1,True
+48,"I'm on Southside, yeah, yeah, yeah, yeah",148.382,151.184,0.222,10.7,True
+49,"Too much lean, yeah, uh, too much ice, hold up",151.344,154.326,0.212,11.1,True
+50,"One more pint, hold up, uh, one more pint, uh, yeah",154.606,157.428,0.13,12.8,False
+51,"Too much lean, yeah, uh, too much ice, hold up, uh",157.629,160.771,0.259,11.1,True
+52,"One more pint, yeah, uh, one more pint, uh, yeah",160.831,163.673,0.154,12.0,False
+53,"One more pint, uh, yeah, one more pint, uh, yeah",163.973,166.895,0.147,11.6,False
+54,"One more pint, yeah, yeah, one more pint, yeah, yeah",167.095,169.977,0.166,13.2,False
+55,"Too much lean, uh, yeah, too much ice, hold up, yeah",170.177,173.119,0.204,12.6,True
+56,"One more pint, uh, yeah, one more pint",173.379,188.049,0.14,1.9,False

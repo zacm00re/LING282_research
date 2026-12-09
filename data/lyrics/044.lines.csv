@@ -1,0 +1,34 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,"Uh, I",0.961,4.603,0.048,0.8,False
+1,I see the future just like Cleo,7.625,9.066,0.362,17.4,True
+2,Lost on Mars,10.427,11.147,0.413,13.9,True
+3,Want some more?,14.569,15.91,0.23,8.9,True
+4,Want some more?,16.851,17.571,0.327,16.7,True
+5,Want some more?,18.472,19.152,0.274,17.6,True
+6,"She evil like a muh'fucka, I don't even fuck her no more",19.933,22.294,0.319,18.6,True
+7,"I set the tone, thirty for thirty, they don't wanna compete no more",22.814,25.556,0.217,19.3,True
+8,"These bitch ass niggas be worried 'bout the wrong thing, better watch your ho",25.956,28.558,0.268,23.8,True
+9,"I'm smellin' like a whole pound, but, bitch, I'm on",29.219,32.02,0.442,13.6,True
+10,"Goyard bag filled with two-hundred thou', I could put you on",32.581,35.242,0.275,17.7,True
+11,"Money on they head, I put them on tees, homes",35.843,38.584,0.51,12.4,True
+12,"I been locked and loadеd since I was a teen, homes",39.085,41.746,0.367,14.3,True
+13,"Hit the block and skull a nigga, I don't bеlieve in them hoes",42.287,44.888,0.297,18.1,True
+14,"Gun to head, nigga, check the score, we done killed them hoes",45.069,48.05,0.227,15.8,True
+15,"Molly bustin' on me, Elon Musk, I'm in SoHo, woah",48.291,51.212,0.294,12.3,True
+16,"Turned my jersey backwards, it say ""Schyeah"" , I'm official, ho",51.493,54.394,0.464,16.5,True
+17,"Put them zips inside that baby bag, tell that baby, ""Go""",54.775,57.556,0.328,15.1,True
+18,"Tell them folks to run the swag back, we need all of that",57.957,60.799,0.291,15.5,True
+19,"Five hundred in the trash bag, I need all of that",61.139,66.282,0.207,7.4,True
+20,Want some more?,66.802,67.443,0.343,18.7,True
+21,Want some more?,68.403,69.104,0.259,17.1,True
+22,Want some more?,70.024,70.685,0.34,18.2,True
+23,"Uh, runnin' to them M's, I don't give no fuck",71.285,73.947,0.256,12.4,True
+24,"And if you just like me, put your hands up",74.727,77.109,0.557,13.4,True
+25,"Uh, Tesla car got butterfly doors like, woah, woah",77.749,80.251,0.324,15.6,True
+26,"If a ho call ten times, I'm tellin' her, ""Hell no""",81.071,83.453,0.35,14.7,True
+27,Want some more?,86.135,88.456,0.441,5.2,True
+28,Want some more?,89.357,94.42,0.325,2.4,True
+29,Want some more?,94.52,104.586,0.307,1.2,True
+30,Want some more?,106.327,107.808,0.161,8.1,False
+31,Want some more?,109.569,110.95,0.215,8.7,True
+32,Want some more?,112.791,114.152,0.184,8.8,False

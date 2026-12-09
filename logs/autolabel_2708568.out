@@ -1,0 +1,26 @@
+ERROR: Unable to locate a modulefile for 'anaconda3'
+  Please try 'module load bluehive/2.5' first, or contact circ@rochester.edu for help
+Loading weights:   0%|          | 0/212 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 41/212 [00:00<00:00, 254.73it/s]Loading weights:  32%|███▏      | 67/212 [00:01<00:02, 48.42it/s] Loading weights:  83%|████████▎ | 175/212 [00:01<00:00, 155.35it/s]Loading weights: 100%|██████████| 212/212 [00:01<00:00, 144.52it/s]
+[transformers] [1mWav2Vec2ForCTC LOAD REPORT[0m from: facebook/wav2vec2-base-960h
+Key                        | Status  | 
+---------------------------+---------+-
+wav2vec2.masked_spec_embed | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/gpfs/fs2/scratch/zmoore4/LING282_research/src/carti_asr/data/autolabel.py", line 277, in <module>
+    main()
+  File "/gpfs/fs2/scratch/zmoore4/LING282_research/src/carti_asr/data/autolabel.py", line 273, in main
+    {"lyrics": lyrics_cmd, "align": align_cmd}[args.command](cfg, args)
+  File "/gpfs/fs2/scratch/zmoore4/LING282_research/src/carti_asr/data/autolabel.py", line 250, in align_cmd
+    df = align_song(y, sr, lines, model, processor)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/fs2/scratch/zmoore4/LING282_research/src/carti_asr/data/autolabel.py", line 193, in align_song
+    tok_of_frame = ctc_viterbi(logp, tokens, blank)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/fs2/scratch/zmoore4/LING282_research/src/carti_asr/data/autolabel.py", line 162, in ctc_viterbi
+    s -= bp[t, s]
+OverflowError: Python integer 4636 out of bounds for int8

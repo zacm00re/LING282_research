@@ -1,0 +1,36 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Leave you bald head just like Common,0.841,3.562,0.221,11.0,True
+1,Me and you got nothin' in common,3.663,5.124,0.413,17.1,True
+2,I took off just like a comet,5.384,6.745,0.256,16.2,True
+3,"Me and my niggas, yeah, we be stuntin'",6.985,8.426,0.307,19.4,True
+4,"Blue Bugatti, it look like Sonic",8.646,12.269,0.409,7.2,True
+5,"SRT, you can hear that bitch comin', yeah, grr",12.329,15.631,0.238,10.3,True
+6,"SRT, you can hear that bitch gruntin', ski",15.651,17.432,0.309,18.0,True
+7,"All of my niggas, they hold that stick",17.532,20.014,0.208,12.1,True
+8,"All of my niggas, we with the shit",20.294,21.635,0.141,19.4,False
+9,"Homixide, Homixide, Homixide, bitch",21.915,23.296,0.08,21.0,False
+10,"In this bitch, we keep the blicks, yeah, yeah, uh",23.656,26.618,0.19,12.2,False
+11,"I'm fucking that bitch, yeah, she call me a beast, yeah",27.179,29.881,0.297,15.5,True
+12,"I fucked on that bitch, yeah, I got Hermès sheets, yeah",30.481,33.183,0.282,15.2,True
+13,"I fuck on the fleek, yeah, I told her I'm geeked, yeah",35.405,39.828,0.322,9.0,True
+14,"I couldn't go to sleep , ah, I can't see the Z's, ah",40.368,43.11,0.213,13.5,True
+15,"I'm poppin' the Xan' , the Xanny on me, yeah",43.71,46.472,0.321,11.2,True
+16,"Yeah, the hammer on me, yeah, yeah, get knocked off your feet",46.692,49.354,0.37,17.3,True
+17,"Yeah, get hit by a beast, yeah, that chopper gon' eat",49.995,52.657,0.205,14.7,True
+18,"I just bought me a fleet, my pockets obese",53.517,56.039,0.48,13.1,True
+19,"Might jump out the coupe, then go on a spree",56.96,59.281,0.448,14.6,True
+20,"I've been gone for weeks, ah, I'm on a Perc' for weeks, ah",59.581,62.924,0.21,12.6,True
+21,"I'm on X-Game mode, ah, I need a X-Game freak, uh",63.404,65.946,0.246,13.4,True
+22,"I got a X-Game ho, yeah, she gon' ride on the pole, ah",66.726,69.568,0.369,13.0,True
+23,"She gon' suck me, yeah, uh, she gotta suck me slow, uh",69.989,72.871,0.276,13.2,True
+24,"Got a SVJ, ah, and it's all yellow, ah",73.371,75.933,0.312,10.5,True
+25,"I'm on top of the building, ah",76.133,77.854,0.214,13.4,True
+26,"Top floor, top floor",78.334,79.235,0.192,17.8,False
+27,"Top floor, top floor",79.996,80.916,0.239,17.4,True
+28,"Top floor, top floor",81.657,82.477,0.192,19.5,False
+29,"Top floor, top floor",83.318,84.098,0.275,20.5,True
+30,"Top floor, top floor",84.959,85.8,0.126,19.0,False
+31,"Top floor, top floor",86.64,87.401,0.205,21.0,True
+32,"Top floor, top floor",88.281,89.102,0.196,19.5,False
+33,"Top floor, top floor",89.922,90.683,0.063,21.0,False
+34,"Top floor, top floor",91.003,92.905,0.086,8.4,False

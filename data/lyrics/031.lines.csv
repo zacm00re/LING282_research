@@ -1,0 +1,41 @@
+line_idx,text,start,end,score,chars_per_s,keep
+0,Pour my drank on 'em,1.381,2.622,0.065,12.1,False
+1,"Sip, sip, sip, sip , sip",2.742,6.524,0.024,4.0,False
+2,Still can't be washed away,6.584,9.666,0.093,7.1,False
+3,Not even in that Florida water,10.367,12.188,0.094,13.7,False
+4,"So, pour my drank",12.328,17.111,0.186,2.7,False
+5,"Sip, sip, sip, sip, sip",17.171,18.972,0.057,8.3,False
+6,Brown liquor,19.052,19.973,0.197,11.9,False
+7,"Brown sugar, brown face",20.733,21.994,0.211,15.1,True
+8,Brown liquor,22.014,23.015,0.064,11.0,False
+9,"Brown sugar, brown face",23.055,23.955,0.094,21.1,False
+10,Black skin,23.995,24.356,0.096,25.0,False
+11,"Black Benz, black plays",24.536,25.536,0.163,19.0,False
+12,"Black molasses, blackberry the masses",25.616,27.518,0.142,16.8,False
+13,Just sittin' here foolin' around,27.538,28.778,0.072,21.0,False
+14,We just sittin' here coolin' around,28.898,30.259,0.097,20.6,False
+15,"We just sittin' here high, comin' down",30.319,33.622,0.172,8.8,False
+16,All-black coupe,33.642,34.322,0.139,19.1,False
+17,Now I want you,34.362,34.982,0.127,17.7,False
+18,Now I want you,35.022,35.343,0.133,34.4,False
+19,What you wanna do?,35.423,36.403,0.099,14.3,False
+20,Take that boy to school,36.503,37.724,0.197,15.6,False
+21,Young nigga too cool,37.784,39.125,0.18,12.7,False
+22,Young nigga big bool,39.245,40.006,0.112,22.4,False
+23,"Smokin' that dope, that that skunk",40.406,42.207,0.163,15.0,False
+24,"I get that chopper, that dump, yeah",42.607,43.828,0.173,22.1,False
+25,"All of my diamonds, they lumps, ooh",43.888,45.749,0.155,14.5,False
+26,"All of my diamonds, big lumps, ooh",45.889,47.57,0.048,15.5,False
+27,"I get that cash, got a bunch, ooh",47.63,49.712,0.123,11.5,False
+28,"I'ma die lit, bitch, I promise, yeah",49.772,51.173,0.112,19.3,False
+29,"Tear the bitch up, break her heart",51.253,53.774,0.142,10.7,False
+30,Young nigga fresh from the start,54.035,55.335,0.307,20.8,True
+31,Young nigga fresh from the start,55.455,59.378,0.119,6.9,False
+32,Bad-ass bitch from the start,59.518,62.18,0.106,8.6,False
+33,Young nigga fresh from the start,62.76,64.601,0.39,14.7,True
+34,"When I come around, they don't talk down",64.902,67.243,0.254,13.7,True
+35,"Diamonds, they shine in the dark now",67.623,69.104,0.354,19.6,True
+36,"Diamonds, they shine in the dark now",69.785,71.286,0.336,19.3,True
+37,"Diamonds, they shine in the dark now",71.446,73.767,0.329,12.5,True
+38,"They takin' me in, what I done?",73.987,75.528,0.744,14.3,True
+39,"They takin' me in, what I done?",78.37,79.791,0.617,15.5,True
